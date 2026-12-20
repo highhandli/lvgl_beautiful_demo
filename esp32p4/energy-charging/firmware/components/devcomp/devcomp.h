@@ -49,10 +49,8 @@ typedef enum {
     DEV_PART_PAUSE  = 5    /* accent color used in PAUSE state */
 } dev_part_t;
 
-/* kind: this demo ships the artwork for "charger" and "battery_bank";
- * the component is table-driven, so additional kinds are added by dropping
- * their gif arrays into images/ and extending the KINDS table in devcomp.c.
- * Unknown kind -> returns a plain container (never NULL crashes). */
+/* kind: device family identifier — this build ships "charger"
+ * and "battery_bank". Unknown kind -> plain container. */
 DEVCOMP_API lv_obj_t * dev_create(lv_obj_t * parent, const char * kind);
 
 DEVCOMP_API void dev_set_state(lv_obj_t * obj, int state);
