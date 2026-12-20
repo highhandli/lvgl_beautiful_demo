@@ -1,0 +1,487 @@
+{
+  "name": "Dispatch",
+  "width": 1024,
+  "height": 600,
+  "children": [
+    {
+      "id": "disp_title",
+      "name": "disp_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 14,
+      "w": 400,
+      "h": 34,
+      "text": "◆ 功率调度 · 储能补偿",
+      "style": {
+        "textColor": "#e6edf3",
+        "fontSize": 24,
+        "textAlign": "left"
+      }
+    },
+    {
+      "id": "dispatch_status",
+      "name": "dispatch_status",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 700,
+      "y": 14,
+      "w": 304,
+      "h": 38,
+      "text": "● 策略运行中 · 削峰已启用",
+      "style": {
+        "backgroundColor": "#152a24",
+        "textColor": "#34d399",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#263142",
+        "fontSize": 14,
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "panel_peak",
+      "name": "panel_peak",
+      "type": "panel",
+      "kind": "widget",
+      "x": 20,
+      "y": 66,
+      "w": 480,
+      "h": 220,
+      "style": {
+        "backgroundColor": "#151b23",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#263142"
+      },
+      "children": [
+        {
+          "id": "peak_title",
+          "name": "peak_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 10,
+          "w": 240,
+          "h": 24,
+          "text": "功率池限制设置",
+          "style": {
+            "textColor": "#e6edf3",
+            "fontSize": 16,
+            "textAlign": "left"
+          }
+        },
+        {
+          "id": "peak_limit_val",
+          "name": "peak_limit_val",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 46,
+          "w": 180,
+          "h": 30,
+          "text": "420 kW",
+          "style": {
+            "textColor": "#22d3ee",
+            "fontSize": 22,
+            "textAlign": "left"
+          }
+        },
+        {
+          "id": "slider_peak_limit",
+          "name": "slider_peak_limit",
+          "type": "slider",
+          "kind": "widget",
+          "x": 16,
+          "y": 88,
+          "w": 440,
+          "h": 22,
+          "value": 70,
+          "style": {
+            "backgroundColor": "#6366f1"
+          },
+          "events": [
+            {
+              "name": "value_changed",
+              "handler": "on_slider_peak_limit_value_changed"
+            }
+          ],
+          "text": ""
+        },
+        {
+          "id": "peak_limit_bar",
+          "name": "peak_limit_bar",
+          "type": "bar",
+          "kind": "widget",
+          "x": 16,
+          "y": 126,
+          "w": 440,
+          "h": 16,
+          "value": 70,
+          "text": "",
+          "style": {}
+        },
+        {
+          "id": "peak_range",
+          "name": "peak_range",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 152,
+          "w": 440,
+          "h": 22,
+          "text": "0 kW                                             600 kW",
+          "style": {
+            "textColor": "#8b98a9",
+            "fontSize": 12,
+            "textAlign": "left"
+          }
+        },
+        {
+          "id": "dd_strategy",
+          "name": "dd_strategy",
+          "type": "dropdown",
+          "kind": "widget",
+          "x": 16,
+          "y": 176,
+          "w": 200,
+          "h": 36,
+          "options": [
+            "削峰优先",
+            "均衡分配",
+            "储能优先"
+          ],
+          "style": {
+            "backgroundColor": "#1e293b",
+            "textColor": "#e6edf3"
+          },
+          "events": [
+            {
+              "name": "value_changed",
+              "handler": "on_dd_strategy_value_changed"
+            }
+          ],
+          "text": ""
+        },
+        {
+          "id": "strategy_hint",
+          "name": "strategy_hint",
+          "type": "label",
+          "kind": "widget",
+          "x": 232,
+          "y": 180,
+          "w": 232,
+          "h": 28,
+          "text": "当前策略：削峰优先",
+          "style": {
+            "textColor": "#8b98a9",
+            "fontSize": 13,
+            "textAlign": "left"
+          }
+        }
+      ],
+      "text": ""
+    },
+    {
+      "id": "panel_comp",
+      "name": "panel_comp",
+      "type": "panel",
+      "kind": "widget",
+      "x": 516,
+      "y": 66,
+      "w": 488,
+      "h": 220,
+      "style": {
+        "backgroundColor": "#151b23",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#263142"
+      },
+      "children": [
+        {
+          "id": "comp_title",
+          "name": "comp_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 10,
+          "w": 240,
+          "h": 24,
+          "text": "储能补偿与谷段策略",
+          "style": {
+            "textColor": "#e6edf3",
+            "fontSize": 16,
+            "textAlign": "left"
+          }
+        },
+        {
+          "id": "sw_peak_cut_d",
+          "name": "sw_peak_cut_d",
+          "type": "switch",
+          "kind": "widget",
+          "x": 16,
+          "y": 48,
+          "w": 52,
+          "h": 28,
+          "checked": true,
+          "style": {
+            "backgroundColor": "#6366f1"
+          },
+          "events": [
+            {
+              "name": "value_changed",
+              "handler": "on_sw_peak_cut_d_value_changed"
+            }
+          ],
+          "text": ""
+        },
+        {
+          "id": "peak_cut_text_d",
+          "name": "peak_cut_text_d",
+          "type": "label",
+          "kind": "widget",
+          "x": 80,
+          "y": 48,
+          "w": 180,
+          "h": 28,
+          "text": "● 峰值削峰 · 已启用",
+          "style": {
+            "textColor": "#34d399",
+            "fontSize": 14,
+            "textAlign": "left"
+          }
+        },
+        {
+          "id": "sw_storage_comp_d",
+          "name": "sw_storage_comp_d",
+          "type": "switch",
+          "kind": "widget",
+          "x": 16,
+          "y": 92,
+          "w": 52,
+          "h": 28,
+          "style": {
+            "backgroundColor": "#6366f1"
+          },
+          "events": [
+            {
+              "name": "value_changed",
+              "handler": "on_sw_storage_comp_d_value_changed"
+            }
+          ],
+          "text": ""
+        },
+        {
+          "id": "storage_comp_text_d",
+          "name": "storage_comp_text_d",
+          "type": "label",
+          "kind": "widget",
+          "x": 80,
+          "y": 92,
+          "w": 200,
+          "h": 28,
+          "text": "○ 储能补偿 · 待机",
+          "style": {
+            "textColor": "#8b98a9",
+            "fontSize": 14,
+            "textAlign": "left"
+          }
+        },
+        {
+          "id": "sw_night_valley",
+          "name": "sw_night_valley",
+          "type": "switch",
+          "kind": "widget",
+          "x": 16,
+          "y": 136,
+          "w": 52,
+          "h": 28,
+          "checked": true,
+          "style": {
+            "backgroundColor": "#6366f1"
+          },
+          "events": [
+            {
+              "name": "value_changed",
+              "handler": "on_sw_night_valley_value_changed"
+            }
+          ],
+          "text": ""
+        },
+        {
+          "id": "night_valley_text",
+          "name": "night_valley_text",
+          "type": "label",
+          "kind": "widget",
+          "x": 80,
+          "y": 136,
+          "w": 200,
+          "h": 28,
+          "text": "● 谷段充电 · 自动",
+          "style": {
+            "textColor": "#22d3ee",
+            "fontSize": 14,
+            "textAlign": "left"
+          }
+        },
+        {
+          "id": "dispatch_bar",
+          "name": "dispatch_bar",
+          "type": "bar",
+          "kind": "widget",
+          "x": 16,
+          "y": 178,
+          "w": 456,
+          "h": 18,
+          "value": 42,
+          "text": "",
+          "style": {}
+        }
+      ],
+      "text": ""
+    },
+    {
+      "id": "trend_pool",
+      "name": "trend_pool",
+      "type": "sensor_chart",
+      "kind": "widget",
+      "x": 20,
+      "y": 302,
+      "w": 640,
+      "h": 150,
+      "text": "负荷峰谷与储能补偿曲线",
+      "style": {
+        "backgroundColor": "#151b23",
+        "textColor": "#8b98a9",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#263142"
+      }
+    },
+    {
+      "id": "panel_disp_actions",
+      "name": "panel_disp_actions",
+      "type": "panel",
+      "kind": "widget",
+      "x": 680,
+      "y": 302,
+      "w": 324,
+      "h": 150,
+      "style": {
+        "backgroundColor": "#151b23",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#263142"
+      },
+      "children": [
+        {
+          "id": "disp_act_title",
+          "name": "disp_act_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 10,
+          "w": 220,
+          "h": 24,
+          "text": "调度动作",
+          "style": {
+            "textColor": "#e6edf3",
+            "fontSize": 15,
+            "textAlign": "left"
+          }
+        },
+        {
+          "id": "btn_apply_dispatch",
+          "name": "btn_apply_dispatch",
+          "type": "button",
+          "kind": "widget",
+          "x": 16,
+          "y": 44,
+          "w": 292,
+          "h": 46,
+          "text": "✓ 应用调度策略",
+          "style": {
+            "backgroundColor": "#6366f1",
+            "textColor": "#ffffff",
+            "radius": 8,
+            "fontSize": 16
+          },
+          "events": [
+            {
+              "name": "clicked",
+              "handler": "on_btn_apply_dispatch_clicked"
+            }
+          ]
+        },
+        {
+          "id": "btn_back_disp",
+          "name": "btn_back_disp",
+          "type": "button",
+          "kind": "widget",
+          "x": 16,
+          "y": 98,
+          "w": 292,
+          "h": 40,
+          "text": "← 返回总览",
+          "style": {
+            "backgroundColor": "#1e293b",
+            "textColor": "#e6edf3",
+            "radius": 8,
+            "fontSize": 15
+          },
+          "events": [
+            {
+              "name": "clicked",
+              "handler": "on_btn_back_disp_clicked"
+            }
+          ]
+        }
+      ],
+      "text": ""
+    },
+    {
+      "id": "disp_navbar",
+      "name": "disp_navbar",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 530,
+      "w": 984,
+      "h": 46,
+      "text": "◆ 功率调度页 · 峰值限制 / 储能补偿 / 谷段策略",
+      "style": {
+        "backgroundColor": "#0f172a",
+        "textColor": "#8b98a9",
+        "fontSize": 15,
+        "textAlign": "center",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#263142"
+      }
+    },
+    {
+      "id": "ai_badge",
+      "name": "ai_badge",
+      "type": "label",
+      "kind": "widget",
+      "x": 954,
+      "y": 578,
+      "w": 66,
+      "h": 20,
+      "text": "◆ AI",
+      "style": {
+        "fontSize": 10,
+        "textColor": "#8A93B0",
+        "textAlpha": 110,
+        "textAlign": "right"
+      }
+    }
+  ],
+  "bgColor": "#0b0f14",
+  "aiGenerated": true,
+  "kind": "page",
+  "file": "pages/Dispatch.lvpage",
+  "home": false,
+  "type": "screen",
+  "version": 1
+}

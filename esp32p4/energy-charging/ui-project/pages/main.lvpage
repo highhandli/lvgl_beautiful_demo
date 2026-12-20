@@ -1,0 +1,489 @@
+{
+  "kind": "page",
+  "id": "main_screen",
+  "name": "Main",
+  "file": "pages/main.lvpage",
+  "type": "screen",
+  "width": 1024,
+  "height": 600,
+  "bgColor": "#0b0f14",
+  "children": [
+    {
+      "id": "brand_title",
+      "name": "brand_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 14,
+      "w": 420,
+      "h": 34,
+      "text": "◆ 环能储能 · 充电站运营总览",
+      "style": {
+        "textColor": "#e6edf3",
+        "fontSize": 25,
+        "textAlign": "left"
+      }
+    },
+    {
+      "id": "online_badge",
+      "name": "online_badge",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 772,
+      "y": 14,
+      "w": 232,
+      "h": 38,
+      "text": "● 在线 7 台 · 服务可用率 96%",
+      "style": {
+        "backgroundColor": "#152a24",
+        "textColor": "#34d399",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#263142",
+        "fontSize": 14,
+        "textAlign": "center"
+      }
+    },
+    {
+      "id": "kpi_power",
+      "name": "kpi_power",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 20,
+      "y": 64,
+      "w": 236,
+      "h": 92,
+      "text": "实时功率 486.2 kW",
+      "style": {
+        "backgroundColor": "#151b23",
+        "textColor": "#22d3ee",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#263142",
+        "fontSize": 16
+      }
+    },
+    {
+      "id": "kpi_soc",
+      "name": "kpi_soc",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 272,
+      "y": 64,
+      "w": 236,
+      "h": 92,
+      "text": "储能 SOC 63 %",
+      "style": {
+        "backgroundColor": "#151b23",
+        "textColor": "#6366f1",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#263142",
+        "fontSize": 16
+      }
+    },
+    {
+      "id": "kpi_energy",
+      "name": "kpi_energy",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 524,
+      "y": 64,
+      "w": 236,
+      "h": 92,
+      "text": "今日电量 1.28 MWh",
+      "style": {
+        "backgroundColor": "#151b23",
+        "textColor": "#fbbf24",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#263142",
+        "fontSize": 16
+      }
+    },
+    {
+      "id": "kpi_alarm",
+      "name": "kpi_alarm",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 776,
+      "y": 64,
+      "w": 228,
+      "h": 92,
+      "text": "未处理告警 3 条",
+      "style": {
+        "backgroundColor": "#2a1a1e",
+        "textColor": "#f87171",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#4a2630",
+        "fontSize": 16
+      }
+    },
+    {
+      "id": "panel_guns",
+      "name": "panel_guns",
+      "type": "panel",
+      "kind": "widget",
+      "x": 20,
+      "y": 170,
+      "w": 520,
+      "h": 228,
+      "style": {
+        "backgroundColor": "#151b23",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#263142"
+      },
+      "children": [
+        {
+          "id": "guns_title",
+          "name": "guns_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 10,
+          "w": 280,
+          "h": 24,
+          "text": "枪口运行矩阵",
+          "style": {
+            "textColor": "#e6edf3",
+            "fontSize": 16,
+            "textAlign": "left"
+          }
+        },
+        {
+          "id": "dev_chg_a1",
+          "name": "dev_chg_a1",
+          "type": "device",
+          "kind": "widget",
+          "x": 20,
+          "y": 46,
+          "w": 96,
+          "h": 100,
+          "device": "wc_4444c847d9",
+          "state": "running",
+          "tips": "充电枪口 A1，按钮命令通过 ui.device_state(\"chg_a1\",\"run\") 驱动",
+          "events": [
+            {
+              "name": "clicked",
+              "handler": "on_dev_chg_a1_clicked"
+            }
+          ],
+          "text": "",
+          "style": {}
+        },
+        {
+          "id": "dev_chg_a2",
+          "name": "dev_chg_a2",
+          "type": "device",
+          "kind": "widget",
+          "x": 130,
+          "y": 46,
+          "w": 96,
+          "h": 100,
+          "device": "wc_4444c847d9",
+          "state": "stopped",
+          "tips": "充电枪口 A2，按钮命令通过 ui.device_state(\"chg_a2\",\"run\") 驱动",
+          "events": [
+            {
+              "name": "clicked",
+              "handler": "on_dev_chg_a2_clicked"
+            }
+          ],
+          "text": "",
+          "style": {}
+        },
+        {
+          "id": "dev_chg_b1",
+          "name": "dev_chg_b1",
+          "type": "device",
+          "kind": "widget",
+          "x": 240,
+          "y": 46,
+          "w": 96,
+          "h": 100,
+          "device": "wc_4444c847d9",
+          "state": "running",
+          "tips": "充电枪口 B1，按钮命令通过 ui.device_state(\"chg_b1\",\"run\") 驱动",
+          "events": [
+            {
+              "name": "clicked",
+              "handler": "on_dev_chg_b1_clicked"
+            }
+          ],
+          "text": "",
+          "style": {}
+        },
+        {
+          "id": "dev_bat_1",
+          "name": "dev_bat_1",
+          "type": "device",
+          "kind": "widget",
+          "x": 350,
+          "y": 46,
+          "w": 96,
+          "h": 100,
+          "device": "wc_1dbe9de6fd",
+          "state": "running",
+          "tips": "储能电池簇，调度策略通过 ui.device_state(\"bat_1\",\"run\") 驱动",
+          "events": [
+            {
+              "name": "clicked",
+              "handler": "on_dev_bat_1_clicked"
+            }
+          ],
+          "text": "",
+          "style": {}
+        },
+        {
+          "id": "guns_hint",
+          "name": "guns_hint",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 164,
+          "w": 480,
+          "h": 44,
+          "text": "● 2 枪充电中 · 1 枪空闲 · 储能簇运行",
+          "style": {
+            "backgroundColor": "#0f172a",
+            "textColor": "#8b98a9",
+            "fontSize": 14,
+            "textAlign": "center",
+            "radius": 8,
+            "borderWidth": 1,
+            "borderColor": "#263142"
+          }
+        }
+      ],
+      "text": ""
+    },
+    {
+      "id": "trend_power",
+      "name": "trend_power",
+      "type": "sensor_chart",
+      "kind": "widget",
+      "x": 556,
+      "y": 170,
+      "w": 448,
+      "h": 228,
+      "text": "近 12 小时站点功率曲线",
+      "style": {
+        "backgroundColor": "#151b23",
+        "textColor": "#8b98a9",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#263142"
+      }
+    },
+    {
+      "id": "panel_quick",
+      "name": "panel_quick",
+      "type": "panel",
+      "kind": "widget",
+      "x": 20,
+      "y": 410,
+      "w": 520,
+      "h": 106,
+      "style": {
+        "backgroundColor": "#151b23",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#263142"
+      },
+      "children": [
+        {
+          "id": "quick_title",
+          "name": "quick_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 8,
+          "w": 200,
+          "h": 22,
+          "text": "快捷策略开关组",
+          "style": {
+            "textColor": "#e6edf3",
+            "fontSize": 15,
+            "textAlign": "left"
+          }
+        },
+        {
+          "id": "sw_peak_cut",
+          "name": "sw_peak_cut",
+          "type": "switch",
+          "kind": "widget",
+          "x": 20,
+          "y": 40,
+          "w": 52,
+          "h": 28,
+          "checked": true,
+          "style": {
+            "backgroundColor": "#6366f1"
+          },
+          "events": [
+            {
+              "name": "value_changed",
+              "handler": "on_sw_peak_cut_value_changed"
+            }
+          ],
+          "text": ""
+        },
+        {
+          "id": "peak_cut_text",
+          "name": "peak_cut_text",
+          "type": "label",
+          "kind": "widget",
+          "x": 82,
+          "y": 40,
+          "w": 150,
+          "h": 28,
+          "text": "● 峰值削峰 · 已启用",
+          "style": {
+            "textColor": "#34d399",
+            "fontSize": 14,
+            "textAlign": "left"
+          }
+        },
+        {
+          "id": "sw_storage_comp",
+          "name": "sw_storage_comp",
+          "type": "switch",
+          "kind": "widget",
+          "x": 276,
+          "y": 40,
+          "w": 52,
+          "h": 28,
+          "style": {
+            "backgroundColor": "#6366f1"
+          },
+          "events": [
+            {
+              "name": "value_changed",
+              "handler": "on_sw_storage_comp_value_changed"
+            }
+          ],
+          "text": ""
+        },
+        {
+          "id": "storage_comp_text",
+          "name": "storage_comp_text",
+          "type": "label",
+          "kind": "widget",
+          "x": 338,
+          "y": 40,
+          "w": 160,
+          "h": 28,
+          "text": "○ 储能补偿 · 待机",
+          "style": {
+            "textColor": "#8b98a9",
+            "fontSize": 14,
+            "textAlign": "left"
+          }
+        }
+      ],
+      "text": ""
+    },
+    {
+      "id": "nav_terminal",
+      "name": "nav_terminal",
+      "type": "button",
+      "kind": "widget",
+      "x": 556,
+      "y": 410,
+      "w": 136,
+      "h": 48,
+      "text": "▶ 终端",
+      "style": {
+        "backgroundColor": "#1e293b",
+        "textColor": "#22d3ee",
+        "radius": 10,
+        "fontSize": 15
+      },
+      "anim": {
+        "target": "Terminals"
+      }
+    },
+    {
+      "id": "nav_dispatch",
+      "name": "nav_dispatch",
+      "type": "button",
+      "kind": "widget",
+      "x": 712,
+      "y": 410,
+      "w": 136,
+      "h": 48,
+      "text": "◆ 调度",
+      "style": {
+        "backgroundColor": "#1e293b",
+        "textColor": "#6366f1",
+        "radius": 10,
+        "fontSize": 15
+      },
+      "anim": {
+        "target": "Dispatch"
+      }
+    },
+    {
+      "id": "nav_orders",
+      "name": "nav_orders",
+      "type": "button",
+      "kind": "widget",
+      "x": 868,
+      "y": 410,
+      "w": 136,
+      "h": 48,
+      "text": "■ 订单",
+      "style": {
+        "backgroundColor": "#1e293b",
+        "textColor": "#fbbf24",
+        "radius": 10,
+        "fontSize": 15
+      },
+      "anim": {
+        "target": "Orders"
+      }
+    },
+    {
+      "id": "home_navbar",
+      "name": "home_navbar",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 530,
+      "w": 984,
+      "h": 46,
+      "text": "★ 站点：滨河储能充电站 · 功率池 480 kW · 值班人员 A",
+      "style": {
+        "backgroundColor": "#0f172a",
+        "textColor": "#8b98a9",
+        "fontSize": 15,
+        "textAlign": "center",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#263142"
+      }
+    },
+    {
+      "id": "ai_badge",
+      "name": "ai_badge",
+      "type": "label",
+      "kind": "widget",
+      "x": 954,
+      "y": 578,
+      "w": 66,
+      "h": 20,
+      "text": "◆ AI",
+      "style": {
+        "fontSize": 10,
+        "textColor": "#8A93B0",
+        "textAlpha": 110,
+        "textAlign": "right"
+      }
+    }
+  ],
+  "version": 1,
+  "home": true,
+  "aiGenerated": true
+}

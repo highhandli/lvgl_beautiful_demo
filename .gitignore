@@ -1,0 +1,10 @@
+# ESP-IDF build artifacts (any demo)
+**/build/
+**/managed_components/
+**/sdkconfig.old
+**/mmap_generate_storage.h
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log

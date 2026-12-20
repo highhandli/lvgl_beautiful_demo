@@ -1,0 +1,656 @@
+{
+  "schemaVersion": "1.0",
+  "kind": "texts",
+  "generatedAt": "2026-12-19T02:51:07.100Z",
+  "texts": {
+    "t_07990708": {
+      "value": "EV-04 枪 · 充电 44.6 kWh · ¥62.40 · 待结算",
+      "usedBy": [
+        {
+          "page": "Orders",
+          "widget": "ord_row5"
+        }
+      ]
+    },
+    "t_10c94164": {
+      "value": "批量操作",
+      "usedBy": [
+        {
+          "page": "Terminals",
+          "widget": "actions_title"
+        }
+      ]
+    },
+    "t_1a4abf29": {
+      "value": "0 kW                                             600 kW",
+      "usedBy": [
+        {
+          "page": "Dispatch",
+          "widget": "peak_range"
+        }
+      ]
+    },
+    "t_1c78b554": {
+      "value": "输出 162 kW",
+      "usedBy": [
+        {
+          "page": "Terminals",
+          "widget": "gun_b1_power"
+        }
+      ]
+    },
+    "t_2225a8ca": {
+      "value": "● B1枪 · 充电中 85%",
+      "usedBy": [
+        {
+          "page": "Terminals",
+          "widget": "gun_b1_text"
+        }
+      ]
+    },
+    "t_2824f3c9": {
+      "value": "未处理告警 3 条",
+      "usedBy": [
+        {
+          "page": "Main",
+          "widget": "kpi_alarm"
+        }
+      ]
+    },
+    "t_2895033c": {
+      "value": "今日电量 1.28 MWh",
+      "usedBy": [
+        {
+          "page": "Main",
+          "widget": "kpi_energy"
+        }
+      ]
+    },
+    "t_2bd71402": {
+      "value": "◆ 充电终端页 · 枪口矩阵控制与批量启停",
+      "usedBy": [
+        {
+          "page": "Terminals",
+          "widget": "term_navbar"
+        }
+      ]
+    },
+    "t_2d465cdc": {
+      "value": "● 策略运行中 · 削峰已启用",
+      "usedBy": [
+        {
+          "page": "Dispatch",
+          "widget": "dispatch_status"
+        }
+      ]
+    },
+    "t_3122af37": {
+      "value": "◆ 订单结算 · 对账中心",
+      "usedBy": [
+        {
+          "page": "Orders",
+          "widget": "ord_title"
+        }
+      ]
+    },
+    "t_323a0850": {
+      "value": "输出 118 kW",
+      "usedBy": [
+        {
+          "page": "Terminals",
+          "widget": "gun_a1_power"
+        }
+      ]
+    },
+    "t_33a0be67": {
+      "value": "■ 全部停止",
+      "usedBy": [
+        {
+          "page": "Terminals",
+          "widget": "btn_stop_all"
+        }
+      ]
+    },
+    "t_41406cb1": {
+      "value": "EV-01 枪 · 充电 42.5 kWh · ¥58.80 · 已结算",
+      "usedBy": [
+        {
+          "page": "Orders",
+          "widget": "ord_row1"
+        }
+      ]
+    },
+    "t_4390c55e": {
+      "value": "▶ 全部枪口启动",
+      "usedBy": [
+        {
+          "page": "Terminals",
+          "widget": "btn_start_all"
+        }
+      ]
+    },
+    "t_45f1fade": {
+      "value": "◆ 调度",
+      "usedBy": [
+        {
+          "page": "Main",
+          "widget": "nav_dispatch"
+        }
+      ]
+    },
+    "t_4aaa8d73": {
+      "value": "A2 枪位 · 超充",
+      "usedBy": [
+        {
+          "page": "Terminals",
+          "widget": "gun_a2_title"
+        }
+      ]
+    },
+    "t_4d364699": {
+      "value": "◆ 订单结算页 · 收入 / 服务费 / 结算率",
+      "usedBy": [
+        {
+          "page": "Orders",
+          "widget": "ord_navbar"
+        }
+      ]
+    },
+    "t_554f1828": {
+      "value": "○ 储能补偿 · 待机",
+      "usedBy": [
+        {
+          "page": "Main",
+          "widget": "storage_comp_text"
+        },
+        {
+          "page": "Dispatch",
+          "widget": "storage_comp_text_d"
+        }
+      ]
+    },
+    "t_5aaa4cbe": {
+      "value": "◆ 环能储能 · 充电站运营总览",
+      "usedBy": [
+        {
+          "page": "Main",
+          "widget": "brand_title"
+        }
+      ]
+    },
+    "t_5dcb083c": {
+      "value": "← 返回总览",
+      "usedBy": [
+        {
+          "page": "Terminals",
+          "widget": "btn_back_term"
+        },
+        {
+          "page": "Dispatch",
+          "widget": "btn_back_disp"
+        },
+        {
+          "page": "Orders",
+          "widget": "btn_back_ord"
+        }
+      ]
+    },
+    "t_6054342e": {
+      "value": "储能优先",
+      "usedBy": [
+        {
+          "page": "Dispatch",
+          "widget": "dd_strategy"
+        }
+      ]
+    },
+    "t_62b13378": {
+      "value": "枪口实时输出功率趋势",
+      "usedBy": [
+        {
+          "page": "Terminals",
+          "widget": "trend_term"
+        }
+      ]
+    },
+    "t_6711bae7": {
+      "value": "● 谷段充电 · 自动",
+      "usedBy": [
+        {
+          "page": "Dispatch",
+          "widget": "night_valley_text"
+        }
+      ]
+    },
+    "t_692e41ae": {
+      "value": "结算率 90%",
+      "usedBy": [
+        {
+          "page": "Orders",
+          "widget": "ord_kpi_rate"
+        }
+      ]
+    },
+    "t_6b7491c9": {
+      "value": "待机 · 0 kW",
+      "usedBy": [
+        {
+          "page": "Terminals",
+          "widget": "gun_a2_power"
+        }
+      ]
+    },
+    "t_6c443309": {
+      "value": "★ 站点：滨河储能充电站 · 功率池 480 kW · 值班人员 A",
+      "usedBy": [
+        {
+          "page": "Main",
+          "widget": "home_navbar"
+        }
+      ]
+    },
+    "t_6ebc109a": {
+      "value": "✓ 应用调度策略",
+      "usedBy": [
+        {
+          "page": "Dispatch",
+          "widget": "btn_apply_dispatch"
+        }
+      ]
+    },
+    "t_708eba6d": {
+      "value": "服务费 ¥318",
+      "usedBy": [
+        {
+          "page": "Orders",
+          "widget": "ord_kpi_fee"
+        }
+      ]
+    },
+    "t_723e0a39": {
+      "value": "待结算  ¥133.80",
+      "usedBy": [
+        {
+          "page": "Orders",
+          "widget": "settle_pending"
+        }
+      ]
+    },
+    "t_762431d8": {
+      "value": "○ A2枪 · 空闲",
+      "usedBy": [
+        {
+          "page": "Terminals",
+          "widget": "gun_a2_text"
+        }
+      ]
+    },
+    "t_82304a6d": {
+      "value": "● 峰值削峰 · 已启用",
+      "usedBy": [
+        {
+          "page": "Main",
+          "widget": "peak_cut_text"
+        },
+        {
+          "page": "Dispatch",
+          "widget": "peak_cut_text_d"
+        }
+      ]
+    },
+    "t_83839441": {
+      "value": "储能 SOC 63 %",
+      "usedBy": [
+        {
+          "page": "Main",
+          "widget": "kpi_soc"
+        }
+      ]
+    },
+    "t_8783b6b9": {
+      "value": "EV-05 枪 · 充电 27.8 kWh · ¥38.90 · 已结算",
+      "usedBy": [
+        {
+          "page": "Orders",
+          "widget": "ord_row4"
+        }
+      ]
+    },
+    "t_8ac4151f": {
+      "value": "今日订单 42 笔",
+      "usedBy": [
+        {
+          "page": "Orders",
+          "widget": "ord_kpi_count"
+        }
+      ]
+    },
+    "t_95ac0ce3": {
+      "value": "复位",
+      "usedBy": [
+        {
+          "page": "Terminals",
+          "widget": "btn_a1_reset"
+        }
+      ]
+    },
+    "t_979d23de": {
+      "value": "▶ 启动",
+      "usedBy": [
+        {
+          "page": "Terminals",
+          "widget": "btn_b1_start"
+        }
+      ]
+    },
+    "t_9f5317c6": {
+      "value": "◆ AI",
+      "usedBy": [
+        {
+          "page": "Main",
+          "widget": "ai_badge"
+        },
+        {
+          "page": "Terminals",
+          "widget": "ai_badge"
+        },
+        {
+          "page": "Dispatch",
+          "widget": "ai_badge"
+        },
+        {
+          "page": "Orders",
+          "widget": "ai_badge"
+        }
+      ]
+    },
+    "t_a3c8220e": {
+      "value": "调度动作",
+      "usedBy": [
+        {
+          "page": "Dispatch",
+          "widget": "disp_act_title"
+        }
+      ]
+    },
+    "t_a77b0ff6": {
+      "value": "当前策略：削峰优先",
+      "usedBy": [
+        {
+          "page": "Dispatch",
+          "widget": "strategy_hint"
+        }
+      ]
+    },
+    "t_a808aec7": {
+      "value": "EV-03 枪 · 充电 38.2 kWh · ¥52.10 · 已结算",
+      "usedBy": [
+        {
+          "page": "Orders",
+          "widget": "ord_row2"
+        }
+      ]
+    },
+    "t_a9073db8": {
+      "value": "◆ 充电终端 · 枪口控制",
+      "usedBy": [
+        {
+          "page": "Terminals",
+          "widget": "term_title"
+        }
+      ]
+    },
+    "t_aa1414e0": {
+      "value": "● 2 枪充电中 · 1 枪空闲 · 储能簇运行",
+      "usedBy": [
+        {
+          "page": "Main",
+          "widget": "guns_hint"
+        }
+      ]
+    },
+    "t_ac7981f4": {
+      "value": "本月收入  ¥68,930",
+      "usedBy": [
+        {
+          "page": "Orders",
+          "widget": "settle_month"
+        }
+      ]
+    },
+    "t_acc0078d": {
+      "value": "快捷策略开关组",
+      "usedBy": [
+        {
+          "page": "Main",
+          "widget": "quick_title"
+        }
+      ]
+    },
+    "t_ad1d25ae": {
+      "value": "削峰优先",
+      "usedBy": [
+        {
+          "page": "Dispatch",
+          "widget": "dd_strategy"
+        }
+      ]
+    },
+    "t_b120811d": {
+      "value": "储能补偿与谷段策略",
+      "usedBy": [
+        {
+          "page": "Dispatch",
+          "widget": "comp_title"
+        }
+      ]
+    },
+    "t_b313c2cd": {
+      "value": "EV-02 枪 · 充电 51.0 kWh · ¥71.40 · 待结算",
+      "usedBy": [
+        {
+          "page": "Orders",
+          "widget": "ord_row3"
+        }
+      ]
+    },
+    "t_b6ebe6db": {
+      "value": "● 今日订单 42 笔 · 已结算 38 笔",
+      "usedBy": [
+        {
+          "page": "Orders",
+          "widget": "ord_status"
+        }
+      ]
+    },
+    "t_b7922164": {
+      "value": "B1 枪位 · 快充",
+      "usedBy": [
+        {
+          "page": "Terminals",
+          "widget": "gun_b1_title"
+        }
+      ]
+    },
+    "t_b994b6ad": {
+      "value": "420 kW",
+      "usedBy": [
+        {
+          "page": "Dispatch",
+          "widget": "peak_limit_val"
+        }
+      ]
+    },
+    "t_c16644ac": {
+      "value": "● 在线 7 台 · 服务可用率 96%",
+      "usedBy": [
+        {
+          "page": "Main",
+          "widget": "online_badge"
+        }
+      ]
+    },
+    "t_c5ed4d15": {
+      "value": "结算汇总",
+      "usedBy": [
+        {
+          "page": "Orders",
+          "widget": "settle_title"
+        }
+      ]
+    },
+    "t_c6b84a77": {
+      "value": "负荷峰谷与储能补偿曲线",
+      "usedBy": [
+        {
+          "page": "Dispatch",
+          "widget": "trend_pool"
+        }
+      ]
+    },
+    "t_c77a233c": {
+      "value": "▶ 终端",
+      "usedBy": [
+        {
+          "page": "Main",
+          "widget": "nav_terminal"
+        }
+      ]
+    },
+    "t_ccf83ae4": {
+      "value": "● A1枪 · 充电中 62%",
+      "usedBy": [
+        {
+          "page": "Terminals",
+          "widget": "gun_a1_text"
+        }
+      ]
+    },
+    "t_cda5d742": {
+      "value": "近期订单",
+      "usedBy": [
+        {
+          "page": "Orders",
+          "widget": "orders_title"
+        }
+      ]
+    },
+    "t_cf85f899": {
+      "value": "本周收入  ¥16,420",
+      "usedBy": [
+        {
+          "page": "Orders",
+          "widget": "settle_week"
+        }
+      ]
+    },
+    "t_d40be2ee": {
+      "value": "● 2 枪充电中 · 功率池 480kW",
+      "usedBy": [
+        {
+          "page": "Terminals",
+          "widget": "terminal_status"
+        }
+      ]
+    },
+    "t_d7a5bbb1": {
+      "value": "近 12 小时站点功率曲线",
+      "usedBy": [
+        {
+          "page": "Main",
+          "widget": "trend_power"
+        }
+      ]
+    },
+    "t_d889abb3": {
+      "value": "一键结算",
+      "usedBy": [
+        {
+          "page": "Orders",
+          "widget": "btn_settle"
+        }
+      ]
+    },
+    "t_d96b0677": {
+      "value": "■ 订单",
+      "usedBy": [
+        {
+          "page": "Main",
+          "widget": "nav_orders"
+        }
+      ]
+    },
+    "t_de62d2cf": {
+      "value": "实时功率 486.2 kW",
+      "usedBy": [
+        {
+          "page": "Main",
+          "widget": "kpi_power"
+        }
+      ]
+    },
+    "t_eab6ef46": {
+      "value": "◆ 功率调度 · 储能补偿",
+      "usedBy": [
+        {
+          "page": "Dispatch",
+          "widget": "disp_title"
+        }
+      ]
+    },
+    "t_edf50e3b": {
+      "value": "均衡分配",
+      "usedBy": [
+        {
+          "page": "Dispatch",
+          "widget": "dd_strategy"
+        }
+      ]
+    },
+    "t_f4b19b72": {
+      "value": "功率池限制设置",
+      "usedBy": [
+        {
+          "page": "Dispatch",
+          "widget": "peak_title"
+        }
+      ]
+    },
+    "t_f9840b58": {
+      "value": "◆ 功率调度页 · 峰值限制 / 储能补偿 / 谷段策略",
+      "usedBy": [
+        {
+          "page": "Dispatch",
+          "widget": "disp_navbar"
+        }
+      ]
+    },
+    "t_faf92d80": {
+      "value": "A1 枪位 · 快充",
+      "usedBy": [
+        {
+          "page": "Terminals",
+          "widget": "gun_a1_title"
+        }
+      ]
+    },
+    "t_fb1b23ee": {
+      "value": "充电收入 ¥2,486",
+      "usedBy": [
+        {
+          "page": "Orders",
+          "widget": "ord_kpi_rev"
+        }
+      ]
+    },
+    "t_ff54af16": {
+      "value": "枪口运行矩阵",
+      "usedBy": [
+        {
+          "page": "Main",
+          "widget": "guns_title"
+        }
+      ]
+    }
+  }
+}
