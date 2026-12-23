@@ -1,0 +1,32 @@
+# Smart Energy Meter (LVGL 9)
+
+[中文](README_CN.md)
+
+> This demo UI was generated with the **[LVGL AI Creator](https://marketplace.visualstudio.com/items?itemName=highhandli.lvgl-ui-editor)** VS Code extension - one-click AI-generated embedded UIs.
+
+A complete, fully interactive multi-page LVGL 9 UI demo.
+
+Target board: ESP32-C3 small-screen board (240x320).
+
+![page_alarm](docs/images/page_alarm.png)
+![page_detail](docs/images/page_detail.png)
+![page_main](docs/images/page_main.png)
+
+## Layout
+
+```
+ui-project/        editable source UI project
+                   (page models *.lvpage, events.lua, ui_texts.json)
+simulator/         Windows simulator notes (binaries in Releases)
+```
+
+## Interaction
+
+All controls are live: buttons, switches and sliders have real behavior,
+page navigation is complete, and widget state survives page navigation
+through a write-through state registry replayed when pages rebuild.
+
+## Provenance
+
+UI generated with the LVGL AI Creator toolchain; event logic written in Lua
+and transpiled to C.

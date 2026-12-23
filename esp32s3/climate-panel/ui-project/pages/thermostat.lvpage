@@ -1,0 +1,268 @@
+{
+  "kind": "page",
+  "id": "Thermostat",
+  "name": "Thermostat",
+  "file": "pages/thermostat.lvpage",
+  "type": "screen",
+  "width": 480,
+  "height": 480,
+  "bgColor": "#EAF7F0",
+  "children": [
+    {
+      "id": "tc_back",
+      "name": "tc_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 14,
+      "w": 88,
+      "h": 40,
+      "text": "← 返回",
+      "style": {
+        "bgColor": "#537568",
+        "textColor": "#FFFFFF",
+        "fontSize": 15,
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "tc_title",
+      "name": "tc_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 116,
+      "y": 16,
+      "w": 200,
+      "h": 34,
+      "text": "客餐厅温控",
+      "style": {
+        "textColor": "#123A2D",
+        "fontSize": 22,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "tc_led",
+      "name": "tc_led",
+      "type": "led",
+      "kind": "widget",
+      "x": 436,
+      "y": 24,
+      "w": 24,
+      "h": 24,
+      "checked": true,
+      "style": {},
+      "children": []
+    },
+    {
+      "id": "tc_state",
+      "name": "tc_state",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 16,
+      "y": 60,
+      "w": 448,
+      "h": 36,
+      "text": "● 运行中 · 制冷",
+      "style": {
+        "bgColor": "#F8FFFB",
+        "textColor": "#087B59",
+        "fontSize": 15,
+        "textAlign": "center",
+        "borderWidth": 2,
+        "borderColor": "#72AA93",
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "tc_arc",
+      "name": "tc_arc",
+      "type": "meter",
+      "kind": "widget",
+      "x": 130,
+      "y": 106,
+      "w": 220,
+      "h": 200,
+      "text": "23℃",
+      "value": 23.0,
+      "style": {
+        "textColor": "#087B59",
+        "fontSize": 26
+      },
+      "children": []
+    },
+    {
+      "id": "tc_minus",
+      "name": "tc_minus",
+      "type": "button",
+      "kind": "widget",
+      "x": 56,
+      "y": 150,
+      "w": 56,
+      "h": 56,
+      "text": "",
+      "style": {
+        "bgColor": "#F8FFFB",
+        "textColor": "#087B59",
+        "fontSize": 28,
+        "radius": 28,
+        "borderWidth": 2,
+        "borderColor": "#72AA93"
+      },
+      "children": []
+    },
+    {
+      "id": "tc_plus",
+      "name": "tc_plus",
+      "type": "button",
+      "kind": "widget",
+      "x": 368,
+      "y": 150,
+      "w": 56,
+      "h": 56,
+      "text": "+",
+      "style": {
+        "bgColor": "#087B59",
+        "textColor": "#FFFFFF",
+        "fontSize": 28,
+        "radius": 28
+      },
+      "children": []
+    },
+    {
+      "id": "tc_set_val",
+      "name": "tc_set_val",
+      "type": "label",
+      "kind": "widget",
+      "x": 160,
+      "y": 310,
+      "w": 160,
+      "h": 32,
+      "text": "23 ℃",
+      "style": {
+        "textColor": "#123A2D",
+        "fontSize": 22,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "tc_set",
+      "name": "tc_set",
+      "type": "slider",
+      "kind": "widget",
+      "x": 16,
+      "y": 348,
+      "w": 448,
+      "h": 24,
+      "value": 23.0,
+      "style": {},
+      "children": []
+    },
+    {
+      "id": "tc_mode",
+      "name": "tc_mode",
+      "type": "roller",
+      "kind": "widget",
+      "x": 16,
+      "y": 382,
+      "w": 140,
+      "h": 46,
+      "options": [
+        "制冷",
+        "制热",
+        "送风",
+        "自动"
+      ],
+      "style": {
+        "bgColor": "#F8FFFB",
+        "textColor": "#087B59",
+        "fontSize": 15,
+        "borderWidth": 1,
+        "borderColor": "#72AA93",
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "tc_fan_txt",
+      "name": "tc_fan_txt",
+      "type": "label",
+      "kind": "widget",
+      "x": 172,
+      "y": 388,
+      "w": 120,
+      "h": 28,
+      "text": "风速 60%",
+      "style": {
+        "textColor": "#123A2D",
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "tc_fan",
+      "name": "tc_fan",
+      "type": "slider",
+      "kind": "widget",
+      "x": 300,
+      "y": 394,
+      "w": 164,
+      "h": 20,
+      "value": 60.0,
+      "style": {},
+      "children": []
+    },
+    {
+      "id": "tc_fan_bar",
+      "name": "tc_fan_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 172,
+      "y": 420,
+      "w": 128,
+      "h": 10,
+      "value": 60.0,
+      "style": {},
+      "children": []
+    },
+    {
+      "id": "tc_sw_power",
+      "name": "tc_sw_power",
+      "type": "switch",
+      "kind": "widget",
+      "x": 300,
+      "y": 418,
+      "w": 50,
+      "h": 28,
+      "checked": true,
+      "style": {},
+      "children": []
+    },
+    {
+      "id": "tc_boost",
+      "name": "tc_boost",
+      "type": "button",
+      "kind": "widget",
+      "x": 356,
+      "y": 418,
+      "w": 108,
+      "h": 40,
+      "text": "强力模式",
+      "style": {
+        "bgColor": "#F2A33C",
+        "textColor": "#123A2D",
+        "fontSize": 15,
+        "radius": 8
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

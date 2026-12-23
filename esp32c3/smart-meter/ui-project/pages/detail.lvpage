@@ -1,0 +1,258 @@
+{
+  "kind": "page",
+  "id": "Detail",
+  "name": "Detail",
+  "file": "pages/detail.lvpage",
+  "type": "screen",
+  "width": 240,
+  "height": 320,
+  "bgColor": "#f4f5f7",
+  "children": [
+    {
+      "id": "detail_top",
+      "name": "detail_top",
+      "type": "container",
+      "kind": "widget",
+      "x": 8,
+      "y": 8,
+      "w": 224,
+      "h": 32,
+      "style": {
+        "bgColor": "#ffffff",
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#e5e7eb"
+      },
+      "children": [
+        {
+          "id": "btn_back_main",
+          "name": "btn_back_main",
+          "type": "button",
+          "kind": "widget",
+          "x": 4,
+          "y": 4,
+          "w": 44,
+          "h": 24,
+          "text": "◀ 返回",
+          "style": {
+            "bgColor": "#e5e7eb",
+            "textColor": "#111827",
+            "radius": 6,
+            "fontSize": 11
+          },
+          "children": []
+        },
+        {
+          "id": "detail_title",
+          "name": "detail_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 54,
+          "y": 6,
+          "w": 162,
+          "h": 20,
+          "text": "分项用电",
+          "style": {
+            "textColor": "#111827",
+            "fontSize": 14,
+            "textAlign": "right"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "list_share",
+      "name": "list_share",
+      "type": "list",
+      "kind": "widget",
+      "x": 8,
+      "y": 48,
+      "w": 224,
+      "h": 118,
+      "style": {
+        "bgColor": "#ffffff",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#e5e7eb"
+      },
+      "children": []
+    },
+    {
+      "id": "bar_target",
+      "name": "bar_target",
+      "type": "bar",
+      "kind": "widget",
+      "x": 8,
+      "y": 174,
+      "w": 224,
+      "h": 16,
+      "value": 60.0,
+      "style": {
+        "bgColor": "#e5e7eb",
+        "textColor": "#3b82f6",
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "lbl_target",
+      "name": "lbl_target",
+      "type": "label",
+      "kind": "widget",
+      "x": 8,
+      "y": 194,
+      "w": 224,
+      "h": 18,
+      "text": "目标负荷 60 kW",
+      "style": {
+        "textColor": "#6b7280",
+        "fontSize": 12,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "slider_target",
+      "name": "slider_target",
+      "type": "slider",
+      "kind": "widget",
+      "x": 8,
+      "y": 216,
+      "w": 224,
+      "h": 28,
+      "value": 60.0,
+      "style": {
+        "bgColor": "#e5e7eb",
+        "textColor": "#3b82f6"
+      },
+      "valueKey": "target_load",
+      "children": []
+    },
+    {
+      "id": "sw_row",
+      "name": "sw_row",
+      "type": "container",
+      "kind": "widget",
+      "x": 8,
+      "y": 248,
+      "w": 224,
+      "h": 32,
+      "style": {
+        "bgColor": "#ffffff",
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#e5e7eb"
+      },
+      "children": [
+        {
+          "id": "lbl_mode",
+          "name": "lbl_mode",
+          "type": "label",
+          "kind": "widget",
+          "x": 8,
+          "y": 8,
+          "w": 140,
+          "h": 16,
+          "text": "● 自动调度 已开启",
+          "style": {
+            "textColor": "#111827",
+            "fontSize": 12
+          },
+          "children": []
+        },
+        {
+          "id": "sw_auto",
+          "name": "sw_auto",
+          "type": "led",
+          "kind": "widget",
+          "x": 168,
+          "y": 2,
+          "w": 48,
+          "h": 28,
+          "checked": true,
+          "style": {
+            "bgColor": "#10b981",
+            "textColor": "#ffffff"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "nav_detail_row",
+      "name": "nav_detail_row",
+      "type": "container",
+      "kind": "widget",
+      "x": 8,
+      "y": 284,
+      "w": 224,
+      "h": 28,
+      "style": {
+        "bgColor": "#ffffff",
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#e5e7eb"
+      },
+      "children": [
+        {
+          "id": "nav_alarm2",
+          "name": "nav_alarm2",
+          "type": "button",
+          "kind": "widget",
+          "x": 4,
+          "y": 2,
+          "w": 68,
+          "h": 24,
+          "text": "告警",
+          "style": {
+            "bgColor": "#f59e0b",
+            "textColor": "#ffffff",
+            "radius": 6,
+            "fontSize": 12
+          },
+          "children": []
+        },
+        {
+          "id": "nav_main2",
+          "name": "nav_main2",
+          "type": "button",
+          "kind": "widget",
+          "x": 78,
+          "y": 2,
+          "w": 68,
+          "h": 24,
+          "text": "总览",
+          "style": {
+            "bgColor": "#3b82f6",
+            "textColor": "#ffffff",
+            "radius": 6,
+            "fontSize": 12
+          },
+          "children": []
+        },
+        {
+          "id": "nav_detail2b",
+          "name": "nav_detail2b",
+          "type": "button",
+          "kind": "widget",
+          "x": 152,
+          "y": 2,
+          "w": 68,
+          "h": 24,
+          "text": "分项",
+          "style": {
+            "bgColor": "#10b981",
+            "textColor": "#ffffff",
+            "radius": 6,
+            "fontSize": 12
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

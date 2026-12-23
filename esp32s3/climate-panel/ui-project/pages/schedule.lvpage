@@ -1,0 +1,272 @@
+{
+  "kind": "page",
+  "id": "Schedule",
+  "name": "Schedule",
+  "file": "pages/schedule.lvpage",
+  "type": "screen",
+  "width": 480,
+  "height": 480,
+  "bgColor": "#EAF7F0",
+  "children": [
+    {
+      "id": "sched_back",
+      "name": "sched_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 14,
+      "w": 88,
+      "h": 40,
+      "text": "← 返回",
+      "style": {
+        "bgColor": "#537568",
+        "textColor": "#FFFFFF",
+        "fontSize": 15,
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "sched_title",
+      "name": "sched_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 116,
+      "y": 16,
+      "w": 200,
+      "h": 34,
+      "text": "定时计划",
+      "style": {
+        "textColor": "#123A2D",
+        "fontSize": 22,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "sched_led",
+      "name": "sched_led",
+      "type": "led",
+      "kind": "widget",
+      "x": 436,
+      "y": 24,
+      "w": 24,
+      "h": 24,
+      "checked": true,
+      "style": {},
+      "children": []
+    },
+    {
+      "id": "sched_state",
+      "name": "sched_state",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 16,
+      "y": 60,
+      "w": 448,
+      "h": 36,
+      "text": "● 已启用 · 早 06:30 升温至 24℃",
+      "style": {
+        "bgColor": "#F8FFFB",
+        "textColor": "#087B59",
+        "fontSize": 15,
+        "textAlign": "center",
+        "borderWidth": 2,
+        "borderColor": "#72AA93",
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "sched_period",
+      "name": "sched_period",
+      "type": "dropdown",
+      "kind": "widget",
+      "x": 16,
+      "y": 110,
+      "w": 200,
+      "h": 44,
+      "options": [
+        "早晨 06:30 24℃",
+        "午间 12:00 26℃",
+        "夜间 22:30 23℃"
+      ],
+      "style": {
+        "bgColor": "#F8FFFB",
+        "textColor": "#123A2D",
+        "fontSize": 15,
+        "borderWidth": 1,
+        "borderColor": "#72AA93",
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "sched_sw_enable",
+      "name": "sched_sw_enable",
+      "type": "switch",
+      "kind": "widget",
+      "x": 236,
+      "y": 118,
+      "w": 50,
+      "h": 28,
+      "checked": true,
+      "style": {},
+      "children": []
+    },
+    {
+      "id": "sched_away",
+      "name": "sched_away",
+      "type": "switch",
+      "kind": "widget",
+      "x": 300,
+      "y": 118,
+      "w": 50,
+      "h": 28,
+      "style": {},
+      "children": []
+    },
+    {
+      "id": "sched_away_txt",
+      "name": "sched_away_txt",
+      "type": "label",
+      "kind": "widget",
+      "x": 362,
+      "y": 120,
+      "w": 102,
+      "h": 26,
+      "text": "外出模式",
+      "style": {
+        "textColor": "#537568",
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "sched_bar",
+      "name": "sched_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 16,
+      "y": 170,
+      "w": 448,
+      "h": 12,
+      "value": 66.0,
+      "style": {},
+      "children": []
+    },
+    {
+      "id": "sched_chart",
+      "name": "sched_chart",
+      "type": "chart",
+      "kind": "widget",
+      "x": 16,
+      "y": 196,
+      "w": 448,
+      "h": 140,
+      "text": "一周室温达标率 66%",
+      "style": {
+        "bgColor": "#F8FFFB",
+        "textColor": "#123A2D",
+        "fontSize": 14,
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#72AA93"
+      },
+      "children": []
+    },
+    {
+      "id": "sched_save",
+      "name": "sched_save",
+      "type": "button",
+      "kind": "widget",
+      "x": 332,
+      "y": 352,
+      "w": 132,
+      "h": 48,
+      "text": "✓ 保存计划",
+      "style": {
+        "bgColor": "#087B59",
+        "textColor": "#FFFFFF",
+        "fontSize": 16,
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "sched_tip",
+      "name": "sched_tip",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 356,
+      "w": 300,
+      "h": 40,
+      "text": "共 3 条计划 · 今日已执行 1 条",
+      "style": {
+        "textColor": "#537568",
+        "fontSize": 14,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "sched_btn_tc",
+      "name": "sched_btn_tc",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 412,
+      "w": 140,
+      "h": 52,
+      "text": "去温控",
+      "style": {
+        "bgColor": "#3E8E6E",
+        "textColor": "#FFFFFF",
+        "fontSize": 16,
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "sched_btn_air",
+      "name": "sched_btn_air",
+      "type": "button",
+      "kind": "widget",
+      "x": 170,
+      "y": 412,
+      "w": 140,
+      "h": 52,
+      "text": "去新风",
+      "style": {
+        "bgColor": "#5E8C6A",
+        "textColor": "#FFFFFF",
+        "fontSize": 16,
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "sched_btn_set",
+      "name": "sched_btn_set",
+      "type": "button",
+      "kind": "widget",
+      "x": 324,
+      "y": 412,
+      "w": 140,
+      "h": 52,
+      "text": "去设置",
+      "style": {
+        "bgColor": "#537568",
+        "textColor": "#FFFFFF",
+        "fontSize": 16,
+        "radius": 10
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

@@ -1,0 +1,287 @@
+{
+  "kind": "page",
+  "id": "Settings",
+  "name": "Settings",
+  "file": "pages/settings.lvpage",
+  "type": "screen",
+  "width": 480,
+  "height": 480,
+  "bgColor": "#EAF7F0",
+  "children": [
+    {
+      "id": "set_back",
+      "name": "set_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 14,
+      "w": 88,
+      "h": 40,
+      "text": "← 返回",
+      "style": {
+        "bgColor": "#537568",
+        "textColor": "#FFFFFF",
+        "fontSize": 15,
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "set_title",
+      "name": "set_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 116,
+      "y": 16,
+      "w": 200,
+      "h": 34,
+      "text": "面板设置",
+      "style": {
+        "textColor": "#123A2D",
+        "fontSize": 22,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "set_bright_txt",
+      "name": "set_bright_txt",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 70,
+      "w": 120,
+      "h": 28,
+      "text": "亮度 70%",
+      "style": {
+        "textColor": "#123A2D",
+        "fontSize": 15,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "set_bright",
+      "name": "set_bright",
+      "type": "slider",
+      "kind": "widget",
+      "x": 148,
+      "y": 74,
+      "w": 316,
+      "h": 22,
+      "value": 70.0,
+      "style": {},
+      "children": []
+    },
+    {
+      "id": "set_bright_bar",
+      "name": "set_bright_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 16,
+      "y": 104,
+      "w": 448,
+      "h": 10,
+      "value": 70.0,
+      "style": {},
+      "children": []
+    },
+    {
+      "id": "set_sound_txt",
+      "name": "set_sound_txt",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 128,
+      "w": 200,
+      "h": 28,
+      "text": "按键音 · 已开启",
+      "style": {
+        "textColor": "#123A2D",
+        "fontSize": 15,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "set_sw_sound",
+      "name": "set_sw_sound",
+      "type": "switch",
+      "kind": "widget",
+      "x": 414,
+      "y": 128,
+      "w": 50,
+      "h": 28,
+      "checked": true,
+      "style": {},
+      "children": []
+    },
+    {
+      "id": "set_safe_txt",
+      "name": "set_safe_txt",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 170,
+      "w": 220,
+      "h": 28,
+      "text": "离家保护 · 已开启",
+      "style": {
+        "textColor": "#123A2D",
+        "fontSize": 15,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "set_sw_away",
+      "name": "set_sw_away",
+      "type": "switch",
+      "kind": "widget",
+      "x": 414,
+      "y": 170,
+      "w": 50,
+      "h": 28,
+      "checked": true,
+      "style": {},
+      "children": []
+    },
+    {
+      "id": "set_tip",
+      "name": "set_tip",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 212,
+      "w": 448,
+      "h": 36,
+      "text": "固件 V2.4 · 网络已连接",
+      "style": {
+        "bgColor": "#F8FFFB",
+        "textColor": "#537568",
+        "fontSize": 14,
+        "textAlign": "center",
+        "borderWidth": 1,
+        "borderColor": "#72AA93",
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "set_btn_reset",
+      "name": "set_btn_reset",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 264,
+      "w": 448,
+      "h": 52,
+      "text": "⚠ 长按恢复出厂设置",
+      "style": {
+        "bgColor": "#C0392B",
+        "textColor": "#FFFFFF",
+        "fontSize": 16,
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "set_btn_tc",
+      "name": "set_btn_tc",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 336,
+      "w": 140,
+      "h": 52,
+      "text": "温控",
+      "style": {
+        "bgColor": "#087B59",
+        "textColor": "#FFFFFF",
+        "fontSize": 16,
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "set_btn_air",
+      "name": "set_btn_air",
+      "type": "button",
+      "kind": "widget",
+      "x": 170,
+      "y": 336,
+      "w": 140,
+      "h": 52,
+      "text": "新风",
+      "style": {
+        "bgColor": "#3E8E6E",
+        "textColor": "#FFFFFF",
+        "fontSize": 16,
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "set_btn_sched",
+      "name": "set_btn_sched",
+      "type": "button",
+      "kind": "widget",
+      "x": 324,
+      "y": 336,
+      "w": 140,
+      "h": 52,
+      "text": "日程",
+      "style": {
+        "bgColor": "#5E8C6A",
+        "textColor": "#FFFFFF",
+        "fontSize": 16,
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "set_arc",
+      "name": "set_arc",
+      "type": "meter",
+      "kind": "widget",
+      "x": 160,
+      "y": 396,
+      "w": 80,
+      "h": 80,
+      "text": "70%",
+      "value": 70.0,
+      "style": {
+        "textColor": "#087B59",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "set_roller",
+      "name": "set_roller",
+      "type": "label",
+      "kind": "widget",
+      "x": 260,
+      "y": 410,
+      "w": 200,
+      "h": 56,
+      "options": [
+        "中文",
+        "English",
+        "大字模式"
+      ],
+      "style": {
+        "bgColor": "#F8FFFB",
+        "textColor": "#123A2D",
+        "fontSize": 15,
+        "borderWidth": 1,
+        "borderColor": "#72AA93",
+        "radius": 8
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

@@ -17,7 +17,13 @@ navigation through a small write-through state registry you can read in each dem
 | Chip | Demo | Board | Description |
 |---|---|---|---|
 | ESP32-P4 | [energy-charging](esp32p4/energy-charging/) | Waveshare ESP32-P4-WIFI6-Touch-LCD-7B (1024×600 MIPI-DSI) | Energy-storage charging station: three charge guns, battery bank, power dispatch, orders |
-| ESP32-S3 | *(coming soon)* | — | — |
+| ESP32-S3 | [waterpump](esp32s3/waterpump/) | ESP32-S3 4.3" RGB board (800×480) | Water pump station HMI: intake pumps, electric valves, ventilation, flood alarms |
+| ESP32-S3 | [climate-panel](esp32s3/climate-panel/) | ESP32-S3 square-panel board (480×480) | Whole-home climate control: multi-zone thermostat, ventilation, scheduling |
+| ESP32-S3 | [infusion-pump](esp32s3/infusion-pump/) | ESP32-S3 portrait board (320×480) | Infusion pump monitor: real-time rates, occlusion alarms, safety interlocks |
+| ESP32-C3 | [smart-meter](esp32c3/smart-meter/) | ESP32-C3 small-screen board (240×320) | Smart energy meter: consumption monitoring, load control, alerts |
+
+> Demos other than energy-charging currently ship UI project + simulator +
+> screenshots; ESP-IDF firmware ports are being added board by board.
 
 Each demo folder is self-contained: firmware sources, the UI project model it was
 generated from, screenshots, build & flash instructions, and release notes.

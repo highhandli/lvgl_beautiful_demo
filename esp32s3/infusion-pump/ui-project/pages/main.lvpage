@@ -1,0 +1,304 @@
+{
+  "kind": "page",
+  "id": "Main",
+  "name": "Main",
+  "file": "pages/main.lvpage",
+  "type": "screen",
+  "width": 320,
+  "height": 480,
+  "bgColor": "#000000",
+  "children": [
+    {
+      "id": "top_bar",
+      "name": "top_bar",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 8,
+      "w": 200,
+      "h": 30,
+      "text": "输液泵 DEV-001",
+      "style": {
+        "textColor": "#ffffff",
+        "fontSize": 18,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "online_dot",
+      "name": "online_dot",
+      "type": "led",
+      "kind": "widget",
+      "x": 286,
+      "y": 14,
+      "w": 20,
+      "h": 20,
+      "checked": true,
+      "style": {
+        "bgColor": "#00c853"
+      },
+      "children": []
+    },
+    {
+      "id": "pump_1",
+      "name": "pump_1",
+      "type": "device",
+      "kind": "widget",
+      "x": 10,
+      "y": 44,
+      "w": 96,
+      "h": 100,
+      "style": {
+        "backgroundColor": "#111111",
+        "borderColor": "#333333",
+        "borderWidth": 1,
+        "radius": 10
+      },
+      "device": "infusion_pump",
+      "state": "running",
+      "tips": "床边输液泵主体；启动调 ui.device_state(\"pump_1\",\"run\")，暂停调 pause，停止调 stop，复位调 reset。",
+      "children": []
+    },
+    {
+      "id": "status_blk",
+      "name": "status_blk",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 116,
+      "y": 44,
+      "w": 194,
+      "h": 40,
+      "text": "● 运行中 · 患者甲",
+      "style": {
+        "backgroundColor": "#0c1f14",
+        "textColor": "#00c853",
+        "borderColor": "#1d4a2f",
+        "borderWidth": 1,
+        "radius": 8,
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "rate_val",
+      "name": "rate_val",
+      "type": "label",
+      "kind": "widget",
+      "x": 116,
+      "y": 90,
+      "w": 194,
+      "h": 54,
+      "text": "60 mL/h",
+      "style": {
+        "textColor": "#ffffff",
+        "fontSize": 30,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "sub_val",
+      "name": "sub_val",
+      "type": "label",
+      "kind": "widget",
+      "x": 116,
+      "y": 146,
+      "w": 194,
+      "h": 24,
+      "text": "剩余 168 mL · 02:48",
+      "style": {
+        "textColor": "#a0a0a0",
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "rate_arc",
+      "name": "rate_arc",
+      "type": "meter",
+      "kind": "widget",
+      "x": 10,
+      "y": 158,
+      "w": 96,
+      "h": 96,
+      "value": 60.0,
+      "style": {
+        "textColor": "#00c853",
+        "borderColor": "#333333",
+        "borderWidth": 8,
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "trend_chart",
+      "name": "trend_chart",
+      "type": "chart",
+      "kind": "widget",
+      "x": 116,
+      "y": 176,
+      "w": 194,
+      "h": 78,
+      "text": "流速趋势",
+      "style": {
+        "backgroundColor": "#111111",
+        "textColor": "#00c853",
+        "borderColor": "#333333",
+        "borderWidth": 1,
+        "radius": 8,
+        "fontSize": 12
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_blk",
+      "name": "alarm_blk",
+      "type": "sensor_alarm",
+      "kind": "widget",
+      "x": 10,
+      "y": 266,
+      "w": 300,
+      "h": 48,
+      "text": "● 无阻塞 · 气泡监测正常",
+      "checked": true,
+      "style": {
+        "backgroundColor": "#141414",
+        "textColor": "#ffd600",
+        "borderColor": "#4a4127",
+        "borderWidth": 1,
+        "radius": 8,
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_hint",
+      "name": "alarm_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 320,
+      "w": 300,
+      "h": 22,
+      "text": "最近事件 08:12 气泡提示",
+      "style": {
+        "textColor": "#a0a0a0",
+        "fontSize": 12,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "mute_main",
+      "name": "mute_main",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 350,
+      "w": 140,
+      "h": 44,
+      "text": "⚠ 静音 02:00",
+      "style": {
+        "backgroundColor": "#2a2a2a",
+        "textColor": "#ffd600",
+        "borderColor": "#4a4127",
+        "borderWidth": 1,
+        "radius": 8,
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "btn_go_run",
+      "name": "btn_go_run",
+      "type": "button",
+      "kind": "widget",
+      "x": 162,
+      "y": 350,
+      "w": 148,
+      "h": 44,
+      "text": "▶ 运行控制",
+      "style": {
+        "backgroundColor": "#00c853",
+        "textColor": "#0a1a10",
+        "radius": 8,
+        "fontSize": 16
+      },
+      "anim": {
+        "target": "Run"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_go_param",
+      "name": "btn_go_param",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 404,
+      "w": 300,
+      "h": 28,
+      "text": "参数设定与保护开关 ▶",
+      "style": {
+        "backgroundColor": "#1c3a28",
+        "textColor": "#ffffff",
+        "radius": 6,
+        "fontSize": 12
+      },
+      "anim": {
+        "target": "Param"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_run2",
+      "name": "nav_run2",
+      "type": "button",
+      "kind": "widget",
+      "x": 113,
+      "y": 440,
+      "w": 94,
+      "h": 32,
+      "text": "运行",
+      "style": {
+        "backgroundColor": "#1c3a28",
+        "textColor": "#ffffff",
+        "radius": 8,
+        "fontSize": 14
+      },
+      "anim": {
+        "target": "Run"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_param",
+      "name": "nav_param",
+      "type": "button",
+      "kind": "widget",
+      "x": 216,
+      "y": 440,
+      "w": 94,
+      "h": 32,
+      "text": "参数",
+      "style": {
+        "backgroundColor": "#1c3a28",
+        "textColor": "#ffffff",
+        "radius": 8,
+        "fontSize": 14
+      },
+      "anim": {
+        "target": "Param"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": true,
+  "aiGenerated": true
+}

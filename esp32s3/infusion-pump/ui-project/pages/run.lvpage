@@ -1,0 +1,348 @@
+{
+  "kind": "page",
+  "id": "Run",
+  "name": "Run",
+  "file": "pages/run.lvpage",
+  "type": "screen",
+  "width": 320,
+  "height": 480,
+  "bgColor": "#000000",
+  "children": [
+    {
+      "id": "run_title",
+      "name": "run_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 8,
+      "w": 200,
+      "h": 30,
+      "text": "运行控制",
+      "style": {
+        "textColor": "#ffffff",
+        "fontSize": 18,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "run_state",
+      "name": "run_state",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 212,
+      "y": 8,
+      "w": 98,
+      "h": 30,
+      "text": "● 运行中",
+      "style": {
+        "backgroundColor": "#0c1f14",
+        "textColor": "#00c853",
+        "borderColor": "#1d4a2f",
+        "borderWidth": 1,
+        "radius": 8,
+        "fontSize": 13,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "phase_title",
+      "name": "phase_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 46,
+      "w": 94,
+      "h": 22,
+      "text": "运行阶段",
+      "style": {
+        "textColor": "#a0a0a0",
+        "fontSize": 13,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "phase_list",
+      "name": "phase_list",
+      "type": "list",
+      "kind": "widget",
+      "x": 10,
+      "y": 70,
+      "w": 94,
+      "h": 76,
+      "style": {
+        "backgroundColor": "#111111",
+        "borderColor": "#333333",
+        "borderWidth": 1,
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "pump_run",
+      "name": "pump_run",
+      "type": "device",
+      "kind": "widget",
+      "x": 112,
+      "y": 46,
+      "w": 96,
+      "h": 100,
+      "style": {
+        "backgroundColor": "#111111",
+        "borderColor": "#333333",
+        "borderWidth": 1,
+        "radius": 10
+      },
+      "device": "infusion_pump",
+      "state": "running",
+      "tips": "命令源：启动->run，暂停->pause，停止->stop，复位->reset，均由下方按钮触发。",
+      "children": []
+    },
+    {
+      "id": "occl_val",
+      "name": "occl_val",
+      "type": "label",
+      "kind": "widget",
+      "x": 216,
+      "y": 46,
+      "w": 94,
+      "h": 24,
+      "text": "● 无阻塞",
+      "style": {
+        "textColor": "#00c853",
+        "fontSize": 13,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "vol_val",
+      "name": "vol_val",
+      "type": "label",
+      "kind": "widget",
+      "x": 216,
+      "y": 72,
+      "w": 94,
+      "h": 40,
+      "text": "168 mL",
+      "style": {
+        "textColor": "#ffffff",
+        "fontSize": 20,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "rate_title",
+      "name": "rate_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 160,
+      "w": 150,
+      "h": 22,
+      "text": "流速调节 mL/h",
+      "style": {
+        "textColor": "#a0a0a0",
+        "fontSize": 13,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "rate_val_2",
+      "name": "rate_val_2",
+      "type": "label",
+      "kind": "widget",
+      "x": 200,
+      "y": 158,
+      "w": 110,
+      "h": 26,
+      "text": "60 mL/h",
+      "style": {
+        "textColor": "#00c853",
+        "fontSize": 16,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "rate_slider",
+      "name": "rate_slider",
+      "type": "slider",
+      "kind": "widget",
+      "x": 10,
+      "y": 186,
+      "w": 300,
+      "h": 28,
+      "value": 60.0,
+      "style": {
+        "backgroundColor": "#1c1c1c",
+        "textColor": "#00c853",
+        "radius": 6
+      },
+      "children": []
+    },
+    {
+      "id": "vol_bar",
+      "name": "vol_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 10,
+      "y": 222,
+      "w": 300,
+      "h": 16,
+      "value": 72.0,
+      "style": {
+        "backgroundColor": "#1c1c1c",
+        "textColor": "#00c853",
+        "borderColor": "#333333",
+        "borderWidth": 1,
+        "radius": 6
+      },
+      "children": []
+    },
+    {
+      "id": "vol_hint",
+      "name": "vol_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 242,
+      "w": 300,
+      "h": 20,
+      "text": "已输注 168 mL / 232 mL",
+      "style": {
+        "textColor": "#a0a0a0",
+        "fontSize": 12,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_start",
+      "name": "btn_start",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 270,
+      "w": 140,
+      "h": 48,
+      "text": "▶ 启动",
+      "style": {
+        "backgroundColor": "#00c853",
+        "textColor": "#0a1a10",
+        "radius": 10,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "btn_pause",
+      "name": "btn_pause",
+      "type": "button",
+      "kind": "widget",
+      "x": 170,
+      "y": 270,
+      "w": 140,
+      "h": 48,
+      "text": "▲ 暂停",
+      "style": {
+        "backgroundColor": "#2a2a2a",
+        "textColor": "#ffd600",
+        "borderColor": "#4a4127",
+        "borderWidth": 1,
+        "radius": 10,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "btn_stop",
+      "name": "btn_stop",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 326,
+      "w": 140,
+      "h": 48,
+      "text": "■ 停止",
+      "style": {
+        "backgroundColor": "#3a1212",
+        "textColor": "#ff1744",
+        "borderColor": "#5a1a1a",
+        "borderWidth": 1,
+        "radius": 10,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "btn_reset",
+      "name": "btn_reset",
+      "type": "button",
+      "kind": "widget",
+      "x": 170,
+      "y": 326,
+      "w": 140,
+      "h": 48,
+      "text": "◆ 复位",
+      "style": {
+        "backgroundColor": "#2a2a2a",
+        "textColor": "#ffffff",
+        "borderColor": "#333333",
+        "borderWidth": 1,
+        "radius": 10,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "btn_back_main",
+      "name": "btn_back_main",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 432,
+      "w": 150,
+      "h": 40,
+      "text": "◀ 返回总览",
+      "style": {
+        "backgroundColor": "#1c1c1c",
+        "textColor": "#ffffff",
+        "radius": 8,
+        "fontSize": 14
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_go_param2",
+      "name": "btn_go_param2",
+      "type": "button",
+      "kind": "widget",
+      "x": 170,
+      "y": 432,
+      "w": 140,
+      "h": 40,
+      "text": "参数设定 ▶",
+      "style": {
+        "backgroundColor": "#1c3a28",
+        "textColor": "#ffffff",
+        "radius": 8,
+        "fontSize": 14
+      },
+      "anim": {
+        "target": "Param"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

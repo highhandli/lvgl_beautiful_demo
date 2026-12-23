@@ -1,0 +1,295 @@
+{
+  "kind": "page",
+  "id": "Air",
+  "name": "Air",
+  "file": "pages/air.lvpage",
+  "type": "screen",
+  "width": 480,
+  "height": 480,
+  "bgColor": "#EAF7F0",
+  "children": [
+    {
+      "id": "air_back",
+      "name": "air_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 14,
+      "w": 88,
+      "h": 40,
+      "text": "← 返回",
+      "style": {
+        "bgColor": "#537568",
+        "textColor": "#FFFFFF",
+        "fontSize": 15,
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "air_title",
+      "name": "air_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 116,
+      "y": 16,
+      "w": 200,
+      "h": 34,
+      "text": "新风净化",
+      "style": {
+        "textColor": "#123A2D",
+        "fontSize": 22,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "air_led",
+      "name": "air_led",
+      "type": "led",
+      "kind": "widget",
+      "x": 436,
+      "y": 24,
+      "w": 24,
+      "h": 24,
+      "checked": true,
+      "style": {},
+      "children": []
+    },
+    {
+      "id": "air_state",
+      "name": "air_state",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 16,
+      "y": 60,
+      "w": 448,
+      "h": 36,
+      "text": "● 净化中 · 自动",
+      "style": {
+        "bgColor": "#F8FFFB",
+        "textColor": "#2F7D4E",
+        "fontSize": 15,
+        "textAlign": "center",
+        "borderWidth": 2,
+        "borderColor": "#72AA93",
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "air_pm",
+      "name": "air_pm",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 16,
+      "y": 106,
+      "w": 216,
+      "h": 96,
+      "text": "PM2.518 g/m³",
+      "style": {
+        "bgColor": "#F8FFFB",
+        "textColor": "#087B59",
+        "fontSize": 18,
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#72AA93"
+      },
+      "children": []
+    },
+    {
+      "id": "air_co2",
+      "name": "air_co2",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 248,
+      "y": 106,
+      "w": 216,
+      "h": 96,
+      "text": "CO680 ppm",
+      "style": {
+        "bgColor": "#F8FFFB",
+        "textColor": "#2F7D4E",
+        "fontSize": 18,
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#72AA93"
+      },
+      "children": []
+    },
+    {
+      "id": "air_fan_txt",
+      "name": "air_fan_txt",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 218,
+      "w": 120,
+      "h": 28,
+      "text": "风量 60%",
+      "style": {
+        "textColor": "#123A2D",
+        "fontSize": 15,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "air_fan",
+      "name": "air_fan",
+      "type": "slider",
+      "kind": "widget",
+      "x": 148,
+      "y": 222,
+      "w": 316,
+      "h": 22,
+      "value": 60.0,
+      "style": {},
+      "children": []
+    },
+    {
+      "id": "air_fan_bar",
+      "name": "air_fan_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 16,
+      "y": 252,
+      "w": 448,
+      "h": 10,
+      "value": 60.0,
+      "style": {},
+      "children": []
+    },
+    {
+      "id": "air_vent_txt",
+      "name": "air_vent_txt",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 274,
+      "w": 120,
+      "h": 28,
+      "text": "开度 42%",
+      "style": {
+        "textColor": "#123A2D",
+        "fontSize": 15,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "air_vent",
+      "name": "air_vent",
+      "type": "slider",
+      "kind": "widget",
+      "x": 148,
+      "y": 278,
+      "w": 316,
+      "h": 22,
+      "value": 42.0,
+      "style": {},
+      "children": []
+    },
+    {
+      "id": "air_vent_bar",
+      "name": "air_vent_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 16,
+      "y": 308,
+      "w": 448,
+      "h": 10,
+      "value": 42.0,
+      "style": {},
+      "children": []
+    },
+    {
+      "id": "air_auto",
+      "name": "air_auto",
+      "type": "switch",
+      "kind": "widget",
+      "x": 16,
+      "y": 332,
+      "w": 50,
+      "h": 28,
+      "checked": true,
+      "style": {},
+      "children": []
+    },
+    {
+      "id": "air_sw_purifier",
+      "name": "air_sw_purifier",
+      "type": "switch",
+      "kind": "widget",
+      "x": 80,
+      "y": 332,
+      "w": 50,
+      "h": 28,
+      "checked": true,
+      "style": {},
+      "children": []
+    },
+    {
+      "id": "air_boost",
+      "name": "air_boost",
+      "type": "button",
+      "kind": "widget",
+      "x": 148,
+      "y": 326,
+      "w": 120,
+      "h": 44,
+      "text": "强力净化",
+      "style": {
+        "bgColor": "#087B59",
+        "textColor": "#FFFFFF",
+        "fontSize": 15,
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "air_tip",
+      "name": "air_tip",
+      "type": "label",
+      "kind": "widget",
+      "x": 280,
+      "y": 332,
+      "w": 184,
+      "h": 40,
+      "text": "✓ 自动联动已开",
+      "style": {
+        "bgColor": "#F8FFFB",
+        "textColor": "#537568",
+        "fontSize": 14,
+        "textAlign": "center",
+        "borderWidth": 1,
+        "borderColor": "#72AA93",
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "air_chart",
+      "name": "air_chart",
+      "type": "sensor_chart",
+      "kind": "widget",
+      "x": 16,
+      "y": 384,
+      "w": 448,
+      "h": 80,
+      "text": "PM2.5 小时趋势",
+      "style": {
+        "bgColor": "#F8FFFB",
+        "textColor": "#123A2D",
+        "fontSize": 14,
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#72AA93"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}
