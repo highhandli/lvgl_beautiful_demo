@@ -1,0 +1,199 @@
+{
+  "kind": "page",
+  "id": "Trend",
+  "name": "Trend",
+  "file": "pages/trend.lvpage",
+  "type": "screen",
+  "width": 480,
+  "height": 480,
+  "bgColor": "#10171D",
+  "children": [
+    {
+      "id": "trend_header",
+      "name": "trend_header",
+      "type": "label",
+      "kind": "widget",
+      "x": 12,
+      "y": 10,
+      "w": 300,
+      "h": 30,
+      "text": "◀ 昼夜环境曲线",
+      "style": {
+        "textColor": "#F5FAFC",
+        "fontSize": 18
+      },
+      "children": []
+    },
+    {
+      "id": "trend_back",
+      "name": "trend_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 396,
+      "y": 8,
+      "w": 72,
+      "h": 32,
+      "text": "返回",
+      "style": {
+        "backgroundColor": "#1f3340",
+        "textColor": "#F5FAFC",
+        "radius": 6,
+        "fontSize": 14
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    },
+    {
+      "id": "kpi_temp",
+      "name": "kpi_temp",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 12,
+      "y": 52,
+      "w": 144,
+      "h": 80,
+      "text": "日均温 22.8 ℃",
+      "style": {
+        "backgroundColor": "#1C2C36",
+        "textColor": "#42C7EA",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#3F4E59",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "kpi_hum",
+      "name": "kpi_hum",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 168,
+      "y": 52,
+      "w": 144,
+      "h": 80,
+      "text": "日均湿度 64 %",
+      "style": {
+        "backgroundColor": "#1C2C36",
+        "textColor": "#22d38a",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#2f4b48",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "kpi_light",
+      "name": "kpi_light",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 324,
+      "y": 52,
+      "w": 144,
+      "h": 80,
+      "text": "积温↑1.8 ℃",
+      "style": {
+        "backgroundColor": "#1C2C36",
+        "textColor": "#FFB548",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#4a4127",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "sensor_chart_main",
+      "name": "sensor_chart_main",
+      "type": "sensor_chart",
+      "kind": "widget",
+      "x": 12,
+      "y": 144,
+      "w": 456,
+      "h": 200,
+      "text": "温度 / 光照 昼夜变化",
+      "style": {
+        "bgColor": "#182630",
+        "textColor": "#42C7EA",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#3F4E59",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "trend_hint",
+      "name": "trend_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 12,
+      "y": 352,
+      "w": 300,
+      "h": 22,
+      "text": "采样间隔 10 分钟",
+      "style": {
+        "textColor": "#92A1AA",
+        "fontSize": 13
+      },
+      "children": []
+    },
+    {
+      "id": "btn_export",
+      "name": "btn_export",
+      "type": "button",
+      "kind": "widget",
+      "x": 324,
+      "y": 348,
+      "w": 144,
+      "h": 40,
+      "text": "导出数据",
+      "style": {
+        "backgroundColor": "#42C7EA",
+        "textColor": "#06181f",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "trend_temp_arc",
+      "name": "trend_temp_arc",
+      "type": "meter",
+      "kind": "widget",
+      "x": 12,
+      "y": 396,
+      "w": 80,
+      "h": 80,
+      "value": 55.0,
+      "style": {
+        "textColor": "#42C7EA",
+        "fontSize": 12
+      },
+      "children": []
+    },
+    {
+      "id": "trend_desc",
+      "name": "trend_desc",
+      "type": "label",
+      "kind": "widget",
+      "x": 240,
+      "y": 400,
+      "w": 228,
+      "h": 60,
+      "text": "夜间低温触发了补光，白天湿帘降温时段约占 3 小时。",
+      "style": {
+        "textColor": "#92A1AA",
+        "fontSize": 13,
+        "textAlign": "left"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "page",
+  "id": "Settings",
+  "name": "Settings",
+  "file": "pages/settings.lvpage",
+  "type": "screen",
+  "width": 800,
+  "height": 480,
+  "bgColor": "#F4F5F5",
+  "children": [
+    {
+      "id": "settings_header",
+      "name": "settings_header",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 14,
+      "w": 420,
+      "h": 28,
+      "text": "◆ 面板设置 · 1208 房",
+      "style": {
+        "fontSize": 24,
+        "textColor": "#20282C"
+      },
+      "children": []
+    },
+    {
+      "id": "settings_status",
+      "name": "settings_status",
+      "type": "label",
+      "kind": "widget",
+      "x": 470,
+      "y": 18,
+      "w": 310,
+      "h": 24,
+      "text": "● 系统正常",
+      "style": {
+        "fontSize": 15,
+        "textColor": "#157E91",
+        "textAlign": "right"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

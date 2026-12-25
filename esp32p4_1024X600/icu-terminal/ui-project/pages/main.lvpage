@@ -1,0 +1,525 @@
+{
+  "kind": "page",
+  "id": "Main",
+  "name": "Main",
+  "file": "pages/main.lvpage",
+  "type": "screen",
+  "width": 1024,
+  "height": 600,
+  "bgColor": "#0B1020",
+  "children": [
+    {
+      "id": "brand",
+      "name": "brand",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 16,
+      "w": 340,
+      "h": 36,
+      "text": "MEDIVEIL 重症监护终端",
+      "style": {
+        "textColor": "#F6F1FF",
+        "fontSize": 24,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "clock",
+      "name": "clock",
+      "type": "label",
+      "kind": "widget",
+      "x": 820,
+      "y": 16,
+      "w": 184,
+      "h": 36,
+      "text": "09:41 · 床旁 A",
+      "style": {
+        "textColor": "#B9B3D7",
+        "fontSize": 16,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "kpi_card",
+      "name": "kpi_card",
+      "type": "container",
+      "kind": "widget",
+      "x": 20,
+      "y": 64,
+      "w": 984,
+      "h": 92,
+      "style": {
+        "backgroundColor": "#171E38",
+        "radius": 14,
+        "borderWidth": 1,
+        "borderColor": "#473B67",
+        "padAll": 10
+      },
+      "children": [
+        {
+          "id": "kpi_pump",
+          "name": "kpi_pump",
+          "type": "label",
+          "kind": "widget",
+          "x": 10,
+          "y": 10,
+          "w": 220,
+          "h": 28,
+          "text": "输液泵 · 运行中",
+          "style": {
+            "textColor": "#5BE0A2",
+            "fontSize": 18
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_pump_val",
+          "name": "kpi_pump_val",
+          "type": "label",
+          "kind": "widget",
+          "x": 10,
+          "y": 44,
+          "w": 220,
+          "h": 34,
+          "text": "42 mL/h",
+          "style": {
+            "textColor": "#F6F1FF",
+            "fontSize": 26
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_vent",
+          "name": "kpi_vent",
+          "type": "label",
+          "kind": "widget",
+          "x": 300,
+          "y": 10,
+          "w": 220,
+          "h": 28,
+          "text": "呼吸机 · 运行中",
+          "style": {
+            "textColor": "#A63AF5",
+            "fontSize": 18
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_vent_val",
+          "name": "kpi_vent_val",
+          "type": "label",
+          "kind": "widget",
+          "x": 300,
+          "y": 44,
+          "w": 220,
+          "h": 34,
+          "text": "14 bpm",
+          "style": {
+            "textColor": "#F6F1FF",
+            "fontSize": 26
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_alarm",
+          "name": "kpi_alarm",
+          "type": "label",
+          "kind": "widget",
+          "x": 600,
+          "y": 10,
+          "w": 220,
+          "h": 28,
+          "text": "待处理报警",
+          "style": {
+            "textColor": "#FF5F76",
+            "fontSize": 18
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_alarm_val",
+          "name": "kpi_alarm_val",
+          "type": "label",
+          "kind": "widget",
+          "x": 600,
+          "y": 44,
+          "w": 220,
+          "h": 34,
+          "text": "2 条",
+          "style": {
+            "textColor": "#FF5F76",
+            "fontSize": 26
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_ok",
+          "name": "kpi_ok",
+          "type": "label",
+          "kind": "widget",
+          "x": 838,
+          "y": 28,
+          "w": 130,
+          "h": 40,
+          "text": "● 系统正常",
+          "style": {
+            "backgroundColor": "#223B39",
+            "textColor": "#5BE0A2",
+            "radius": 10,
+            "fontSize": 16,
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "pump_zone",
+      "name": "pump_zone",
+      "type": "container",
+      "kind": "widget",
+      "x": 20,
+      "y": 172,
+      "w": 300,
+      "h": 236,
+      "style": {
+        "backgroundColor": "#171E38",
+        "radius": 16,
+        "borderWidth": 1,
+        "borderColor": "#473B67",
+        "padAll": 12
+      },
+      "children": [
+        {
+          "id": "pump_icon",
+          "name": "pump_icon",
+          "type": "animimg",
+          "kind": "widget",
+          "x": 96,
+          "y": 14,
+          "w": 100,
+          "h": 110,
+          "device": "infusion_pump",
+          "state": "running",
+          "tips": "由启动/停止/复位按钮调 ui.device_state(pump_main,...) 切换",
+          "children": [],
+          "frames": [
+            "devstate_infusion_pump_fault.png",
+            "devstate_infusion_pump_run.png",
+            "devstate_infusion_pump_stop.png"
+          ],
+          "src": "devstate_infusion_pump_fault.png"
+        },
+        {
+          "id": "pump_state_mini",
+          "name": "pump_state_mini",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 134,
+          "w": 260,
+          "h": 26,
+          "text": "● 运行中",
+          "style": {
+            "textColor": "#5BE0A2",
+            "fontSize": 16,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "pump_rate_mini",
+          "name": "pump_rate_mini",
+          "type": "sensor_status",
+          "kind": "widget",
+          "x": 20,
+          "y": 166,
+          "w": 260,
+          "h": 40,
+          "text": "速率 42 mL/h · 剩余 168 mL",
+          "style": {
+            "backgroundColor": "#223B39",
+            "textColor": "#5BE0A2",
+            "radius": 10,
+            "fontSize": 15,
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "vent_zone",
+      "name": "vent_zone",
+      "type": "container",
+      "kind": "widget",
+      "x": 340,
+      "y": 172,
+      "w": 300,
+      "h": 236,
+      "style": {
+        "backgroundColor": "#171E38",
+        "radius": 16,
+        "borderWidth": 1,
+        "borderColor": "#473B67",
+        "padAll": 12
+      },
+      "children": [
+        {
+          "id": "vent_icon",
+          "name": "vent_icon",
+          "type": "animimg",
+          "kind": "widget",
+          "x": 96,
+          "y": 14,
+          "w": 100,
+          "h": 110,
+          "device": "ventilator",
+          "state": "running",
+          "tips": "由启动/停止/复位按钮调 ui.device_state(vent_main,...) 切换",
+          "children": [],
+          "frames": [
+            "devstate_ventilator_fault.png",
+            "devstate_ventilator_run.png",
+            "devstate_ventilator_stop.png"
+          ],
+          "src": "devstate_ventilator_fault.png"
+        },
+        {
+          "id": "vent_state_mini",
+          "name": "vent_state_mini",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 134,
+          "w": 260,
+          "h": 26,
+          "text": "● 运行中",
+          "style": {
+            "textColor": "#A63AF5",
+            "fontSize": 16,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "vent_param_mini",
+          "name": "vent_param_mini",
+          "type": "sensor_status",
+          "kind": "widget",
+          "x": 20,
+          "y": 166,
+          "w": 260,
+          "h": 40,
+          "text": "潮气量 480 mL · PEEP 5",
+          "style": {
+            "backgroundColor": "#2A2447",
+            "textColor": "#C7A9FF",
+            "radius": 10,
+            "fontSize": 15,
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "trend_zone",
+      "name": "trend_zone",
+      "type": "container",
+      "kind": "widget",
+      "x": 660,
+      "y": 172,
+      "w": 344,
+      "h": 236,
+      "style": {
+        "backgroundColor": "#171E38",
+        "radius": 16,
+        "borderWidth": 1,
+        "borderColor": "#473B67",
+        "padAll": 10
+      },
+      "children": [
+        {
+          "id": "trend_chart",
+          "name": "trend_chart",
+          "type": "chart",
+          "kind": "widget",
+          "x": 8,
+          "y": 8,
+          "w": 326,
+          "h": 150,
+          "text": "近 30 分钟 血流速率",
+          "style": {
+            "backgroundColor": "#12172C",
+            "radius": 10,
+            "textColor": "#B9B3D7",
+            "fontSize": 14
+          },
+          "children": []
+        },
+        {
+          "id": "trend_note",
+          "name": "trend_note",
+          "type": "label",
+          "kind": "widget",
+          "x": 8,
+          "y": 168,
+          "w": 240,
+          "h": 28,
+          "text": "波动 ±3 mL/h · 稳定",
+          "style": {
+            "textColor": "#8E8AA7",
+            "fontSize": 14
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_led1",
+          "name": "alarm_led1",
+          "type": "led",
+          "kind": "widget",
+          "x": 300,
+          "y": 170,
+          "w": 24,
+          "h": 24,
+          "checked": true,
+          "style": {
+            "bgColor": "#FF5F76"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "nav_row",
+      "name": "nav_row",
+      "type": "container",
+      "kind": "widget",
+      "x": 20,
+      "y": 424,
+      "w": 984,
+      "h": 64,
+      "style": {
+        "backgroundColor": "#12172C",
+        "radius": 14,
+        "borderWidth": 1,
+        "borderColor": "#473B67",
+        "padAll": 6
+      },
+      "children": [
+        {
+          "id": "nav_infusion",
+          "name": "nav_infusion",
+          "type": "button",
+          "kind": "widget",
+          "x": 6,
+          "y": 8,
+          "w": 232,
+          "h": 48,
+          "text": "◀ 输液控制",
+          "style": {
+            "backgroundColor": "#A63AF5",
+            "textColor": "#FFFFFF",
+            "radius": 12,
+            "fontSize": 17
+          },
+          "children": []
+        },
+        {
+          "id": "nav_vent",
+          "name": "nav_vent",
+          "type": "button",
+          "kind": "widget",
+          "x": 252,
+          "y": 8,
+          "w": 232,
+          "h": 48,
+          "text": "▲ 呼吸支持",
+          "style": {
+            "backgroundColor": "#F06EDC",
+            "textColor": "#FFFFFF",
+            "radius": 12,
+            "fontSize": 17
+          },
+          "children": []
+        },
+        {
+          "id": "nav_alarm",
+          "name": "nav_alarm",
+          "type": "button",
+          "kind": "widget",
+          "x": 498,
+          "y": 8,
+          "w": 232,
+          "h": 48,
+          "text": "⚠ 报警记录",
+          "style": {
+            "backgroundColor": "#FF5F76",
+            "textColor": "#FFFFFF",
+            "radius": 12,
+            "fontSize": 17
+          },
+          "children": []
+        },
+        {
+          "id": "nav_settings",
+          "name": "nav_settings",
+          "type": "button",
+          "kind": "widget",
+          "x": 744,
+          "y": 8,
+          "w": 228,
+          "h": 48,
+          "text": " 参数设置",
+          "style": {
+            "backgroundColor": "#473B67",
+            "textColor": "#F1E9FF",
+            "radius": 12,
+            "fontSize": 17
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "live_badge",
+      "name": "live_badge",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 500,
+      "w": 200,
+      "h": 28,
+      "text": "● LIVE 实时采集中",
+      "style": {
+        "textColor": "#5BE0A2",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "bed_info",
+      "name": "bed_info",
+      "type": "label",
+      "kind": "widget",
+      "x": 820,
+      "y": 500,
+      "w": 184,
+      "h": 28,
+      "text": "床位 A-03 · 护士 A",
+      "style": {
+        "textColor": "#8E8AA7",
+        "fontSize": 15,
+        "textAlign": "right"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": true,
+  "aiGenerated": true
+}

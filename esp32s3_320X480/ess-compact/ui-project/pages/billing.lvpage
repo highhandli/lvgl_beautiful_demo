@@ -1,0 +1,302 @@
+{
+  "kind": "page",
+  "id": "Billing",
+  "name": "Billing",
+  "file": "pages/billing.lvpage",
+  "type": "screen",
+  "width": 320,
+  "height": 480,
+  "bgColor": "#f7f7f5",
+  "children": [
+    {
+      "id": "bill_title",
+      "name": "bill_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 12,
+      "w": 220,
+      "h": 24,
+      "text": "订单对账 · 今日结算",
+      "style": {
+        "textColor": "#18181b",
+        "fontSize": 17,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_back_home4",
+      "name": "btn_back_home4",
+      "type": "button",
+      "kind": "widget",
+      "x": 248,
+      "y": 10,
+      "w": 62,
+      "h": 28,
+      "text": "◀ 返回",
+      "style": {
+        "bgColor": "#ffffff",
+        "textColor": "#71717a",
+        "fontSize": 13,
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#e4e4e7"
+      },
+      "children": []
+    },
+    {
+      "id": "bill_kpi",
+      "name": "bill_kpi",
+      "type": "container",
+      "kind": "widget",
+      "x": 10,
+      "y": 48,
+      "w": 300,
+      "h": 78,
+      "style": {
+        "bgColor": "#ffffff",
+        "radius": 12,
+        "borderWidth": 1,
+        "borderColor": "#e4e4e7"
+      },
+      "children": [
+        {
+          "id": "kpi_income_label",
+          "name": "kpi_income_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 10,
+          "w": 130,
+          "h": 16,
+          "text": "充电收入",
+          "style": {
+            "textColor": "#71717a",
+            "fontSize": 12,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_income_val",
+          "name": "kpi_income_val",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 30,
+          "w": 130,
+          "h": 24,
+          "text": "¥2,880",
+          "style": {
+            "textColor": "#18181b",
+            "fontSize": 20,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_income_trend",
+          "name": "kpi_income_trend",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 54,
+          "w": 130,
+          "h": 16,
+          "text": "↑ 8.2% 环比",
+          "style": {
+            "textColor": "#16a34a",
+            "fontSize": 12,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_fee_label",
+          "name": "kpi_fee_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 158,
+          "y": 10,
+          "w": 130,
+          "h": 16,
+          "text": "服务费收入",
+          "style": {
+            "textColor": "#71717a",
+            "fontSize": 12,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_fee_val",
+          "name": "kpi_fee_val",
+          "type": "label",
+          "kind": "widget",
+          "x": 158,
+          "y": 30,
+          "w": 130,
+          "h": 24,
+          "text": "¥1,320",
+          "style": {
+            "textColor": "#18181b",
+            "fontSize": 20,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_fee_trend",
+          "name": "kpi_fee_trend",
+          "type": "label",
+          "kind": "widget",
+          "x": 158,
+          "y": 54,
+          "w": 130,
+          "h": 16,
+          "text": "↓ 2.1% 环比",
+          "style": {
+            "textColor": "#dc2626",
+            "fontSize": 12,
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "filter_card",
+      "name": "filter_card",
+      "type": "container",
+      "kind": "widget",
+      "x": 10,
+      "y": 136,
+      "w": 300,
+      "h": 62,
+      "style": {
+        "bgColor": "#ffffff",
+        "radius": 12,
+        "borderWidth": 1,
+        "borderColor": "#e4e4e7"
+      },
+      "children": [
+        {
+          "id": "period_state",
+          "name": "period_state",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 8,
+          "w": 160,
+          "h": 16,
+          "text": "统计周期 · 今日",
+          "style": {
+            "textColor": "#71717a",
+            "fontSize": 12,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "period_roller",
+          "name": "period_roller",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 26,
+          "w": 150,
+          "h": 30,
+          "options": [
+            "今日",
+            "本周",
+            "本月"
+          ],
+          "style": {
+            "bgColor": "#f7f7f5",
+            "textColor": "#18181b",
+            "fontSize": 13,
+            "radius": 6
+          },
+          "children": []
+        },
+        {
+          "id": "btn_export",
+          "name": "btn_export",
+          "type": "button",
+          "kind": "widget",
+          "x": 176,
+          "y": 26,
+          "w": 112,
+          "h": 30,
+          "text": "导出对账单",
+          "style": {
+            "bgColor": "#2563eb",
+            "textColor": "#ffffff",
+            "fontSize": 13,
+            "radius": 8
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "bill_list",
+      "name": "bill_list",
+      "type": "list",
+      "kind": "widget",
+      "x": 10,
+      "y": 208,
+      "w": 300,
+      "h": 140,
+      "style": {
+        "bgColor": "#ffffff",
+        "radius": 12,
+        "borderWidth": 1,
+        "borderColor": "#e4e4e7"
+      },
+      "children": []
+    },
+    {
+      "id": "export_state",
+      "name": "export_state",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 358,
+      "w": 300,
+      "h": 16,
+      "text": "○ 对账单未生成",
+      "style": {
+        "textColor": "#71717a",
+        "fontSize": 12,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_back_bill",
+      "name": "btn_back_bill",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 432,
+      "w": 300,
+      "h": 38,
+      "text": "◀ 返回总览",
+      "style": {
+        "bgColor": "#18181b",
+        "textColor": "#ffffff",
+        "fontSize": 15,
+        "radius": 8
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

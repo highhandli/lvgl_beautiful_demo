@@ -1,0 +1,397 @@
+{
+  "kind": "page",
+  "id": "CarPanel",
+  "name": "CarPanel",
+  "file": "pages/carPanel.lvpage",
+  "type": "screen",
+  "width": 480,
+  "height": 480,
+  "bgColor": "#f4f5f7",
+  "children": [
+    {
+      "id": "car_title",
+      "name": "car_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 14,
+      "w": 240,
+      "h": 28,
+      "text": "轿厢操控面板",
+      "style": {
+        "textColor": "#111827",
+        "fontSize": 18,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "car_floor",
+      "name": "car_floor",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 48,
+      "w": 120,
+      "h": 60,
+      "text": "01",
+      "style": {
+        "textColor": "#111827",
+        "fontSize": 52,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "car_dir",
+      "name": "car_dir",
+      "type": "label",
+      "kind": "widget",
+      "x": 140,
+      "y": 64,
+      "w": 200,
+      "h": 32,
+      "text": "◇ 已复位待命",
+      "style": {
+        "textColor": "#6b7280",
+        "fontSize": 16,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "car_dev_2",
+      "name": "car_dev_2",
+      "type": "device",
+      "kind": "widget",
+      "x": 356,
+      "y": 44,
+      "w": 96,
+      "h": 100,
+      "device": "elevator",
+      "state": "stopped",
+      "tips": "轿厢主机：上行/下行调 ui.device_state(\"car_dev\",\"run\")，暂停/复位各对应命令",
+      "children": []
+    },
+    {
+      "id": "btn_car_up",
+      "name": "btn_car_up",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 158,
+      "w": 108,
+      "h": 56,
+      "text": "▲ 上行启动",
+      "style": {
+        "bgColor": "#3b82f6",
+        "textColor": "#ffffff",
+        "radius": 10,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "btn_car_down",
+      "name": "btn_car_down",
+      "type": "button",
+      "kind": "widget",
+      "x": 136,
+      "y": 158,
+      "w": 108,
+      "h": 56,
+      "text": "▼ 下行启动",
+      "style": {
+        "bgColor": "#10b981",
+        "textColor": "#ffffff",
+        "radius": 10,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "btn_car_stop",
+      "name": "btn_car_stop",
+      "type": "button",
+      "kind": "widget",
+      "x": 256,
+      "y": 158,
+      "w": 108,
+      "h": 56,
+      "text": "■ 暂停",
+      "style": {
+        "bgColor": "#ffffff",
+        "textColor": "#f59e0b",
+        "radius": 10,
+        "fontSize": 16,
+        "borderWidth": 2,
+        "borderColor": "#f59e0b"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_car_reset",
+      "name": "btn_car_reset",
+      "type": "button",
+      "kind": "widget",
+      "x": 376,
+      "y": 158,
+      "w": 88,
+      "h": 56,
+      "text": "◇ 复位",
+      "style": {
+        "bgColor": "#eef1f5",
+        "textColor": "#111827",
+        "radius": 10,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "door_card",
+      "name": "door_card",
+      "type": "container",
+      "kind": "widget",
+      "x": 16,
+      "y": 230,
+      "w": 220,
+      "h": 130,
+      "style": {
+        "bgColor": "#ffffff",
+        "radius": 12,
+        "borderWidth": 1,
+        "borderColor": "#e5e7eb"
+      },
+      "children": [
+        {
+          "id": "door_state",
+          "name": "door_state",
+          "type": "label",
+          "kind": "widget",
+          "x": 14,
+          "y": 10,
+          "w": 192,
+          "h": 24,
+          "text": "门已关闭 · 可运行",
+          "style": {
+            "textColor": "#111827",
+            "fontSize": 15,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "door_bar",
+          "name": "door_bar",
+          "type": "bar",
+          "kind": "widget",
+          "x": 14,
+          "y": 42,
+          "w": 192,
+          "h": 14,
+          "value": 0.0,
+          "style": {
+            "bgColor": "#e8eef8",
+            "textColor": "#3b82f6"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_door_keep",
+          "name": "btn_door_keep",
+          "type": "button",
+          "kind": "widget",
+          "x": 14,
+          "y": 68,
+          "w": 90,
+          "h": 46,
+          "text": "保持开门",
+          "style": {
+            "bgColor": "#10b981",
+            "textColor": "#ffffff",
+            "radius": 8,
+            "fontSize": 15,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_door_close",
+          "name": "btn_door_close",
+          "type": "button",
+          "kind": "widget",
+          "x": 114,
+          "y": 68,
+          "w": 92,
+          "h": 46,
+          "text": "关门运行",
+          "style": {
+            "bgColor": "#eef1f5",
+            "textColor": "#111827",
+            "radius": 8,
+            "fontSize": 15,
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "load_card",
+      "name": "load_card",
+      "type": "container",
+      "kind": "widget",
+      "x": 248,
+      "y": 230,
+      "w": 216,
+      "h": 130,
+      "style": {
+        "bgColor": "#ffffff",
+        "radius": 12,
+        "borderWidth": 1,
+        "borderColor": "#e5e7eb"
+      },
+      "children": [
+        {
+          "id": "load_slider",
+          "name": "load_slider",
+          "type": "bar",
+          "kind": "widget",
+          "x": 14,
+          "y": 22,
+          "w": 188,
+          "h": 20,
+          "value": 42.0,
+          "style": {
+            "bgColor": "#e8eef8",
+            "textColor": "#3b82f6"
+          },
+          "children": []
+        },
+        {
+          "id": "load_led",
+          "name": "load_led",
+          "type": "led",
+          "kind": "widget",
+          "x": 14,
+          "y": 60,
+          "w": 24,
+          "h": 24,
+          "children": []
+        },
+        {
+          "id": "load_led_text_2",
+          "name": "load_led_text_2",
+          "type": "label",
+          "kind": "widget",
+          "x": 46,
+          "y": 60,
+          "w": 156,
+          "h": 24,
+          "text": "● 载重正常",
+          "style": {
+            "textColor": "#6b7280",
+            "fontSize": 14,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "load_hint",
+          "name": "load_hint",
+          "type": "label",
+          "kind": "widget",
+          "x": 14,
+          "y": 94,
+          "w": 188,
+          "h": 22,
+          "text": "拖动调节 · 超 80% 预警",
+          "style": {
+            "textColor": "#6b7280",
+            "fontSize": 13,
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "car_tip",
+      "name": "car_tip",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 16,
+      "y": 372,
+      "w": 448,
+      "h": 44,
+      "text": "▲ 轿厢内操作优先 · 厅外召按序应答",
+      "style": {
+        "bgColor": "#e8eef8",
+        "textColor": "#3b82f6",
+        "radius": 10,
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_car_back",
+      "name": "btn_car_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 426,
+      "w": 140,
+      "h": 44,
+      "text": "◀ 返回总览",
+      "style": {
+        "bgColor": "#ffffff",
+        "textColor": "#6b7280",
+        "radius": 10,
+        "fontSize": 15,
+        "borderWidth": 1,
+        "borderColor": "#d5dbe3"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_car_alarm",
+      "name": "btn_car_alarm",
+      "type": "button",
+      "kind": "widget",
+      "x": 170,
+      "y": 426,
+      "w": 140,
+      "h": 44,
+      "text": "⚠ 告警中心",
+      "style": {
+        "bgColor": "#fdeaea",
+        "textColor": "#ef4444",
+        "radius": 10,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "btn_car_maint",
+      "name": "btn_car_maint",
+      "type": "button",
+      "kind": "widget",
+      "x": 324,
+      "y": 426,
+      "w": 140,
+      "h": 44,
+      "text": "◆ 维保模式",
+      "style": {
+        "bgColor": "#fdf4e3",
+        "textColor": "#f59e0b",
+        "radius": 10,
+        "fontSize": 15
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

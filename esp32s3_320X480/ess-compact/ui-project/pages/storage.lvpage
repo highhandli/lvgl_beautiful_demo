@@ -1,0 +1,321 @@
+{
+  "kind": "page",
+  "id": "Storage",
+  "name": "Storage",
+  "file": "pages/storage.lvpage",
+  "type": "screen",
+  "width": 320,
+  "height": 480,
+  "bgColor": "#f7f7f5",
+  "children": [
+    {
+      "id": "sto_title",
+      "name": "sto_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 12,
+      "w": 220,
+      "h": 24,
+      "text": "储能健康 · 电池簇",
+      "style": {
+        "textColor": "#18181b",
+        "fontSize": 17,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_back_home3",
+      "name": "btn_back_home3",
+      "type": "button",
+      "kind": "widget",
+      "x": 248,
+      "y": 10,
+      "w": 62,
+      "h": 28,
+      "text": "◀ 返回",
+      "style": {
+        "bgColor": "#ffffff",
+        "textColor": "#71717a",
+        "fontSize": 13,
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#e4e4e7"
+      },
+      "children": []
+    },
+    {
+      "id": "soc_card",
+      "name": "soc_card",
+      "type": "container",
+      "kind": "widget",
+      "x": 10,
+      "y": 48,
+      "w": 300,
+      "h": 122,
+      "style": {
+        "bgColor": "#ffffff",
+        "radius": 12,
+        "borderWidth": 1,
+        "borderColor": "#e4e4e7"
+      },
+      "children": [
+        {
+          "id": "storage_soc_arc",
+          "name": "storage_soc_arc",
+          "type": "meter",
+          "kind": "widget",
+          "x": 14,
+          "y": 12,
+          "w": 96,
+          "h": 96,
+          "value": 72.0,
+          "style": {
+            "textColor": "#16a34a",
+            "fontSize": 13
+          },
+          "children": []
+        },
+        {
+          "id": "soc_label",
+          "name": "soc_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 128,
+          "y": 16,
+          "w": 158,
+          "h": 20,
+          "text": "电池簇 SOC 72%",
+          "style": {
+            "textColor": "#18181b",
+            "fontSize": 15,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "soh_label",
+          "name": "soh_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 128,
+          "y": 42,
+          "w": 158,
+          "h": 16,
+          "text": "SOH 96% · 温差 3.2℃",
+          "style": {
+            "textColor": "#71717a",
+            "fontSize": 12,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "soc_floor_val",
+          "name": "soc_floor_val",
+          "type": "label",
+          "kind": "widget",
+          "x": 128,
+          "y": 66,
+          "w": 158,
+          "h": 16,
+          "text": "SOC 下限 20 %",
+          "style": {
+            "textColor": "#71717a",
+            "fontSize": 12,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "storage_slider",
+          "name": "storage_slider",
+          "type": "bar",
+          "kind": "widget",
+          "x": 128,
+          "y": 88,
+          "w": 158,
+          "h": 20,
+          "value": 20.0,
+          "style": {
+            "bgColor": "#e4e4e7",
+            "textColor": "#16a34a"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "thermal_card",
+      "name": "thermal_card",
+      "type": "container",
+      "kind": "widget",
+      "x": 10,
+      "y": 180,
+      "w": 300,
+      "h": 140,
+      "style": {
+        "bgColor": "#ffffff",
+        "radius": 12,
+        "borderWidth": 1,
+        "borderColor": "#e4e4e7"
+      },
+      "children": [
+        {
+          "id": "thermal_state",
+          "name": "thermal_state",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 8,
+          "w": 200,
+          "h": 16,
+          "text": "● 热控待启动",
+          "style": {
+            "textColor": "#71717a",
+            "fontSize": 12,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "bat_thermal_1",
+          "name": "bat_thermal_1",
+          "type": "device",
+          "kind": "widget",
+          "x": 12,
+          "y": 28,
+          "w": 90,
+          "h": 96,
+          "style": {
+            "bgColor": "#ffffff",
+            "textColor": "#18181b",
+            "fontSize": 12
+          },
+          "device": "bat_thermal",
+          "state": "stopped",
+          "tips": "电池热控设备，命令 start/stop/reset 由下方三钮驱动",
+          "children": []
+        },
+        {
+          "id": "btn_thermal_start",
+          "name": "btn_thermal_start",
+          "type": "button",
+          "kind": "widget",
+          "x": 112,
+          "y": 34,
+          "w": 88,
+          "h": 32,
+          "text": "启动",
+          "style": {
+            "bgColor": "#16a34a",
+            "textColor": "#ffffff",
+            "fontSize": 14,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_thermal_stop",
+          "name": "btn_thermal_stop",
+          "type": "button",
+          "kind": "widget",
+          "x": 208,
+          "y": 34,
+          "w": 88,
+          "h": 32,
+          "text": "停止",
+          "style": {
+            "bgColor": "#fef2f2",
+            "textColor": "#dc2626",
+            "fontSize": 14,
+            "radius": 8,
+            "borderWidth": 1,
+            "borderColor": "#fecaca",
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_thermal_reset",
+          "name": "btn_thermal_reset",
+          "type": "button",
+          "kind": "widget",
+          "x": 112,
+          "y": 76,
+          "w": 184,
+          "h": 32,
+          "text": "复位热控",
+          "style": {
+            "bgColor": "#f1f5f9",
+            "textColor": "#334155",
+            "fontSize": 14,
+            "radius": 8,
+            "borderWidth": 1,
+            "borderColor": "#cbd5e1",
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "thermal_bar",
+          "name": "thermal_bar",
+          "type": "bar",
+          "kind": "widget",
+          "x": 112,
+          "y": 118,
+          "w": 184,
+          "h": 14,
+          "value": 64.0,
+          "style": {
+            "bgColor": "#e4e4e7",
+            "textColor": "#f59e0b"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "pack_chart",
+      "name": "pack_chart",
+      "type": "sensor_chart",
+      "kind": "widget",
+      "x": 10,
+      "y": 328,
+      "w": 300,
+      "h": 96,
+      "text": "电芯温度趋势",
+      "style": {
+        "bgColor": "#ffffff",
+        "textColor": "#16a34a"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_back_sto",
+      "name": "btn_back_sto",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 432,
+      "w": 300,
+      "h": 38,
+      "text": "◀ 返回总览",
+      "style": {
+        "bgColor": "#18181b",
+        "textColor": "#ffffff",
+        "fontSize": 15,
+        "radius": 8
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

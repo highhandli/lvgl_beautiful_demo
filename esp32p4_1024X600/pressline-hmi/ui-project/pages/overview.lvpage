@@ -1,0 +1,586 @@
+{
+  "kind": "page",
+  "id": "Overview",
+  "name": "Overview",
+  "file": "pages/overview.lvpage",
+  "type": "screen",
+  "width": 1024,
+  "height": 600,
+  "bgColor": "#0B1418",
+  "children": [
+    {
+      "id": "top_bar",
+      "name": "top_bar",
+      "type": "container",
+      "kind": "widget",
+      "x": 0,
+      "y": 0,
+      "w": 1024,
+      "h": 52,
+      "style": {
+        "bgColor": "#101E24",
+        "borderWidth": 1,
+        "borderColor": "#1E323B",
+        "radius": 0
+      },
+      "children": [
+        {
+          "id": "brand_label",
+          "name": "brand_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 14,
+          "w": 260,
+          "h": 26,
+          "text": "◆ 冲压产线 HMI",
+          "style": {
+            "textColor": "#E6F4F1",
+            "fontSize": 20
+          },
+          "children": []
+        },
+        {
+          "id": "time_label",
+          "name": "time_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 760,
+          "y": 16,
+          "w": 140,
+          "h": 22,
+          "text": "08:42:15",
+          "style": {
+            "textColor": "#7FB2AE",
+            "fontSize": 16,
+            "textAlign": "right"
+          },
+          "children": []
+        },
+        {
+          "id": "online_led",
+          "name": "online_led",
+          "type": "led",
+          "kind": "widget",
+          "x": 918,
+          "y": 15,
+          "w": 22,
+          "h": 22,
+          "checked": true,
+          "style": {
+            "bgColor": "#22C55E"
+          },
+          "children": []
+        },
+        {
+          "id": "online_label",
+          "name": "online_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 944,
+          "y": 16,
+          "w": 64,
+          "h": 22,
+          "text": "在线 8",
+          "style": {
+            "textColor": "#22C55E",
+            "fontSize": 15
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "kpi_panel",
+      "name": "kpi_panel",
+      "type": "container",
+      "kind": "widget",
+      "x": 16,
+      "y": 64,
+      "w": 992,
+      "h": 108,
+      "style": {
+        "bgColor": "#101E24",
+        "borderWidth": 1,
+        "borderColor": "#1E323B",
+        "radius": 10
+      },
+      "children": [
+        {
+          "id": "kpi1",
+          "name": "kpi1",
+          "type": "sensor_card",
+          "kind": "widget",
+          "x": 16,
+          "y": 14,
+          "w": 228,
+          "h": 80,
+          "text": "产线综合效率 OEE86.4 %",
+          "style": {
+            "bgColor": "#132830",
+            "textColor": "#4DD0C4",
+            "fontSize": 18,
+            "radius": 8,
+            "borderWidth": 1,
+            "borderColor": "#1F3D47"
+          },
+          "children": []
+        },
+        {
+          "id": "kpi2",
+          "name": "kpi2",
+          "type": "sensor_card",
+          "kind": "widget",
+          "x": 258,
+          "y": 14,
+          "w": 228,
+          "h": 80,
+          "text": "今日产量 12,480 件",
+          "style": {
+            "bgColor": "#132830",
+            "textColor": "#7DD3FC",
+            "fontSize": 18,
+            "radius": 8,
+            "borderWidth": 1,
+            "borderColor": "#1F3D47"
+          },
+          "children": []
+        },
+        {
+          "id": "kpi3",
+          "name": "kpi3",
+          "type": "sensor_card",
+          "kind": "widget",
+          "x": 500,
+          "y": 14,
+          "w": 228,
+          "h": 80,
+          "text": "运行设备 5 / 8 台",
+          "style": {
+            "bgColor": "#132830",
+            "textColor": "#22C55E",
+            "fontSize": 18,
+            "radius": 8,
+            "borderWidth": 1,
+            "borderColor": "#1F3D47"
+          },
+          "children": []
+        },
+        {
+          "id": "kpi4",
+          "name": "kpi4",
+          "type": "sensor_card",
+          "kind": "widget",
+          "x": 742,
+          "y": 14,
+          "w": 234,
+          "h": 80,
+          "text": "未处理告警 3 条",
+          "style": {
+            "bgColor": "#26171B",
+            "textColor": "#F87171",
+            "fontSize": 18,
+            "radius": 8,
+            "borderWidth": 1,
+            "borderColor": "#4A2630"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "dev_grid",
+      "name": "dev_grid",
+      "type": "container",
+      "kind": "widget",
+      "x": 16,
+      "y": 184,
+      "w": 660,
+      "h": 344,
+      "style": {
+        "bgColor": "#0E1A20",
+        "borderWidth": 1,
+        "borderColor": "#1E323B",
+        "radius": 10
+      },
+      "children": [
+        {
+          "id": "grid_title",
+          "name": "grid_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 10,
+          "w": 300,
+          "h": 24,
+          "text": "◆ 关键设备状态",
+          "style": {
+            "textColor": "#BFE3DE",
+            "fontSize": 17
+          },
+          "children": []
+        },
+        {
+          "id": "dev_pump",
+          "name": "dev_pump",
+          "type": "image",
+          "kind": "widget",
+          "x": 18,
+          "y": 44,
+          "w": 96,
+          "h": 100,
+          "style": {
+            "bgColor": "#132830",
+            "borderColor": "#22C55E",
+            "borderWidth": 1,
+            "radius": 10
+          },
+          "tips": "主循环泵，由产线控制页启停按钮调用 ui.device_state(\"pump_main\",...) 驱动",
+          "children": [],
+          "src": "devstate_pump_stop.png"
+        },
+        {
+          "id": "dev_motor",
+          "name": "dev_motor",
+          "type": "image",
+          "kind": "widget",
+          "x": 130,
+          "y": 44,
+          "w": 96,
+          "h": 100,
+          "style": {
+            "bgColor": "#132830",
+            "borderColor": "#22C55E",
+            "borderWidth": 1,
+            "radius": 10
+          },
+          "tips": "驱动电机，由产线控制页启停按钮调用 ui.device_state(\"motor_drive\",...) 驱动",
+          "children": [],
+          "src": "devstate_motor_stop.png"
+        },
+        {
+          "id": "dev_valve",
+          "name": "dev_valve",
+          "type": "image",
+          "kind": "widget",
+          "x": 242,
+          "y": 44,
+          "w": 96,
+          "h": 100,
+          "style": {
+            "bgColor": "#132830",
+            "borderColor": "#F59E0B",
+            "borderWidth": 1,
+            "radius": 10
+          },
+          "tips": "电动调节阀，由产线控制页开/关按钮调用 ui.device_state(\"valve_reg\",...) 驱动",
+          "children": [],
+          "src": "devstate_valve_stop.png"
+        },
+        {
+          "id": "dev_fan",
+          "name": "dev_fan",
+          "type": "image",
+          "kind": "widget",
+          "x": 354,
+          "y": 44,
+          "w": 96,
+          "h": 100,
+          "style": {
+            "bgColor": "#132830",
+            "borderColor": "#22C55E",
+            "borderWidth": 1,
+            "radius": 10
+          },
+          "tips": "通风风机随产线联动，由产线控制页启停按钮调用 ui.device_state 驱动",
+          "children": [],
+          "src": "devstate_fan_stop.png"
+        },
+        {
+          "id": "dev_pump2",
+          "name": "dev_pump2",
+          "type": "image",
+          "kind": "widget",
+          "x": 466,
+          "y": 44,
+          "w": 96,
+          "h": 100,
+          "style": {
+            "bgColor": "#132830",
+            "borderColor": "#64748B",
+            "borderWidth": 1,
+            "radius": 10
+          },
+          "tips": "备用泵，由产线控制页启停按钮调用 ui.device_state 驱动",
+          "children": [],
+          "src": "devstate_pump_stop.png"
+        },
+        {
+          "id": "dev_motor2",
+          "name": "dev_motor2",
+          "type": "image",
+          "kind": "widget",
+          "x": 578,
+          "y": 44,
+          "w": 64,
+          "h": 100,
+          "style": {
+            "bgColor": "#132830",
+            "borderColor": "#22C55E",
+            "borderWidth": 1,
+            "radius": 10
+          },
+          "tips": "送料电机，由产线控制页启停按钮调用 ui.device_state 驱动",
+          "children": [],
+          "src": "devstate_motor_stop.png"
+        },
+        {
+          "id": "grid_hint",
+          "name": "grid_hint",
+          "type": "label",
+          "kind": "widget",
+          "x": 18,
+          "y": 158,
+          "w": 620,
+          "h": 24,
+          "text": "● 运行 5 台  ○ 待机 1 台  ⚠ 故障 0 台",
+          "style": {
+            "textColor": "#9CB6BD",
+            "fontSize": 15
+          },
+          "children": []
+        },
+        {
+          "id": "grid_chart",
+          "name": "grid_chart",
+          "type": "chart",
+          "kind": "widget",
+          "x": 18,
+          "y": 190,
+          "w": 624,
+          "h": 138,
+          "text": "近 30 分钟产线负载",
+          "style": {
+            "bgColor": "#0B171D",
+            "borderColor": "#1F3D47",
+            "borderWidth": 1,
+            "radius": 8,
+            "textColor": "#7DD3FC"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "right_col",
+      "name": "right_col",
+      "type": "container",
+      "kind": "widget",
+      "x": 688,
+      "y": 184,
+      "w": 320,
+      "h": 344,
+      "style": {
+        "bgColor": "#0E1A20",
+        "borderWidth": 1,
+        "borderColor": "#1E323B",
+        "radius": 10
+      },
+      "children": [
+        {
+          "id": "right_title",
+          "name": "right_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 10,
+          "w": 240,
+          "h": 24,
+          "text": "◆ 实时工艺参数",
+          "style": {
+            "textColor": "#BFE3DE",
+            "fontSize": 17
+          },
+          "children": []
+        },
+        {
+          "id": "press_txt",
+          "name": "press_txt",
+          "type": "label",
+          "kind": "widget",
+          "x": 176,
+          "y": 74,
+          "w": 130,
+          "h": 24,
+          "text": "出口压力",
+          "style": {
+            "textColor": "#9CB6BD",
+            "fontSize": 15
+          },
+          "children": []
+        },
+        {
+          "id": "press_val",
+          "name": "press_val",
+          "type": "label",
+          "kind": "widget",
+          "x": 176,
+          "y": 100,
+          "w": 130,
+          "h": 32,
+          "text": "6.2 bar",
+          "style": {
+            "textColor": "#E6F4F1",
+            "fontSize": 24
+          },
+          "children": []
+        },
+        {
+          "id": "temp_bar",
+          "name": "temp_bar",
+          "type": "bar",
+          "kind": "widget",
+          "x": 24,
+          "y": 200,
+          "w": 272,
+          "h": 18,
+          "value": 58.0,
+          "style": {
+            "bgColor": "#1A2E36",
+            "borderColor": "#1F3D47",
+            "borderWidth": 1,
+            "radius": 9
+          },
+          "children": []
+        },
+        {
+          "id": "temp_bar_txt",
+          "name": "temp_bar_txt",
+          "type": "label",
+          "kind": "widget",
+          "x": 24,
+          "y": 224,
+          "w": 272,
+          "h": 22,
+          "text": "电机绕组温度 58 ℃ / 阈值 90",
+          "style": {
+            "textColor": "#9CB6BD",
+            "fontSize": 14
+          },
+          "children": []
+        },
+        {
+          "id": "btn_to_alarm",
+          "name": "btn_to_alarm",
+          "type": "button",
+          "kind": "widget",
+          "x": 24,
+          "y": 262,
+          "w": 272,
+          "h": 60,
+          "text": "⚠ 查看告警中心",
+          "style": {
+            "bgColor": "#D64A5D",
+            "textColor": "#FFFFFF",
+            "fontSize": 18,
+            "radius": 8
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "bottom_nav",
+      "name": "bottom_nav",
+      "type": "container",
+      "kind": "widget",
+      "x": 0,
+      "y": 540,
+      "w": 1024,
+      "h": 60,
+      "style": {
+        "bgColor": "#0A1216",
+        "borderWidth": 1,
+        "borderColor": "#1E323B",
+        "radius": 0
+      },
+      "children": [
+        {
+          "id": "nav_control",
+          "name": "nav_control",
+          "type": "button",
+          "kind": "widget",
+          "x": 216,
+          "y": 10,
+          "w": 188,
+          "h": 40,
+          "text": "▶ 产线控制",
+          "style": {
+            "bgColor": "#1B3A44",
+            "textColor": "#BFE3DE",
+            "fontSize": 17,
+            "radius": 8
+          },
+          "children": []
+        },
+        {
+          "id": "nav_trend",
+          "name": "nav_trend",
+          "type": "button",
+          "kind": "widget",
+          "x": 416,
+          "y": 10,
+          "w": 188,
+          "h": 40,
+          "text": "▲ 趋势分析",
+          "style": {
+            "bgColor": "#1B3A44",
+            "textColor": "#BFE3DE",
+            "fontSize": 17,
+            "radius": 8
+          },
+          "children": []
+        },
+        {
+          "id": "nav_alarm",
+          "name": "nav_alarm",
+          "type": "button",
+          "kind": "widget",
+          "x": 616,
+          "y": 10,
+          "w": 188,
+          "h": 40,
+          "text": "⚠ 告警",
+          "style": {
+            "bgColor": "#4A2630",
+            "textColor": "#FCA5A5",
+            "fontSize": 17,
+            "radius": 8
+          },
+          "children": []
+        },
+        {
+          "id": "nav_settings",
+          "name": "nav_settings",
+          "type": "button",
+          "kind": "widget",
+          "x": 816,
+          "y": 10,
+          "w": 192,
+          "h": 40,
+          "text": "◆ 参数设置",
+          "style": {
+            "bgColor": "#1B3A44",
+            "textColor": "#BFE3DE",
+            "fontSize": 17,
+            "radius": 8
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "version": 1,
+  "home": true,
+  "aiGenerated": true
+}

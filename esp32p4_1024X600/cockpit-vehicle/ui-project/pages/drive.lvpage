@@ -1,0 +1,532 @@
+{
+  "kind": "page",
+  "id": "Drive",
+  "name": "Drive",
+  "file": "pages/drive.lvpage",
+  "type": "screen",
+  "width": 1024,
+  "height": 600,
+  "bgColor": "#0f172a",
+  "children": [
+    {
+      "id": "top_bar",
+      "name": "top_bar",
+      "type": "container",
+      "kind": "widget",
+      "x": 0,
+      "y": 0,
+      "w": 1024,
+      "h": 56,
+      "style": {
+        "bgColor": "#132033",
+        "radius": 0
+      },
+      "children": [
+        {
+          "id": "brand_label",
+          "name": "brand_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 14,
+          "w": 260,
+          "h": 28,
+          "text": "◆ 座舱驾驶总览",
+          "style": {
+            "fontSize": 20,
+            "textColor": "#e0f2fe"
+          },
+          "children": []
+        },
+        {
+          "id": "clock_label",
+          "name": "clock_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 420,
+          "y": 16,
+          "w": 300,
+          "h": 24,
+          "text": "座舱时钟 · 17:42",
+          "style": {
+            "fontSize": 15,
+            "textColor": "#94a3b8",
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "online_pill",
+          "name": "online_pill",
+          "type": "sensor_status",
+          "kind": "widget",
+          "x": 830,
+          "y": 10,
+          "w": 180,
+          "h": 36,
+          "text": "● 在线 6 台 · 正常",
+          "style": {
+            "bgColor": "#123a2e",
+            "textColor": "#4ade80",
+            "fontSize": 14,
+            "radius": 18
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "speed_panel",
+      "name": "speed_panel",
+      "type": "container",
+      "kind": "widget",
+      "x": 20,
+      "y": 72,
+      "w": 300,
+      "h": 300,
+      "style": {
+        "bgColor": "#182338",
+        "borderColor": "#2b3b55",
+        "borderWidth": 1,
+        "radius": 14
+      },
+      "children": [
+        {
+          "id": "speed_readout",
+          "name": "speed_readout",
+          "type": "label",
+          "kind": "widget",
+          "x": 40,
+          "y": 218,
+          "w": 220,
+          "h": 34,
+          "text": "78 km/h · 巡航中",
+          "style": {
+            "fontSize": 18,
+            "textColor": "#e0f2fe",
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "gear_label",
+          "name": "gear_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 40,
+          "y": 256,
+          "w": 220,
+          "h": 26,
+          "text": "挡位 D · 电池 82%",
+          "style": {
+            "fontSize": 14,
+            "textColor": "#94a3b8",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "kpi_row",
+      "name": "kpi_row",
+      "type": "container",
+      "kind": "widget",
+      "x": 336,
+      "y": 72,
+      "w": 668,
+      "h": 96,
+      "style": {
+        "bgColor": "#182338",
+        "borderColor": "#2b3b55",
+        "borderWidth": 1,
+        "radius": 14
+      },
+      "children": [
+        {
+          "id": "kpi_range",
+          "name": "kpi_range",
+          "type": "label",
+          "kind": "widget",
+          "x": 24,
+          "y": 14,
+          "w": 200,
+          "h": 22,
+          "text": "剩余续航",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#64748b"
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_range_val",
+          "name": "kpi_range_val",
+          "type": "label",
+          "kind": "widget",
+          "x": 24,
+          "y": 38,
+          "w": 200,
+          "h": 40,
+          "text": "386 km",
+          "style": {
+            "fontSize": 26,
+            "textColor": "#38bdf8"
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_volt",
+          "name": "kpi_volt",
+          "type": "label",
+          "kind": "widget",
+          "x": 240,
+          "y": 14,
+          "w": 200,
+          "h": 22,
+          "text": "电池电压",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#64748b"
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_volt_val",
+          "name": "kpi_volt_val",
+          "type": "label",
+          "kind": "widget",
+          "x": 240,
+          "y": 38,
+          "w": 200,
+          "h": 40,
+          "text": "392 V",
+          "style": {
+            "fontSize": 26,
+            "textColor": "#e0f2fe"
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_temp",
+          "name": "kpi_temp",
+          "type": "label",
+          "kind": "widget",
+          "x": 456,
+          "y": 14,
+          "w": 200,
+          "h": 22,
+          "text": "座舱温度",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#64748b"
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_temp_val",
+          "name": "kpi_temp_val",
+          "type": "label",
+          "kind": "widget",
+          "x": 456,
+          "y": 38,
+          "w": 200,
+          "h": 40,
+          "text": "23.5 ℃",
+          "style": {
+            "fontSize": 26,
+            "textColor": "#fbbf24"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "dev_row",
+      "name": "dev_row",
+      "type": "container",
+      "kind": "widget",
+      "x": 336,
+      "y": 184,
+      "w": 668,
+      "h": 188,
+      "style": {
+        "bgColor": "#16202f",
+        "borderColor": "#2b3b55",
+        "borderWidth": 1,
+        "radius": 14
+      },
+      "children": [
+        {
+          "id": "cabin_ahu",
+          "name": "cabin_ahu",
+          "type": "animimg",
+          "kind": "widget",
+          "x": 24,
+          "y": 26,
+          "w": 96,
+          "h": 100,
+          "device": "ahu",
+          "state": "running",
+          "tips": "座舱空调箱，启动/停止/复位由控制页按钮调用 ui.device_state",
+          "children": [],
+          "frames": [
+            "devstate_ahu_fault.png",
+            "devstate_ahu_run.png",
+            "devstate_ahu_stop.png"
+          ],
+          "src": "devstate_ahu_fault.png"
+        },
+        {
+          "id": "ahu_name",
+          "name": "ahu_name",
+          "type": "label",
+          "kind": "widget",
+          "x": 24,
+          "y": 132,
+          "w": 120,
+          "h": 22,
+          "text": "座舱空调箱",
+          "style": {
+            "fontSize": 14,
+            "textColor": "#cbd5e1",
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "cabin_fan",
+          "name": "cabin_fan",
+          "type": "animimg",
+          "kind": "widget",
+          "x": 200,
+          "y": 26,
+          "w": 96,
+          "h": 100,
+          "device": "fan",
+          "state": "running",
+          "tips": "送风机，控制页按钮发 starting/stopping/resetting 命令",
+          "children": [],
+          "frames": [
+            "devstate_fan_fault.png",
+            "devstate_fan_run.png",
+            "devstate_fan_stop.png"
+          ],
+          "src": "devstate_fan_fault.png"
+        },
+        {
+          "id": "fan_name",
+          "name": "fan_name",
+          "type": "label",
+          "kind": "widget",
+          "x": 200,
+          "y": 132,
+          "w": 120,
+          "h": 22,
+          "text": "车载送风机",
+          "style": {
+            "fontSize": 14,
+            "textColor": "#cbd5e1",
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "cabin_vent",
+          "name": "cabin_vent",
+          "type": "animimg",
+          "kind": "widget",
+          "x": 376,
+          "y": 26,
+          "w": 96,
+          "h": 100,
+          "device": "vent",
+          "state": "stopped",
+          "tips": "出风口阀，开/关命令由控制页下发",
+          "children": [],
+          "frames": [
+            "devstate_vent_fault.png",
+            "devstate_vent_run.png",
+            "devstate_vent_stop.png"
+          ],
+          "src": "devstate_vent_fault.png"
+        },
+        {
+          "id": "vent_name",
+          "name": "vent_name",
+          "type": "label",
+          "kind": "widget",
+          "x": 376,
+          "y": 132,
+          "w": 120,
+          "h": 22,
+          "text": "后排出风口",
+          "style": {
+            "fontSize": 14,
+            "textColor": "#cbd5e1",
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "line_stat",
+          "name": "line_stat",
+          "type": "sensor_status",
+          "kind": "widget",
+          "x": 512,
+          "y": 36,
+          "w": 136,
+          "h": 40,
+          "text": "● 车道保持",
+          "style": {
+            "bgColor": "#123a2e",
+            "textColor": "#4ade80",
+            "fontSize": 14,
+            "radius": 8
+          },
+          "children": []
+        },
+        {
+          "id": "line_stat2",
+          "name": "line_stat2",
+          "type": "sensor_status",
+          "kind": "widget",
+          "x": 512,
+          "y": 90,
+          "w": 136,
+          "h": 40,
+          "text": "○ 自适应巡航",
+          "style": {
+            "bgColor": "#1e293b",
+            "textColor": "#94a3b8",
+            "fontSize": 14,
+            "radius": 8
+          },
+          "children": []
+        },
+        {
+          "id": "line_stat3",
+          "name": "line_stat3",
+          "type": "sensor_status",
+          "kind": "widget",
+          "x": 512,
+          "y": 144,
+          "w": 136,
+          "h": 40,
+          "text": "⚠ 胎压偏低",
+          "style": {
+            "bgColor": "#3d2a12",
+            "textColor": "#fbbf24",
+            "fontSize": 14,
+            "radius": 8
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "energy_chart",
+      "name": "energy_chart",
+      "type": "sensor_chart",
+      "kind": "widget",
+      "x": 336,
+      "y": 384,
+      "w": 668,
+      "h": 120,
+      "text": "近 20 分钟能耗曲线",
+      "style": {
+        "bgColor": "#16202f",
+        "borderColor": "#2b3b55",
+        "borderWidth": 1,
+        "radius": 14,
+        "textColor": "#7dd3fc"
+      },
+      "children": []
+    },
+    {
+      "id": "hint_bar",
+      "name": "hint_bar",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 384,
+      "w": 300,
+      "h": 40,
+      "text": "提示：点击下方页签切换功能",
+      "style": {
+        "fontSize": 14,
+        "textColor": "#64748b",
+        "bgColor": "#132033",
+        "radius": 8,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_control",
+      "name": "nav_control",
+      "type": "button",
+      "kind": "widget",
+      "x": 268,
+      "y": 516,
+      "w": 232,
+      "h": 60,
+      "text": "车辆控制",
+      "style": {
+        "bgColor": "#1e3a5f",
+        "textColor": "#e0f2fe",
+        "fontSize": 18,
+        "radius": 12
+      },
+      "anim": {
+        "target": "Control"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_energy",
+      "name": "nav_energy",
+      "type": "button",
+      "kind": "widget",
+      "x": 516,
+      "y": 516,
+      "w": 232,
+      "h": 60,
+      "text": "能耗趋势",
+      "style": {
+        "bgColor": "#1e3a5f",
+        "textColor": "#e0f2fe",
+        "fontSize": 18,
+        "radius": 12
+      },
+      "anim": {
+        "target": "Energy"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_settings",
+      "name": "nav_settings",
+      "type": "button",
+      "kind": "widget",
+      "x": 764,
+      "y": 516,
+      "w": 232,
+      "h": 60,
+      "text": "座舱设置",
+      "style": {
+        "bgColor": "#1e3a5f",
+        "textColor": "#e0f2fe",
+        "fontSize": 18,
+        "radius": 12
+      },
+      "anim": {
+        "target": "Settings"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": true,
+  "aiGenerated": true
+}

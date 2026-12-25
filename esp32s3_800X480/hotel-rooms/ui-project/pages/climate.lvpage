@@ -1,0 +1,496 @@
+{
+  "kind": "page",
+  "id": "Climate",
+  "name": "Climate",
+  "file": "pages/climate.lvpage",
+  "type": "screen",
+  "width": 800,
+  "height": 480,
+  "bgColor": "#F4F5F5",
+  "children": [
+    {
+      "id": "climate_header",
+      "name": "climate_header",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 14,
+      "w": 420,
+      "h": 28,
+      "text": "◆ 温控调节 · 1208 房",
+      "style": {
+        "fontSize": 24,
+        "textColor": "#20282C"
+      },
+      "children": []
+    },
+    {
+      "id": "climate_mode_text",
+      "name": "climate_mode_text",
+      "type": "label",
+      "kind": "widget",
+      "x": 470,
+      "y": 18,
+      "w": 310,
+      "h": 24,
+      "text": "运行模式 · 制冷送风中",
+      "style": {
+        "fontSize": 15,
+        "textColor": "#157E91",
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "climate_left_panel",
+      "name": "climate_left_panel",
+      "type": "container",
+      "kind": "widget",
+      "x": 20,
+      "y": 52,
+      "w": 400,
+      "h": 328,
+      "style": {
+        "bgColor": "#FFFFFF",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#BEC5C8"
+      },
+      "children": [
+        {
+          "id": "climate_temp_arc",
+          "name": "climate_temp_arc",
+          "type": "meter",
+          "kind": "widget",
+          "x": 100,
+          "y": 22,
+          "w": 200,
+          "h": 200,
+          "value": 24.0,
+          "style": {
+            "textColor": "#157E91"
+          },
+          "children": []
+        },
+        {
+          "id": "climate_temp_value",
+          "name": "climate_temp_value",
+          "type": "label",
+          "kind": "widget",
+          "x": 140,
+          "y": 104,
+          "w": 120,
+          "h": 34,
+          "text": "24 ℃",
+          "style": {
+            "fontSize": 26,
+            "textColor": "#20282C",
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "climate_temp_caption",
+          "name": "climate_temp_caption",
+          "type": "label",
+          "kind": "widget",
+          "x": 130,
+          "y": 140,
+          "w": 140,
+          "h": 20,
+          "text": "设定温度",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#737D82",
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "climate_temp_slider",
+          "name": "climate_temp_slider",
+          "type": "bar",
+          "kind": "widget",
+          "x": 40,
+          "y": 238,
+          "w": 320,
+          "h": 24,
+          "value": 24.0,
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#157E91"
+          },
+          "children": []
+        },
+        {
+          "id": "climate_slider_caption",
+          "name": "climate_slider_caption",
+          "type": "label",
+          "kind": "widget",
+          "x": 40,
+          "y": 272,
+          "w": 320,
+          "h": 20,
+          "text": "拖动调节 16℃ ~ 30℃",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#737D82",
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "climate_run_led",
+          "name": "climate_run_led",
+          "type": "led",
+          "kind": "widget",
+          "x": 40,
+          "y": 298,
+          "w": 20,
+          "h": 20,
+          "checked": true,
+          "children": []
+        },
+        {
+          "id": "climate_led_text",
+          "name": "climate_led_text",
+          "type": "label",
+          "kind": "widget",
+          "x": 70,
+          "y": 298,
+          "w": 160,
+          "h": 20,
+          "text": "机组运行中",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#737D82"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "climate_right_panel",
+      "name": "climate_right_panel",
+      "type": "container",
+      "kind": "widget",
+      "x": 436,
+      "y": 52,
+      "w": 344,
+      "h": 328,
+      "style": {
+        "bgColor": "#FFFFFF",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#BEC5C8"
+      },
+      "children": [
+        {
+          "id": "climate_auto_title",
+          "name": "climate_auto_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 18,
+          "y": 14,
+          "w": 200,
+          "h": 22,
+          "text": "自动温控",
+          "style": {
+            "fontSize": 17,
+            "textColor": "#20282C"
+          },
+          "children": []
+        },
+        {
+          "id": "climate_auto_switch",
+          "name": "climate_auto_switch",
+          "type": "switch",
+          "kind": "widget",
+          "x": 270,
+          "y": 14,
+          "w": 52,
+          "h": 28,
+          "checked": true,
+          "children": []
+        },
+        {
+          "id": "climate_auto_hint",
+          "name": "climate_auto_hint",
+          "type": "label",
+          "kind": "widget",
+          "x": 18,
+          "y": 46,
+          "w": 308,
+          "h": 20,
+          "text": "开启后按房态自动调节",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#737D82"
+          },
+          "children": []
+        },
+        {
+          "id": "climate_dev_label",
+          "name": "climate_dev_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 18,
+          "y": 84,
+          "w": 200,
+          "h": 22,
+          "text": "空调箱 · 客房主控",
+          "style": {
+            "fontSize": 17,
+            "textColor": "#20282C"
+          },
+          "children": []
+        },
+        {
+          "id": "climate_hvac",
+          "name": "climate_hvac",
+          "type": "device",
+          "kind": "widget",
+          "x": 18,
+          "y": 116,
+          "w": 96,
+          "h": 100,
+          "device": "hvac",
+          "state": "running",
+          "tips": "空调箱，启动调 ui.device_state(id,\"running\")，停止调 stopped，复位调 reset",
+          "children": []
+        },
+        {
+          "id": "climate_device_state",
+          "name": "climate_device_state",
+          "type": "label",
+          "kind": "widget",
+          "x": 128,
+          "y": 130,
+          "w": 194,
+          "h": 24,
+          "text": "运行中 · 送风 3 档",
+          "style": {
+            "fontSize": 15,
+            "textColor": "#157E91"
+          },
+          "children": []
+        },
+        {
+          "id": "climate_fan_bar",
+          "name": "climate_fan_bar",
+          "type": "bar",
+          "kind": "widget",
+          "x": 128,
+          "y": 166,
+          "w": 194,
+          "h": 16,
+          "value": 60.0,
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#157E91"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_climate_run",
+          "name": "btn_climate_run",
+          "type": "button",
+          "kind": "widget",
+          "x": 18,
+          "y": 238,
+          "w": 96,
+          "h": 44,
+          "text": "启动",
+          "style": {
+            "bgColor": "#157E91",
+            "textColor": "#FFFFFF",
+            "fontSize": 16,
+            "radius": 8
+          },
+          "children": []
+        },
+        {
+          "id": "btn_climate_stop",
+          "name": "btn_climate_stop",
+          "type": "button",
+          "kind": "widget",
+          "x": 124,
+          "y": 238,
+          "w": 96,
+          "h": 44,
+          "text": "停止",
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#20282C",
+            "fontSize": 16,
+            "radius": 8
+          },
+          "children": []
+        },
+        {
+          "id": "btn_climate_reset",
+          "name": "btn_climate_reset",
+          "type": "button",
+          "kind": "widget",
+          "x": 230,
+          "y": 238,
+          "w": 96,
+          "h": 44,
+          "text": "复位",
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#20282C",
+            "fontSize": 16,
+            "radius": 8
+          },
+          "children": []
+        },
+        {
+          "id": "climate_footer_note",
+          "name": "climate_footer_note",
+          "type": "label",
+          "kind": "widget",
+          "x": 18,
+          "y": 294,
+          "w": 308,
+          "h": 20,
+          "text": "温度偏差超 2℃ 自动提示",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#737D82"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "climate_nav_bar",
+      "name": "climate_nav_bar",
+      "type": "container",
+      "kind": "widget",
+      "x": 20,
+      "y": 392,
+      "w": 760,
+      "h": 56,
+      "style": {
+        "bgColor": "#FFFFFF",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#BEC5C8"
+      },
+      "children": [
+        {
+          "id": "cl_nav_main",
+          "name": "cl_nav_main",
+          "type": "button",
+          "kind": "widget",
+          "x": 10,
+          "y": 8,
+          "w": 140,
+          "h": 40,
+          "text": "总览",
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#20282C",
+            "fontSize": 16,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "anim": {
+            "target": "Main"
+          },
+          "children": []
+        },
+        {
+          "id": "cl_nav_climate",
+          "name": "cl_nav_climate",
+          "type": "label",
+          "kind": "widget",
+          "x": 162,
+          "y": 8,
+          "w": 140,
+          "h": 40,
+          "text": "温控",
+          "style": {
+            "bgColor": "#157E91",
+            "textColor": "#FFFFFF",
+            "fontSize": 16,
+            "radius": 8,
+            "textAlign": "center",
+            "padTop": 10
+          },
+          "children": []
+        },
+        {
+          "id": "cl_nav_scene",
+          "name": "cl_nav_scene",
+          "type": "button",
+          "kind": "widget",
+          "x": 314,
+          "y": 8,
+          "w": 140,
+          "h": 40,
+          "text": "场景",
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#20282C",
+            "fontSize": 16,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "anim": {
+            "target": "Scene"
+          },
+          "children": []
+        },
+        {
+          "id": "cl_nav_service",
+          "name": "cl_nav_service",
+          "type": "button",
+          "kind": "widget",
+          "x": 466,
+          "y": 8,
+          "w": 140,
+          "h": 40,
+          "text": "服务",
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#20282C",
+            "fontSize": 16,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "anim": {
+            "target": "Service"
+          },
+          "children": []
+        },
+        {
+          "id": "cl_nav_settings",
+          "name": "cl_nav_settings",
+          "type": "button",
+          "kind": "widget",
+          "x": 618,
+          "y": 8,
+          "w": 132,
+          "h": 40,
+          "text": "设置",
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#20282C",
+            "fontSize": 16,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "anim": {
+            "target": "Settings"
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

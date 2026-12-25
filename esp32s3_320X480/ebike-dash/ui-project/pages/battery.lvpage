@@ -1,0 +1,283 @@
+{
+  "kind": "page",
+  "id": "Battery",
+  "name": "Battery",
+  "file": "pages/battery.lvpage",
+  "type": "screen",
+  "width": 320,
+  "height": 480,
+  "bgColor": "#111a14",
+  "children": [
+    {
+      "id": "bat_head",
+      "name": "bat_head",
+      "type": "label",
+      "kind": "widget",
+      "x": 8,
+      "y": 10,
+      "w": 200,
+      "h": 24,
+      "text": "电池能耗",
+      "style": {
+        "textColor": "#e8f0e4",
+        "fontSize": 20
+      },
+      "children": []
+    },
+    {
+      "id": "bat_back",
+      "name": "bat_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 218,
+      "y": 8,
+      "w": 94,
+      "h": 30,
+      "text": "◀ 返回",
+      "style": {
+        "bgColor": "#223026",
+        "textColor": "#9db29a",
+        "fontSize": 13,
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "bat_arc_panel",
+      "name": "bat_arc_panel",
+      "type": "container",
+      "kind": "widget",
+      "x": 8,
+      "y": 46,
+      "w": 304,
+      "h": 176,
+      "style": {
+        "bgColor": "#1a241d",
+        "radius": 12,
+        "borderColor": "#2c3a2f",
+        "borderWidth": 1
+      },
+      "children": [
+        {
+          "id": "bat_arc",
+          "name": "bat_arc",
+          "type": "meter",
+          "kind": "widget",
+          "x": 92,
+          "y": 6,
+          "w": 120,
+          "h": 120,
+          "value": 76.0,
+          "style": {
+            "textColor": "#4ade80"
+          },
+          "children": []
+        },
+        {
+          "id": "bat_big",
+          "name": "bat_big",
+          "type": "label",
+          "kind": "widget",
+          "x": 92,
+          "y": 40,
+          "w": 120,
+          "h": 40,
+          "text": "76%",
+          "style": {
+            "textColor": "#e8f0e4",
+            "fontSize": 34,
+            "textAlign": "center",
+            "textFont": "Montserrat"
+          },
+          "children": []
+        },
+        {
+          "id": "bat_state",
+          "name": "bat_state",
+          "type": "label",
+          "kind": "widget",
+          "x": 92,
+          "y": 84,
+          "w": 120,
+          "h": 16,
+          "text": "● 电量健康",
+          "style": {
+            "textColor": "#4ade80",
+            "fontSize": 12,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "bat_range",
+          "name": "bat_range",
+          "type": "label",
+          "kind": "widget",
+          "x": 10,
+          "y": 142,
+          "w": 140,
+          "h": 18,
+          "text": "续航 76 km",
+          "style": {
+            "textColor": "#a3e635",
+            "fontSize": 13
+          },
+          "children": []
+        },
+        {
+          "id": "bat_temp",
+          "name": "bat_temp",
+          "type": "label",
+          "kind": "widget",
+          "x": 160,
+          "y": 142,
+          "w": 134,
+          "h": 18,
+          "text": "温度 32 ℃",
+          "style": {
+            "textColor": "#fbbf24",
+            "fontSize": 13,
+            "textAlign": "right"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "bat_bar",
+      "name": "bat_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 20,
+      "y": 232,
+      "w": 280,
+      "h": 12,
+      "value": 76.0,
+      "style": {
+        "bgColor": "#2c3a2f",
+        "textColor": "#4ade80"
+      },
+      "children": []
+    },
+    {
+      "id": "bat_eco_row",
+      "name": "bat_eco_row",
+      "type": "container",
+      "kind": "widget",
+      "x": 8,
+      "y": 254,
+      "w": 304,
+      "h": 56,
+      "style": {
+        "bgColor": "#1a241d",
+        "radius": 10,
+        "borderColor": "#2c3a2f",
+        "borderWidth": 1
+      },
+      "children": [
+        {
+          "id": "eco_label",
+          "name": "eco_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 10,
+          "y": 6,
+          "w": 120,
+          "h": 16,
+          "text": "能量回收",
+          "style": {
+            "textColor": "#9db29a",
+            "fontSize": 12
+          },
+          "children": []
+        },
+        {
+          "id": "eco_switch",
+          "name": "eco_switch",
+          "type": "led",
+          "kind": "widget",
+          "x": 238,
+          "y": 10,
+          "w": 50,
+          "h": 28,
+          "children": []
+        },
+        {
+          "id": "eco_txt",
+          "name": "eco_txt",
+          "type": "label",
+          "kind": "widget",
+          "x": 10,
+          "y": 26,
+          "w": 220,
+          "h": 18,
+          "text": "○ 节能回收 已关闭",
+          "style": {
+            "textColor": "#e8f0e4",
+            "fontSize": 12
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "bat_chart",
+      "name": "bat_chart",
+      "type": "chart",
+      "kind": "widget",
+      "x": 8,
+      "y": 318,
+      "w": 304,
+      "h": 92,
+      "text": "近 5 日耗电趋势",
+      "style": {
+        "bgColor": "#1a241d",
+        "textColor": "#a3e635",
+        "fontSize": 12,
+        "radius": 10,
+        "borderColor": "#2c3a2f",
+        "borderWidth": 1
+      },
+      "children": []
+    },
+    {
+      "id": "bat_nav_trip",
+      "name": "bat_nav_trip",
+      "type": "button",
+      "kind": "widget",
+      "x": 8,
+      "y": 418,
+      "w": 146,
+      "h": 46,
+      "text": "下一站 行程 ▶",
+      "style": {
+        "bgColor": "#4ade80",
+        "textColor": "#111a14",
+        "fontSize": 14,
+        "radius": 12
+      },
+      "children": []
+    },
+    {
+      "id": "bat_nav_home",
+      "name": "bat_nav_home",
+      "type": "button",
+      "kind": "widget",
+      "x": 166,
+      "y": 418,
+      "w": 146,
+      "h": 46,
+      "text": "回到主表",
+      "style": {
+        "bgColor": "#223026",
+        "textColor": "#9db29a",
+        "fontSize": 14,
+        "radius": 12
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

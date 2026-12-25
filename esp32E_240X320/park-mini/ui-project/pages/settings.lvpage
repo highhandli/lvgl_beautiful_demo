@@ -1,0 +1,214 @@
+{
+  "kind": "page",
+  "id": "Settings",
+  "name": "Settings",
+  "file": "pages/settings.lvpage",
+  "type": "screen",
+  "width": 240,
+  "height": 320,
+  "bgColor": "#10171D",
+  "children": [
+    {
+      "id": "set_title",
+      "name": "set_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 10,
+      "w": 150,
+      "h": 20,
+      "text": "节能策略",
+      "style": {
+        "textColor": "#F5FAFC",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "btn_settings_back",
+      "name": "btn_settings_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 184,
+      "y": 8,
+      "w": 46,
+      "h": 24,
+      "text": "◀ 返回",
+      "style": {
+        "backgroundColor": "#263B48",
+        "textColor": "#92A1AA",
+        "radius": 6,
+        "fontSize": 11
+      },
+      "children": []
+    },
+    {
+      "id": "auto_label",
+      "name": "auto_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 40,
+      "w": 130,
+      "h": 20,
+      "text": "● 智能调度开",
+      "style": {
+        "textColor": "#42C7EA",
+        "fontSize": 12
+      },
+      "children": []
+    },
+    {
+      "id": "auto_switch",
+      "name": "auto_switch",
+      "type": "switch",
+      "kind": "widget",
+      "x": 168,
+      "y": 38,
+      "w": 50,
+      "h": 24,
+      "checked": true,
+      "style": {
+        "backgroundColor": "#263B48",
+        "textColor": "#42C7EA",
+        "radius": 12
+      },
+      "children": []
+    },
+    {
+      "id": "set_dropdown",
+      "name": "set_dropdown",
+      "type": "dropdown",
+      "kind": "widget",
+      "x": 10,
+      "y": 72,
+      "w": 220,
+      "h": 32,
+      "options": [
+        "均衡模式",
+        "夜间降载",
+        "周末低耗"
+      ],
+      "style": {
+        "backgroundColor": "#263B48",
+        "textColor": "#F5FAFC",
+        "radius": 6,
+        "fontSize": 12,
+        "borderWidth": 1,
+        "borderColor": "#3F4E59"
+      },
+      "children": []
+    },
+    {
+      "id": "set_slider_label",
+      "name": "set_slider_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 114,
+      "w": 130,
+      "h": 18,
+      "text": "目标节电 15%",
+      "style": {
+        "textColor": "#FFB548",
+        "fontSize": 12
+      },
+      "children": []
+    },
+    {
+      "id": "set_slider",
+      "name": "set_slider",
+      "type": "slider",
+      "kind": "widget",
+      "x": 10,
+      "y": 134,
+      "w": 150,
+      "h": 28,
+      "value": 15.0,
+      "style": {
+        "backgroundColor": "#263B48",
+        "textColor": "#FFB548",
+        "radius": 8
+      },
+      "valueKey": "set",
+      "children": []
+    },
+    {
+      "id": "set_bar",
+      "name": "set_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 168,
+      "y": 134,
+      "w": 62,
+      "h": 28,
+      "value": 15.0,
+      "style": {
+        "backgroundColor": "#263B48",
+        "textColor": "#FFB548",
+        "radius": 4
+      },
+      "valueKey": "set",
+      "readOnly": true,
+      "children": []
+    },
+    {
+      "id": "save_hint",
+      "name": "save_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 172,
+      "w": 220,
+      "h": 20,
+      "text": "● 待保存",
+      "style": {
+        "textColor": "#92A1AA",
+        "fontSize": 12
+      },
+      "children": []
+    },
+    {
+      "id": "save_btn",
+      "name": "save_btn",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 200,
+      "w": 220,
+      "h": 36,
+      "text": "✓ 保存策略",
+      "style": {
+        "backgroundColor": "#42C7EA",
+        "textColor": "#10171D",
+        "radius": 6,
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "nav_main_from_settings",
+      "name": "nav_main_from_settings",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 246,
+      "w": 220,
+      "h": 24,
+      "text": "回总览 ▶",
+      "style": {
+        "backgroundColor": "#2C6B82",
+        "textColor": "#F5FAFC",
+        "radius": 4,
+        "fontSize": 10
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

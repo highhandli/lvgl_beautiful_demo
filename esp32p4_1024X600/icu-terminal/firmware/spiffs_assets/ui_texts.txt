@@ -1,0 +1,75 @@
+# ui_texts.txt - key<tab>value (value escapes \n \t \r)
+t_019eb6de	护士呼叫
+t_021b8ec8	5 cmH2O
+t_02a0b1f7	潮气量 480 mL呼吸 14 bpmPEEP 5 cmH2O
+t_02a46b23	报警阈值 300 mmHg
+t_06901ee7	09:15 呼吸机 呼吸 24bpm 已确认
+t_06d13296	● 系统正常
+t_0fa92e71	护士呼叫 · 已开启
+t_11ed20e5	168 mL · 68%
+t_17f29e42	MEDIVEIL 重症监护终端
+t_193a52f0	近 30 分钟 血流速率
+t_1da37b39	◀ 输液控制
+t_1e135f45	剩余药液
+t_1fa6b0a6	潮气量 480 mL · PEEP 5
+t_221437d8	▲ 呼吸机支持
+t_2752d357	呼吸机 · 运行中
+t_28767021	静音 · 未开启
+t_2ade0ed8	▶ 启动通气
+t_2e990f89	阻塞报警 · 已开启
+t_316f1dcf	当前模式 · SIMV
+t_31dfb5ad	✓ 保存参数
+t_322adaa9	◀ 输液泵控制
+t_32e6d3cb	危急
+t_35ca5758	阻塞报警
+t_377859e2	未处理 2
+t_38baf772	静音 60 秒
+t_398070ea	 急停长按
+t_40bbef84	筛选 · 全部
+t_40fc3ed6	速率 42 mL/h · 剩余 168 mL
+t_55477494	亮度 75 %
+t_56a8e5aa	 09:41 输液管阻塞 已确认
+t_5b6e436e	模式 · SIMV
+t_5c55a679	全部
+t_5dcb083c	← 返回总览
+t_5fdac2ea	PSV
+t_683052b9	09:41 输液泵 阻塞压力超阈 护士A已处理
+t_6975a3d7	▲ 呼吸支持
+t_6a45a1fc	 参数设置
+t_6fb07bc0	⚠ 报警记录
+t_72a2fb1c	阶段 · 输注进行中
+t_74c0118a	已恢复 3
+t_754cd3e2	屏幕亮度
+t_7c7b44be	● LIVE 实时采集中
+t_7cc1f0d3	42 mL/h
+t_84d19200	PEEP 设定
+t_853f7fd4	⚠ 08:50 电池电量低
+t_8d5c7475	已输入 832 mL · 余 01:24
+t_91bb4364	09:38 启动输注 09:20 更换药袋 08:55 报警处理
+t_9497bdbf	今日新增 5
+t_95ac0ce3	 复位
+t_979d23de	▶ 启动
+t_99fe37b2	待处理报警
+t_a1335e48	A/C
+t_a8b7a448	警告
+t_ac0c5fe4	重点：阻塞报警需长按确认防止误触屏蔽
+t_b23d9a53	波动 ±3 mL/h · 稳定
+t_bc26561e	床位 A-03 · 护士 A
+t_bf91fff6	上限 60 mL/h
+t_c097a6d8	安全限值
+t_c422f8ba	■ 停止
+t_c50894b6	08:50 监护仪 电量 18% 已恢复
+t_c825a3ee	14 bpm
+t_c847c165	09:41 · 床旁 A
+t_caea5871	CPAP
+t_cd088401	✓ 确认处理
+t_cee429be	⚠ 09:15 呼吸频率超上限
+t_df34c51d	■ 停止通气
+t_e245a8d4	2 条
+t_e592de55	输液泵 · 运行中
+t_e99c5e45	呼吸波形 30s
+t_eb9910ed	SIMV
+t_efceeebf	● 运行中
+t_f30ba0fd	流速设定
+t_f56c6c82	提示
+t_fbc248dc	流速上限

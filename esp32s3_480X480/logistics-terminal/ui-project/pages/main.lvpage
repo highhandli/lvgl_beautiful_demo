@@ -1,0 +1,300 @@
+{
+  "kind": "page",
+  "id": "Main",
+  "name": "Main",
+  "file": "pages/main.lvpage",
+  "type": "screen",
+  "width": 480,
+  "height": 480,
+  "bgColor": "#F4F5F5",
+  "children": [
+    {
+      "id": "top_bar",
+      "name": "top_bar",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 12,
+      "w": 448,
+      "h": 32,
+      "text": "▲ 仓储分拣终端 · A区作业",
+      "style": {
+        "fontSize": 15,
+        "textColor": "#20282C",
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "kpi_strip",
+      "name": "kpi_strip",
+      "type": "container",
+      "kind": "widget",
+      "x": 16,
+      "y": 52,
+      "w": 448,
+      "h": 88,
+      "children": [
+        {
+          "id": "kpi_pending",
+          "name": "kpi_pending",
+          "type": "sensor_card",
+          "kind": "widget",
+          "x": 6,
+          "y": 6,
+          "w": 140,
+          "h": 76,
+          "text": "待拣任务 28 单",
+          "style": {
+            "bgColor": "#FFFFFF",
+            "fontSize": 14,
+            "textColor": "#157E91"
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_done",
+          "name": "kpi_done",
+          "type": "sensor_card",
+          "kind": "widget",
+          "x": 154,
+          "y": 6,
+          "w": 140,
+          "h": 76,
+          "text": "已拣任务 126 单",
+          "style": {
+            "bgColor": "#FFFFFF",
+            "fontSize": 14,
+            "textColor": "#20282C"
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_alarm",
+          "name": "kpi_alarm",
+          "type": "sensor_card",
+          "kind": "widget",
+          "x": 302,
+          "y": 6,
+          "w": 140,
+          "h": 76,
+          "text": "异常单量 3 单",
+          "style": {
+            "bgColor": "#FFFFFF",
+            "fontSize": 14,
+            "textColor": "#C0392B"
+          },
+          "children": []
+        }
+      ],
+      "style": {
+        "backgroundColor": "#ffffff",
+        "borderWidth": 1,
+        "borderColor": "#d5dbe3",
+        "radius": 8,
+        "textColor": "#1a5a7a"
+      }
+    },
+    {
+      "id": "dev_row",
+      "name": "dev_row",
+      "type": "container",
+      "kind": "widget",
+      "x": 16,
+      "y": 152,
+      "w": 448,
+      "h": 122,
+      "children": [
+        {
+          "id": "agv_main",
+          "name": "agv_main",
+          "type": "device",
+          "kind": "widget",
+          "x": 6,
+          "y": 6,
+          "w": 96,
+          "h": 100,
+          "device": "agv_cart",
+          "state": "stopped",
+          "tips": "AGV小车：控制页启动/停止按钮调 ui.device_state(id,\"running\"/\"stopped\")",
+          "children": []
+        },
+        {
+          "id": "conveyor_main",
+          "name": "conveyor_main",
+          "type": "device",
+          "kind": "widget",
+          "x": 112,
+          "y": 6,
+          "w": 96,
+          "h": 100,
+          "device": "conveyor",
+          "state": "running",
+          "tips": "输送带：运行态由控制页启动按钮驱动 ui.device_state(id,\"running\")",
+          "children": []
+        },
+        {
+          "id": "robot_arm_main",
+          "name": "robot_arm_main",
+          "type": "device",
+          "kind": "widget",
+          "x": 218,
+          "y": 6,
+          "w": 96,
+          "h": 100,
+          "device": "robot_arm",
+          "state": "running",
+          "tips": "机械臂：分拣执行机构，控制页可发 ui.device_state(id,\"running\")",
+          "children": []
+        },
+        {
+          "id": "jam_detect_main",
+          "name": "jam_detect_main",
+          "type": "device",
+          "kind": "widget",
+          "x": 324,
+          "y": 6,
+          "w": 96,
+          "h": 100,
+          "device": "jam_detect",
+          "state": "stopped",
+          "tips": "卡料监测：输送线检测模块，控制页可调 ui.device_state(id,\"running\")",
+          "children": []
+        }
+      ],
+      "style": {
+        "backgroundColor": "#ffffff",
+        "borderWidth": 1,
+        "borderColor": "#d5dbe3",
+        "radius": 8,
+        "textColor": "#1a5a7a"
+      }
+    },
+    {
+      "id": "trend_chart",
+      "name": "trend_chart",
+      "type": "chart",
+      "kind": "widget",
+      "x": 16,
+      "y": 286,
+      "w": 448,
+      "h": 104,
+      "text": "今日分拣效率趋势 · 件/时",
+      "style": {
+        "bgColor": "#FFFFFF",
+        "fontSize": 13,
+        "textColor": "#20282C",
+        "borderColor": "#BEC5C8",
+        "borderWidth": 1,
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "nav_bar",
+      "name": "nav_bar",
+      "type": "container",
+      "kind": "widget",
+      "x": 16,
+      "y": 404,
+      "w": 448,
+      "h": 60,
+      "children": [
+        {
+          "id": "nav_control",
+          "name": "nav_control",
+          "type": "button",
+          "kind": "widget",
+          "x": 0,
+          "y": 6,
+          "w": 104,
+          "h": 48,
+          "text": "◆ 设备控制",
+          "style": {
+            "bgColor": "#157E91",
+            "textColor": "#FFFFFF",
+            "radius": 8,
+            "fontSize": 14
+          },
+          "anim": {
+            "target": "Control"
+          },
+          "children": []
+        },
+        {
+          "id": "nav_scan",
+          "name": "nav_scan",
+          "type": "button",
+          "kind": "widget",
+          "x": 114,
+          "y": 6,
+          "w": 104,
+          "h": 48,
+          "text": "◆ 扫码作业",
+          "style": {
+            "bgColor": "#E4EEF0",
+            "textColor": "#20282C",
+            "radius": 8,
+            "fontSize": 14
+          },
+          "anim": {
+            "target": "Scan"
+          },
+          "children": []
+        },
+        {
+          "id": "nav_alarm",
+          "name": "nav_alarm",
+          "type": "button",
+          "kind": "widget",
+          "x": 228,
+          "y": 6,
+          "w": 104,
+          "h": 48,
+          "text": "⚠ 异常上报",
+          "style": {
+            "bgColor": "#F2E2E0",
+            "textColor": "#C0392B",
+            "radius": 8,
+            "fontSize": 14
+          },
+          "anim": {
+            "target": "Alarm"
+          },
+          "children": []
+        },
+        {
+          "id": "nav_settings",
+          "name": "nav_settings",
+          "type": "button",
+          "kind": "widget",
+          "x": 342,
+          "y": 6,
+          "w": 104,
+          "h": 48,
+          "text": "◆ 终端设置",
+          "style": {
+            "bgColor": "#E4EEF0",
+            "textColor": "#20282C",
+            "radius": 8,
+            "fontSize": 14
+          },
+          "anim": {
+            "target": "Settings"
+          },
+          "children": []
+        }
+      ],
+      "style": {
+        "backgroundColor": "#ffffff",
+        "borderWidth": 1,
+        "borderColor": "#d5dbe3",
+        "radius": 8,
+        "textColor": "#1a5a7a"
+      }
+    }
+  ],
+  "version": 1,
+  "home": true,
+  "aiGenerated": true
+}

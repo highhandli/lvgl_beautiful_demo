@@ -1,0 +1,390 @@
+{
+  "kind": "page",
+  "id": "Trend",
+  "name": "Trend",
+  "file": "pages/trend.lvpage",
+  "type": "screen",
+  "width": 1024,
+  "height": 600,
+  "bgColor": "#20272A",
+  "children": [
+    {
+      "id": "trend_title",
+      "name": "trend_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 14,
+      "w": 420,
+      "h": 34,
+      "text": "◆ 昼夜环境曲线与积温",
+      "style": {
+        "textColor": "#FFCA3A",
+        "fontSize": 22,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_back_main2",
+      "name": "btn_back_main2",
+      "type": "button",
+      "kind": "widget",
+      "x": 856,
+      "y": 12,
+      "w": 148,
+      "h": 40,
+      "text": "◀ 返回总览",
+      "style": {
+        "backgroundColor": "#2A3236",
+        "textColor": "#F8FAF9",
+        "radius": 3,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "chart_main",
+      "name": "chart_main",
+      "type": "chart",
+      "kind": "widget",
+      "x": 20,
+      "y": 62,
+      "w": 640,
+      "h": 300,
+      "text": "最近 24 小时环境趋势",
+      "style": {
+        "bgColor": "#141A1C",
+        "textColor": "#FFCA3A",
+        "borderWidth": 1,
+        "borderColor": "#576166",
+        "radius": 4,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "filter_title",
+      "name": "filter_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 676,
+      "y": 62,
+      "w": 328,
+      "h": 28,
+      "text": "统计筛选",
+      "style": {
+        "textColor": "#F8FAF9",
+        "fontSize": 17,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "range_dropdown",
+      "name": "range_dropdown",
+      "type": "dropdown",
+      "kind": "widget",
+      "x": 676,
+      "y": 96,
+      "w": 328,
+      "h": 44,
+      "text": "时段",
+      "options": [
+        "最近 24 小时",
+        "最近 7 天",
+        "本茬全周期"
+      ],
+      "style": {
+        "bgColor": "#141A1C",
+        "textColor": "#F8FAF9",
+        "borderWidth": 1,
+        "borderColor": "#576166",
+        "radius": 3,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "metric_roller",
+      "name": "metric_roller",
+      "type": "roller",
+      "kind": "widget",
+      "x": 676,
+      "y": 152,
+      "w": 328,
+      "h": 100,
+      "text": "指标",
+      "options": [
+        "气温 ℃",
+        "湿度 %RH",
+        "光照 klx",
+        "CO2 ppm"
+      ],
+      "style": {
+        "bgColor": "#141A1C",
+        "textColor": "#F8FAF9",
+        "borderWidth": 1,
+        "borderColor": "#576166",
+        "radius": 3,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "chart_hint",
+      "name": "chart_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 676,
+      "y": 264,
+      "w": 328,
+      "h": 40,
+      "text": "◆ 当前统计时段：最近 24 小时",
+      "style": {
+        "textColor": "#AAB4B7",
+        "fontSize": 14,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_export",
+      "name": "btn_export",
+      "type": "button",
+      "kind": "widget",
+      "x": 676,
+      "y": 310,
+      "w": 328,
+      "h": 52,
+      "text": "导出曲线数据",
+      "style": {
+        "backgroundColor": "#FFCA3A",
+        "textColor": "#20272A",
+        "radius": 3,
+        "fontSize": 17
+      },
+      "children": []
+    },
+    {
+      "id": "accum_card",
+      "name": "accum_card",
+      "type": "panel",
+      "kind": "widget",
+      "x": 20,
+      "y": 376,
+      "w": 640,
+      "h": 136,
+      "style": {
+        "bgColor": "#141A1C",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166"
+      },
+      "children": [
+        {
+          "id": "acc_title",
+          "name": "acc_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 12,
+          "w": 300,
+          "h": 28,
+          "text": "积温统计 · 三号温室",
+          "style": {
+            "textColor": "#F8FAF9",
+            "fontSize": 17,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "acc1t",
+          "name": "acc1t",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 48,
+          "w": 190,
+          "h": 26,
+          "text": "有效积温",
+          "style": {
+            "textColor": "#AAB4B7",
+            "fontSize": 14,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "acc1v",
+          "name": "acc1v",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 74,
+          "w": 190,
+          "h": 44,
+          "text": "386 ℃·d",
+          "style": {
+            "textColor": "#FFCA3A",
+            "fontSize": 26,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "acc2t",
+          "name": "acc2t",
+          "type": "label",
+          "kind": "widget",
+          "x": 230,
+          "y": 48,
+          "w": 190,
+          "h": 26,
+          "text": "日均温",
+          "style": {
+            "textColor": "#AAB4B7",
+            "fontSize": 14,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "acc2v",
+          "name": "acc2v",
+          "type": "label",
+          "kind": "widget",
+          "x": 230,
+          "y": 74,
+          "w": 190,
+          "h": 44,
+          "text": "24.3 ℃",
+          "style": {
+            "textColor": "#7DD3FC",
+            "fontSize": 26,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "acc3t",
+          "name": "acc3t",
+          "type": "label",
+          "kind": "widget",
+          "x": 440,
+          "y": 48,
+          "w": 180,
+          "h": 26,
+          "text": "累计日照",
+          "style": {
+            "textColor": "#AAB4B7",
+            "fontSize": 14,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "acc3v",
+          "name": "acc3v",
+          "type": "label",
+          "kind": "widget",
+          "x": 440,
+          "y": 74,
+          "w": 180,
+          "h": 44,
+          "text": "512 h",
+          "style": {
+            "textColor": "#6FE38A",
+            "fontSize": 26,
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "co2_gauge_wrap",
+      "name": "co2_gauge_wrap",
+      "type": "panel",
+      "kind": "widget",
+      "x": 676,
+      "y": 376,
+      "w": 328,
+      "h": 136,
+      "style": {
+        "bgColor": "#141A1C",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166"
+      },
+      "children": []
+    },
+    {
+      "id": "trend_nav_env",
+      "name": "trend_nav_env",
+      "type": "button",
+      "kind": "widget",
+      "x": 20,
+      "y": 532,
+      "w": 310,
+      "h": 52,
+      "text": "▶ 环控设备",
+      "style": {
+        "backgroundColor": "#3A4A2E",
+        "textColor": "#F8FAF9",
+        "radius": 3,
+        "fontSize": 18
+      },
+      "anim": {
+        "target": "EnvControl"
+      },
+      "children": []
+    },
+    {
+      "id": "trend_nav_alarm",
+      "name": "trend_nav_alarm",
+      "type": "button",
+      "kind": "widget",
+      "x": 346,
+      "y": 532,
+      "w": 310,
+      "h": 52,
+      "text": "⚠ 告警中心",
+      "style": {
+        "backgroundColor": "#4A2E32",
+        "textColor": "#F8FAF9",
+        "radius": 3,
+        "fontSize": 18
+      },
+      "anim": {
+        "target": "Alarm"
+      },
+      "children": []
+    },
+    {
+      "id": "trend_nav_main",
+      "name": "trend_nav_main",
+      "type": "button",
+      "kind": "widget",
+      "x": 672,
+      "y": 532,
+      "w": 332,
+      "h": 52,
+      "text": "◀ 返回棚区总览",
+      "style": {
+        "backgroundColor": "#23402E",
+        "textColor": "#F8FAF9",
+        "radius": 3,
+        "fontSize": 18
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

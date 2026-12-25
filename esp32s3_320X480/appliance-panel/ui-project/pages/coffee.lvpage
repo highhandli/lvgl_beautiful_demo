@@ -1,0 +1,417 @@
+{
+  "kind": "page",
+  "id": "Coffee",
+  "name": "Coffee",
+  "file": "pages/coffee.lvpage",
+  "type": "screen",
+  "width": 320,
+  "height": 480,
+  "bgColor": "#111a14",
+  "children": [
+    {
+      "id": "cof_title",
+      "name": "cof_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 10,
+      "w": 180,
+      "h": 30,
+      "text": "现磨咖啡机",
+      "style": {
+        "textColor": "#e8f0e4",
+        "fontSize": 20
+      },
+      "children": []
+    },
+    {
+      "id": "brew_state",
+      "name": "brew_state",
+      "type": "label",
+      "kind": "widget",
+      "x": 190,
+      "y": 12,
+      "w": 120,
+      "h": 26,
+      "text": "○ 待机 · 就绪",
+      "style": {
+        "textColor": "#a3e635",
+        "fontSize": 13,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "coffee_hero",
+      "name": "coffee_hero",
+      "type": "container",
+      "kind": "widget",
+      "x": 10,
+      "y": 46,
+      "w": 300,
+      "h": 130,
+      "style": {
+        "bgColor": "#1a241d",
+        "radius": 12,
+        "borderWidth": 1,
+        "borderColor": "#2c3a2f"
+      },
+      "children": [
+        {
+          "id": "coffee_maker_2",
+          "name": "coffee_maker_2",
+          "type": "device",
+          "kind": "widget",
+          "x": 8,
+          "y": 8,
+          "w": 96,
+          "h": 100,
+          "text": "咖啡机",
+          "style": {
+            "radius": 10,
+            "borderWidth": 1,
+            "borderColor": "#4ade80"
+          },
+          "device": "coffee_maker",
+          "state": "stopped",
+          "tips": "冲煮按钮调 ui.device_state(id,\"run\")",
+          "children": []
+        },
+        {
+          "id": "temp_arc",
+          "name": "temp_arc",
+          "type": "meter",
+          "kind": "widget",
+          "x": 116,
+          "y": 12,
+          "w": 88,
+          "h": 88,
+          "value": 92.0,
+          "style": {
+            "textColor": "#a3e635",
+            "fontSize": 16
+          },
+          "children": []
+        },
+        {
+          "id": "temp_read",
+          "name": "temp_read",
+          "type": "label",
+          "kind": "widget",
+          "x": 210,
+          "y": 30,
+          "w": 82,
+          "h": 24,
+          "text": "目标 92℃",
+          "style": {
+            "textColor": "#9db29a",
+            "fontSize": 13
+          },
+          "children": []
+        },
+        {
+          "id": "cup_hint",
+          "name": "cup_hint",
+          "type": "label",
+          "kind": "widget",
+          "x": 210,
+          "y": 60,
+          "w": 82,
+          "h": 24,
+          "text": "今日 4 杯",
+          "style": {
+            "textColor": "#e8f0e4",
+            "fontSize": 13
+          },
+          "children": []
+        },
+        {
+          "id": "water_hint",
+          "name": "water_hint",
+          "type": "label",
+          "kind": "widget",
+          "x": 210,
+          "y": 90,
+          "w": 82,
+          "h": 24,
+          "text": "水箱 62%",
+          "style": {
+            "textColor": "#fbbf24",
+            "fontSize": 13
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "param_title",
+      "name": "param_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 182,
+      "w": 140,
+      "h": 20,
+      "text": "02 / 冲煮参数",
+      "style": {
+        "textColor": "#4ade80",
+        "fontSize": 13
+      },
+      "children": []
+    },
+    {
+      "id": "brew_temp",
+      "name": "brew_temp",
+      "type": "slider",
+      "kind": "widget",
+      "x": 10,
+      "y": 208,
+      "w": 220,
+      "h": 20,
+      "value": 92.0,
+      "style": {
+        "bgColor": "#2c3a2f",
+        "textColor": "#a3e635"
+      },
+      "valueKey": "brew_temp",
+      "children": []
+    },
+    {
+      "id": "brew_level",
+      "name": "brew_level",
+      "type": "slider",
+      "kind": "widget",
+      "x": 10,
+      "y": 238,
+      "w": 220,
+      "h": 20,
+      "value": 5.0,
+      "style": {
+        "bgColor": "#2c3a2f",
+        "textColor": "#fbbf24"
+      },
+      "valueKey": "brew_level",
+      "children": []
+    },
+    {
+      "id": "level_read",
+      "name": "level_read",
+      "type": "label",
+      "kind": "widget",
+      "x": 236,
+      "y": 236,
+      "w": 74,
+      "h": 24,
+      "text": "浓度档位 5",
+      "style": {
+        "textColor": "#9db29a",
+        "fontSize": 13
+      },
+      "readOnly": true,
+      "children": []
+    },
+    {
+      "id": "btn_brew",
+      "name": "btn_brew",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 268,
+      "w": 144,
+      "h": 42,
+      "text": "▶ 开始冲煮",
+      "style": {
+        "bgColor": "#4ade80",
+        "textColor": "#0f1a12",
+        "radius": 8,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "btn_stop_coffee",
+      "name": "btn_stop_coffee",
+      "type": "button",
+      "kind": "widget",
+      "x": 166,
+      "y": 268,
+      "w": 144,
+      "h": 42,
+      "text": "■ 停止",
+      "style": {
+        "bgColor": "#8a6720",
+        "textColor": "#ffffff",
+        "radius": 8,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "btn_reset_coffee",
+      "name": "btn_reset_coffee",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 318,
+      "w": 144,
+      "h": 38,
+      "text": "◆ 复位",
+      "style": {
+        "bgColor": "#26333f",
+        "textColor": "#e8f0e4",
+        "radius": 8,
+        "fontSize": 15,
+        "borderWidth": 1,
+        "borderColor": "#4ade80"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_back_coffee",
+      "name": "btn_back_coffee",
+      "type": "button",
+      "kind": "widget",
+      "x": 166,
+      "y": 318,
+      "w": 144,
+      "h": 38,
+      "text": "← 返回",
+      "style": {
+        "bgColor": "#1a241d",
+        "textColor": "#9db29a",
+        "radius": 8,
+        "fontSize": 15,
+        "borderWidth": 1,
+        "borderColor": "#2c3a2f"
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    },
+    {
+      "id": "coffee_hint",
+      "name": "coffee_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 366,
+      "w": 300,
+      "h": 50,
+      "text": "研磨 15s · 预浸 3s · 双杯",
+      "style": {
+        "backgroundColor": "#1a241d",
+        "textColor": "#9db29a",
+        "radius": 10,
+        "fontSize": 13,
+        "textAlign": "center",
+        "borderWidth": 1,
+        "borderColor": "#2c3a2f"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_row_c",
+      "name": "nav_row_c",
+      "type": "container",
+      "kind": "widget",
+      "x": 10,
+      "y": 428,
+      "w": 300,
+      "h": 44,
+      "style": {
+        "bgColor": "#1a241d",
+        "radius": 10
+      },
+      "children": [
+        {
+          "id": "nav_c_main",
+          "name": "nav_c_main",
+          "type": "button",
+          "kind": "widget",
+          "x": 4,
+          "y": 4,
+          "w": 70,
+          "h": 36,
+          "text": "首页",
+          "style": {
+            "bgColor": "#3e6f50",
+            "textColor": "#ffffff",
+            "radius": 8,
+            "fontSize": 14
+          },
+          "anim": {
+            "target": "Main"
+          },
+          "children": []
+        },
+        {
+          "id": "nav_c_wash",
+          "name": "nav_c_wash",
+          "type": "button",
+          "kind": "widget",
+          "x": 80,
+          "y": 4,
+          "w": 70,
+          "h": 36,
+          "text": "洗涤",
+          "style": {
+            "bgColor": "#8a6720",
+            "textColor": "#ffffff",
+            "radius": 8,
+            "fontSize": 14
+          },
+          "anim": {
+            "target": "Wash"
+          },
+          "children": []
+        },
+        {
+          "id": "nav_c_air",
+          "name": "nav_c_air",
+          "type": "button",
+          "kind": "widget",
+          "x": 156,
+          "y": 4,
+          "w": 70,
+          "h": 36,
+          "text": "空气",
+          "style": {
+            "bgColor": "#176b87",
+            "textColor": "#ffffff",
+            "radius": 8,
+            "fontSize": 14
+          },
+          "anim": {
+            "target": "Air"
+          },
+          "children": []
+        },
+        {
+          "id": "nav_c_set",
+          "name": "nav_c_set",
+          "type": "button",
+          "kind": "widget",
+          "x": 232,
+          "y": 4,
+          "w": 64,
+          "h": 36,
+          "text": "设置",
+          "style": {
+            "bgColor": "#26333f",
+            "textColor": "#ffffff",
+            "radius": 8,
+            "fontSize": 14
+          },
+          "anim": {
+            "target": "Settings"
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

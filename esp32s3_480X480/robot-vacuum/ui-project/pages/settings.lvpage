@@ -1,0 +1,229 @@
+{
+  "kind": "page",
+  "id": "Settings",
+  "name": "Settings",
+  "file": "pages/settings.lvpage",
+  "type": "screen",
+  "width": 480,
+  "height": 480,
+  "bgColor": "#0d1117",
+  "children": [
+    {
+      "id": "btn_set_back",
+      "name": "btn_set_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 12,
+      "w": 72,
+      "h": 40,
+      "text": "◀ 返回",
+      "style": {
+        "bgColor": "#21262d",
+        "textColor": "#e6edf3",
+        "fontSize": 14,
+        "radius": 8,
+        "borderColor": "#30363d",
+        "borderWidth": 1
+      },
+      "children": []
+    },
+    {
+      "id": "set_title",
+      "name": "set_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 100,
+      "y": 16,
+      "w": 200,
+      "h": 28,
+      "text": "设置",
+      "style": {
+        "textColor": "#e6edf3",
+        "fontSize": 20
+      },
+      "children": []
+    },
+    {
+      "id": "set_wifi_label",
+      "name": "set_wifi_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 64,
+      "w": 220,
+      "h": 26,
+      "text": "家庭 Wi-Fi",
+      "style": {
+        "textColor": "#e6edf3",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "set_wifi_switch",
+      "name": "set_wifi_switch",
+      "type": "switch",
+      "kind": "widget",
+      "x": 400,
+      "y": 62,
+      "w": 56,
+      "h": 30,
+      "checked": true,
+      "children": []
+    },
+    {
+      "id": "set_child_label",
+      "name": "set_child_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 108,
+      "w": 220,
+      "h": 26,
+      "text": "童锁",
+      "style": {
+        "textColor": "#e6edf3",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "set_child_switch",
+      "name": "set_child_switch",
+      "type": "switch",
+      "kind": "widget",
+      "x": 400,
+      "y": 106,
+      "w": 56,
+      "h": 30,
+      "children": []
+    },
+    {
+      "id": "set_volume_slider",
+      "name": "set_volume_slider",
+      "type": "slider",
+      "kind": "widget",
+      "x": 16,
+      "y": 156,
+      "w": 300,
+      "h": 20,
+      "value": 60.0,
+      "style": {
+        "bgColor": "#21262d",
+        "textColor": "#58a6ff"
+      },
+      "children": []
+    },
+    {
+      "id": "set_volume_bar",
+      "name": "set_volume_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 16,
+      "y": 184,
+      "w": 300,
+      "h": 12,
+      "value": 60.0,
+      "style": {
+        "bgColor": "#21262d",
+        "textColor": "#58a6ff",
+        "radius": 6
+      },
+      "children": []
+    },
+    {
+      "id": "set_volume_label",
+      "name": "set_volume_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 202,
+      "w": 300,
+      "h": 22,
+      "text": "提示音音量 60 %",
+      "style": {
+        "textColor": "#8b949e",
+        "fontSize": 13
+      },
+      "children": []
+    },
+    {
+      "id": "set_plan_dropdown",
+      "name": "set_plan_dropdown",
+      "type": "dropdown",
+      "kind": "widget",
+      "x": 16,
+      "y": 240,
+      "w": 200,
+      "h": 38,
+      "options": [
+        "每日 09:00",
+        "每日 14:00",
+        "工作日 10:00"
+      ],
+      "style": {
+        "bgColor": "#161b22",
+        "textColor": "#e6edf3",
+        "fontSize": 14,
+        "radius": 8,
+        "borderColor": "#30363d",
+        "borderWidth": 1
+      },
+      "children": []
+    },
+    {
+      "id": "set_plan_label",
+      "name": "set_plan_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 232,
+      "y": 246,
+      "w": 232,
+      "h": 26,
+      "text": "定时清扫时段",
+      "style": {
+        "textColor": "#8b949e",
+        "fontSize": 13
+      },
+      "children": []
+    },
+    {
+      "id": "set_tip",
+      "name": "set_tip",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 296,
+      "w": 448,
+      "h": 24,
+      "text": "恢复出厂将清除全部配置",
+      "style": {
+        "textColor": "#8b949e",
+        "fontSize": 13
+      },
+      "children": []
+    },
+    {
+      "id": "btn_set_restore",
+      "name": "btn_set_restore",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 328,
+      "w": 212,
+      "h": 56,
+      "text": "恢复出厂设置",
+      "style": {
+        "bgColor": "#da3633",
+        "textColor": "#ffffff",
+        "fontSize": 16,
+        "radius": 10
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

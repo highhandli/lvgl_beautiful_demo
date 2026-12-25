@@ -1,0 +1,171 @@
+{
+  "kind": "page",
+  "id": "CleanLog",
+  "name": "CleanLog",
+  "file": "pages/cleanLog.lvpage",
+  "type": "screen",
+  "width": 480,
+  "height": 480,
+  "bgColor": "#0d1117",
+  "children": [
+    {
+      "id": "btn_log_back",
+      "name": "btn_log_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 12,
+      "w": 72,
+      "h": 40,
+      "text": "◀ 返回",
+      "style": {
+        "bgColor": "#21262d",
+        "textColor": "#e6edf3",
+        "fontSize": 14,
+        "radius": 8,
+        "borderColor": "#30363d",
+        "borderWidth": 1
+      },
+      "children": []
+    },
+    {
+      "id": "log_title",
+      "name": "log_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 100,
+      "y": 16,
+      "w": 200,
+      "h": 28,
+      "text": "清扫记录 · 本周",
+      "style": {
+        "textColor": "#e6edf3",
+        "fontSize": 20
+      },
+      "children": []
+    },
+    {
+      "id": "log_hint",
+      "name": "log_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 300,
+      "y": 18,
+      "w": 164,
+      "h": 26,
+      "text": "共 7 条记录",
+      "style": {
+        "textColor": "#8b949e",
+        "fontSize": 13,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "log_filter_dropdown",
+      "name": "log_filter_dropdown",
+      "type": "dropdown",
+      "kind": "widget",
+      "x": 16,
+      "y": 60,
+      "w": 168,
+      "h": 38,
+      "options": [
+        "全部记录",
+        "仅异常",
+        "仅完成"
+      ],
+      "style": {
+        "bgColor": "#161b22",
+        "textColor": "#e6edf3",
+        "fontSize": 14,
+        "radius": 8,
+        "borderColor": "#30363d",
+        "borderWidth": 1
+      },
+      "children": []
+    },
+    {
+      "id": "log_switch",
+      "name": "log_switch",
+      "type": "switch",
+      "kind": "widget",
+      "x": 200,
+      "y": 64,
+      "w": 56,
+      "h": 30,
+      "children": []
+    },
+    {
+      "id": "log_switch_label",
+      "name": "log_switch_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 264,
+      "y": 66,
+      "w": 90,
+      "h": 26,
+      "text": "仅看异常",
+      "style": {
+        "textColor": "#8b949e",
+        "fontSize": 13
+      },
+      "children": []
+    },
+    {
+      "id": "btn_log_export",
+      "name": "btn_log_export",
+      "type": "button",
+      "kind": "widget",
+      "x": 360,
+      "y": 60,
+      "w": 104,
+      "h": 38,
+      "text": "导出",
+      "style": {
+        "bgColor": "#1f6feb",
+        "textColor": "#ffffff",
+        "fontSize": 14,
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "log_kpi_panel",
+      "name": "log_kpi_panel",
+      "type": "panel",
+      "kind": "widget",
+      "x": 16,
+      "y": 108,
+      "w": 448,
+      "h": 60,
+      "style": {
+        "bgColor": "#161b22",
+        "borderColor": "#30363d",
+        "borderWidth": 1,
+        "radius": 10
+      },
+      "children": [
+        {
+          "id": "log_kpi_label",
+          "name": "log_kpi_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 10,
+          "w": 424,
+          "h": 40,
+          "text": "本周累计清扫 7 次 · 总时长 4 小时 12 分",
+          "style": {
+            "textColor": "#8b949e",
+            "fontSize": 13
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

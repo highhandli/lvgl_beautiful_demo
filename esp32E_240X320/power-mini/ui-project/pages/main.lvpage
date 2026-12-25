@@ -1,0 +1,345 @@
+{
+  "kind": "page",
+  "id": "Main",
+  "name": "Main",
+  "file": "pages/main.lvpage",
+  "type": "screen",
+  "width": 240,
+  "height": 320,
+  "bgColor": "#f7f7f5",
+  "children": [
+    {
+      "id": "brand_label",
+      "name": "brand_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 8,
+      "w": 130,
+      "h": 20,
+      "text": "能耗监控",
+      "style": {
+        "textColor": "#18181b",
+        "fontSize": 16,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "clock_label",
+      "name": "clock_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 150,
+      "y": 8,
+      "w": 80,
+      "h": 20,
+      "text": "09:41 周三",
+      "style": {
+        "textColor": "#71717a",
+        "fontSize": 12,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "kpi_card",
+      "name": "kpi_card",
+      "type": "container",
+      "kind": "widget",
+      "x": 10,
+      "y": 32,
+      "w": 220,
+      "h": 88,
+      "style": {
+        "bgColor": "#ffffff",
+        "radius": 12,
+        "borderWidth": 1,
+        "borderColor": "#e4e4e7"
+      },
+      "children": [
+        {
+          "id": "today_title",
+          "name": "today_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 10,
+          "w": 100,
+          "h": 18,
+          "text": "今日用电",
+          "style": {
+            "textColor": "#71717a",
+            "fontSize": 13
+          },
+          "children": []
+        },
+        {
+          "id": "today_value",
+          "name": "today_value",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 28,
+          "w": 100,
+          "h": 40,
+          "text": "128.6",
+          "style": {
+            "textColor": "#18181b",
+            "fontSize": 30,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "today_unit",
+          "name": "today_unit",
+          "type": "label",
+          "kind": "widget",
+          "x": 100,
+          "y": 46,
+          "w": 30,
+          "h": 18,
+          "text": "kWh",
+          "style": {
+            "textColor": "#71717a",
+            "fontSize": 12
+          },
+          "children": []
+        },
+        {
+          "id": "energy_arc",
+          "name": "energy_arc",
+          "type": "meter",
+          "kind": "widget",
+          "x": 148,
+          "y": 2,
+          "w": 64,
+          "h": 64,
+          "value": 64.0,
+          "style": {
+            "textColor": "#2563eb",
+            "borderWidth": 6
+          },
+          "children": []
+        },
+        {
+          "id": "arc_tag",
+          "name": "arc_tag",
+          "type": "label",
+          "kind": "widget",
+          "x": 146,
+          "y": 68,
+          "w": 64,
+          "h": 14,
+          "text": "预算 64%",
+          "style": {
+            "textColor": "#2563eb",
+            "fontSize": 11,
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "cat_title",
+      "name": "cat_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 128,
+      "w": 100,
+      "h": 16,
+      "text": "分项能耗",
+      "style": {
+        "textColor": "#71717a",
+        "fontSize": 12
+      },
+      "children": []
+    },
+    {
+      "id": "cat_list",
+      "name": "cat_list",
+      "type": "container",
+      "kind": "widget",
+      "x": 10,
+      "y": 148,
+      "w": 220,
+      "h": 116,
+      "style": {
+        "bgColor": "#ffffff",
+        "radius": 12,
+        "borderWidth": 1,
+        "borderColor": "#e4e4e7"
+      },
+      "children": [
+        {
+          "id": "hvac_label",
+          "name": "hvac_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 8,
+          "w": 100,
+          "h": 16,
+          "text": "空调 54.2",
+          "style": {
+            "textColor": "#18181b",
+            "fontSize": 12
+          },
+          "children": []
+        },
+        {
+          "id": "hvac_bar",
+          "name": "hvac_bar",
+          "type": "bar",
+          "kind": "widget",
+          "x": 12,
+          "y": 26,
+          "w": 196,
+          "h": 10,
+          "value": 72.0,
+          "style": {
+            "bgColor": "#e4e4e7",
+            "textColor": "#2563eb",
+            "radius": 5
+          },
+          "children": []
+        },
+        {
+          "id": "lamp_label",
+          "name": "lamp_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 44,
+          "w": 100,
+          "h": 16,
+          "text": "照明 31.5",
+          "style": {
+            "textColor": "#18181b",
+            "fontSize": 12
+          },
+          "children": []
+        },
+        {
+          "id": "lamp_bar",
+          "name": "lamp_bar",
+          "type": "bar",
+          "kind": "widget",
+          "x": 12,
+          "y": 62,
+          "w": 196,
+          "h": 10,
+          "value": 44.0,
+          "style": {
+            "bgColor": "#e4e4e7",
+            "textColor": "#18181b",
+            "radius": 5
+          },
+          "children": []
+        },
+        {
+          "id": "plug_label",
+          "name": "plug_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 80,
+          "w": 100,
+          "h": 16,
+          "text": "插座 42.9",
+          "style": {
+            "textColor": "#18181b",
+            "fontSize": 12
+          },
+          "children": []
+        },
+        {
+          "id": "plug_bar",
+          "name": "plug_bar",
+          "type": "bar",
+          "kind": "widget",
+          "x": 12,
+          "y": 98,
+          "w": 160,
+          "h": 10,
+          "value": 58.0,
+          "style": {
+            "bgColor": "#e4e4e7",
+            "textColor": "#71717a",
+            "radius": 5
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "nav_trend",
+      "name": "nav_trend",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 274,
+      "w": 68,
+      "h": 38,
+      "text": "趋势",
+      "style": {
+        "bgColor": "#eef2ff",
+        "textColor": "#2563eb",
+        "fontSize": 14,
+        "radius": 10
+      },
+      "anim": {
+        "target": "Trend"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_detail",
+      "name": "nav_detail",
+      "type": "button",
+      "kind": "widget",
+      "x": 86,
+      "y": 274,
+      "w": 68,
+      "h": 38,
+      "text": "回路",
+      "style": {
+        "bgColor": "#f4f4f5",
+        "textColor": "#18181b",
+        "fontSize": 14,
+        "radius": 10
+      },
+      "anim": {
+        "target": "Detail"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_settings",
+      "name": "nav_settings",
+      "type": "button",
+      "kind": "widget",
+      "x": 162,
+      "y": 274,
+      "w": 68,
+      "h": 38,
+      "text": "设置",
+      "style": {
+        "bgColor": "#f4f4f5",
+        "textColor": "#18181b",
+        "fontSize": 14,
+        "radius": 10
+      },
+      "anim": {
+        "target": "Settings"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": true,
+  "aiGenerated": true
+}

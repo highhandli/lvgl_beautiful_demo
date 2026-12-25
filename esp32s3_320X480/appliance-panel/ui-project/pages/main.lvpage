@@ -1,0 +1,414 @@
+{
+  "kind": "page",
+  "id": "Main",
+  "name": "Main",
+  "file": "pages/main.lvpage",
+  "type": "screen",
+  "width": 320,
+  "height": 480,
+  "bgColor": "#111a14",
+  "children": [
+    {
+      "id": "brand",
+      "name": "brand",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 10,
+      "w": 200,
+      "h": 30,
+      "text": "绿野智慧家",
+      "style": {
+        "textColor": "#e8f0e4",
+        "fontSize": 20,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "online_label",
+      "name": "online_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 210,
+      "y": 12,
+      "w": 100,
+      "h": 26,
+      "text": "● 3 台在线",
+      "style": {
+        "textColor": "#4ade80",
+        "fontSize": 14,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "kpi_row",
+      "name": "kpi_row",
+      "type": "container",
+      "kind": "widget",
+      "x": 10,
+      "y": 46,
+      "w": 300,
+      "h": 64,
+      "style": {
+        "bgColor": "#1a241d",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#2c3a2f"
+      },
+      "children": [
+        {
+          "id": "kpi_cup",
+          "name": "kpi_cup",
+          "type": "label",
+          "kind": "widget",
+          "x": 8,
+          "y": 8,
+          "w": 90,
+          "h": 24,
+          "text": "今日咖啡",
+          "style": {
+            "textColor": "#9db29a",
+            "fontSize": 12
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_cup_val",
+          "name": "kpi_cup_val",
+          "type": "label",
+          "kind": "widget",
+          "x": 8,
+          "y": 30,
+          "w": 90,
+          "h": 28,
+          "text": "4 杯",
+          "style": {
+            "textColor": "#a3e635",
+            "fontSize": 20
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_air",
+          "name": "kpi_air",
+          "type": "label",
+          "kind": "widget",
+          "x": 108,
+          "y": 8,
+          "w": 90,
+          "h": 24,
+          "text": "厨房PM2.5",
+          "style": {
+            "textColor": "#9db29a",
+            "fontSize": 12
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_air_val",
+          "name": "kpi_air_val",
+          "type": "label",
+          "kind": "widget",
+          "x": 108,
+          "y": 30,
+          "w": 90,
+          "h": 28,
+          "text": "22",
+          "style": {
+            "textColor": "#4ade80",
+            "fontSize": 20
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_power",
+          "name": "kpi_power",
+          "type": "label",
+          "kind": "widget",
+          "x": 208,
+          "y": 8,
+          "w": 84,
+          "h": 24,
+          "text": "总功率",
+          "style": {
+            "textColor": "#9db29a",
+            "fontSize": 12
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_power_val",
+          "name": "kpi_power_val",
+          "type": "label",
+          "kind": "widget",
+          "x": 208,
+          "y": 30,
+          "w": 84,
+          "h": 28,
+          "text": "1.4kW",
+          "style": {
+            "textColor": "#fbbf24",
+            "fontSize": 20
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "dev_row",
+      "name": "dev_row",
+      "type": "container",
+      "kind": "widget",
+      "x": 10,
+      "y": 120,
+      "w": 300,
+      "h": 108,
+      "style": {
+        "bgColor": "#1a241d",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#2c3a2f"
+      },
+      "children": [
+        {
+          "id": "coffee_maker",
+          "name": "coffee_maker",
+          "type": "device",
+          "kind": "widget",
+          "x": 8,
+          "y": 6,
+          "w": 92,
+          "h": 96,
+          "text": "咖啡机",
+          "style": {
+            "radius": 10,
+            "borderWidth": 1,
+            "borderColor": "#4ade80"
+          },
+          "device": "coffee_maker",
+          "state": "stopped",
+          "tips": "冲煮按钮调 ui.device_state(id,\"run\")",
+          "children": []
+        },
+        {
+          "id": "washing_machine",
+          "name": "washing_machine",
+          "type": "device",
+          "kind": "widget",
+          "x": 104,
+          "y": 6,
+          "w": 92,
+          "h": 96,
+          "text": "洗衣机",
+          "style": {
+            "radius": 10,
+            "borderWidth": 1,
+            "borderColor": "#a3e635"
+          },
+          "device": "washing_machine",
+          "state": "stopped",
+          "tips": "启动按钮调 ui.device_state(id,\"run\")",
+          "children": []
+        },
+        {
+          "id": "air_purifier",
+          "name": "air_purifier",
+          "type": "device",
+          "kind": "widget",
+          "x": 200,
+          "y": 6,
+          "w": 92,
+          "h": 96,
+          "text": "净化器",
+          "style": {
+            "radius": 10,
+            "borderWidth": 1,
+            "borderColor": "#fbbf24"
+          },
+          "device": "air_purifier",
+          "state": "stopped",
+          "tips": "开启按钮调 ui.device_state(id,\"run\")",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "scene_title",
+      "name": "scene_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 236,
+      "w": 140,
+      "h": 22,
+      "text": "01 / 快捷场景",
+      "style": {
+        "textColor": "#4ade80",
+        "fontSize": 13
+      },
+      "children": []
+    },
+    {
+      "id": "btn_scene_morning",
+      "name": "btn_scene_morning",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 262,
+      "w": 144,
+      "h": 40,
+      "text": "☀ 晨间咖啡",
+      "style": {
+        "bgColor": "#4ade80",
+        "textColor": "#0f1a12",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "btn_scene_clean",
+      "name": "btn_scene_clean",
+      "type": "button",
+      "kind": "widget",
+      "x": 166,
+      "y": 262,
+      "w": 144,
+      "h": 40,
+      "text": "◆ 深度洁净",
+      "style": {
+        "bgColor": "#2c3a2f",
+        "textColor": "#e8f0e4",
+        "radius": 8,
+        "fontSize": 15,
+        "borderWidth": 1,
+        "borderColor": "#4ade80"
+      },
+      "children": []
+    },
+    {
+      "id": "trend",
+      "name": "trend",
+      "type": "chart",
+      "kind": "widget",
+      "x": 10,
+      "y": 312,
+      "w": 300,
+      "h": 108,
+      "text": "近 7 日用电 kWh",
+      "style": {
+        "bgColor": "#1a241d",
+        "textColor": "#a3e635",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#2c3a2f"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_row",
+      "name": "nav_row",
+      "type": "container",
+      "kind": "widget",
+      "x": 10,
+      "y": 428,
+      "w": 300,
+      "h": 44,
+      "style": {
+        "bgColor": "#1a241d",
+        "radius": 10
+      },
+      "children": [
+        {
+          "id": "nav_coffee",
+          "name": "nav_coffee",
+          "type": "button",
+          "kind": "widget",
+          "x": 4,
+          "y": 4,
+          "w": 70,
+          "h": 36,
+          "text": "咖啡",
+          "style": {
+            "bgColor": "#3e6f50",
+            "textColor": "#ffffff",
+            "radius": 8,
+            "fontSize": 14
+          },
+          "anim": {
+            "target": "Coffee"
+          },
+          "children": []
+        },
+        {
+          "id": "nav_wash",
+          "name": "nav_wash",
+          "type": "button",
+          "kind": "widget",
+          "x": 80,
+          "y": 4,
+          "w": 70,
+          "h": 36,
+          "text": "洗涤",
+          "style": {
+            "bgColor": "#8a6720",
+            "textColor": "#ffffff",
+            "radius": 8,
+            "fontSize": 14
+          },
+          "anim": {
+            "target": "Wash"
+          },
+          "children": []
+        },
+        {
+          "id": "nav_air",
+          "name": "nav_air",
+          "type": "button",
+          "kind": "widget",
+          "x": 156,
+          "y": 4,
+          "w": 70,
+          "h": 36,
+          "text": "空气",
+          "style": {
+            "bgColor": "#176b87",
+            "textColor": "#ffffff",
+            "radius": 8,
+            "fontSize": 14
+          },
+          "anim": {
+            "target": "Air"
+          },
+          "children": []
+        },
+        {
+          "id": "nav_setting",
+          "name": "nav_setting",
+          "type": "button",
+          "kind": "widget",
+          "x": 232,
+          "y": 4,
+          "w": 64,
+          "h": 36,
+          "text": "设置",
+          "style": {
+            "bgColor": "#26333f",
+            "textColor": "#ffffff",
+            "radius": 8,
+            "fontSize": 14
+          },
+          "anim": {
+            "target": "Settings"
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "version": 1,
+  "home": true,
+  "aiGenerated": true
+}

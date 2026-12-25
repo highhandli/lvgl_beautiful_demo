@@ -1,0 +1,356 @@
+{
+  "kind": "page",
+  "id": "Main",
+  "name": "Main",
+  "file": "pages/main.lvpage",
+  "type": "screen",
+  "width": 800,
+  "height": 480,
+  "bgColor": "#20272A",
+  "children": [
+    {
+      "id": "home_brand",
+      "name": "home_brand",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 12,
+      "w": 300,
+      "h": 36,
+      "text": "ICU 病区协同工作台",
+      "style": {
+        "textColor": "#F8FAF9",
+        "fontSize": 24,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "home_clock",
+      "name": "home_clock",
+      "type": "label",
+      "kind": "widget",
+      "x": 620,
+      "y": 12,
+      "w": 160,
+      "h": 36,
+      "text": "06:40  周四",
+      "style": {
+        "textColor": "#AAB4B7",
+        "fontSize": 15,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "home_kpi_patients",
+      "name": "home_kpi_patients",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 20,
+      "y": 58,
+      "w": 180,
+      "h": 88,
+      "text": "在床患者   8 床",
+      "style": {
+        "backgroundColor": "#141A1C",
+        "textColor": "#FFCA3A",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166",
+        "fontSize": 17
+      },
+      "children": []
+    },
+    {
+      "id": "home_kpi_alarm",
+      "name": "home_kpi_alarm",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 212,
+      "y": 58,
+      "w": 180,
+      "h": 88,
+      "text": "待处理告警   2 条",
+      "style": {
+        "backgroundColor": "#141A1C",
+        "textColor": "#EF3E50",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166",
+        "fontSize": 17
+      },
+      "children": []
+    },
+    {
+      "id": "home_kpi_orders",
+      "name": "home_kpi_orders",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 404,
+      "y": 58,
+      "w": 180,
+      "h": 88,
+      "text": "护理任务   5 项",
+      "style": {
+        "backgroundColor": "#141A1C",
+        "textColor": "#7FD3A0",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166",
+        "fontSize": 17
+      },
+      "children": []
+    },
+    {
+      "id": "home_kpi_devices",
+      "name": "home_kpi_devices",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 596,
+      "y": 58,
+      "w": 184,
+      "h": 88,
+      "text": "设备在线率   86%",
+      "style": {
+        "backgroundColor": "#141A1C",
+        "textColor": "#6FB6E8",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166",
+        "fontSize": 17
+      },
+      "children": []
+    },
+    {
+      "id": "home_mode_label",
+      "name": "home_mode_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 160,
+      "w": 300,
+      "h": 28,
+      "text": "病区模式 · 日间常规",
+      "style": {
+        "textColor": "#F8FAF9",
+        "fontSize": 17
+      },
+      "children": []
+    },
+    {
+      "id": "home_switch_night",
+      "name": "home_switch_night",
+      "type": "switch",
+      "kind": "widget",
+      "x": 640,
+      "y": 158,
+      "w": 56,
+      "h": 30,
+      "children": []
+    },
+    {
+      "id": "home_switch_night_hint",
+      "name": "home_switch_night_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 520,
+      "y": 160,
+      "w": 110,
+      "h": 28,
+      "text": "夜间静音",
+      "style": {
+        "textColor": "#AAB4B7",
+        "fontSize": 15,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "home_hr_chart",
+      "name": "home_hr_chart",
+      "type": "chart",
+      "kind": "widget",
+      "x": 20,
+      "y": 200,
+      "w": 470,
+      "h": 160,
+      "text": "病区实时生命体征趋势（HR / SpO）",
+      "style": {
+        "backgroundColor": "#141A1C",
+        "textColor": "#7FD3A0",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "home_btn_bed12",
+      "name": "home_btn_bed12",
+      "type": "button",
+      "kind": "widget",
+      "x": 508,
+      "y": 200,
+      "w": 272,
+      "h": 48,
+      "text": "▶ BED-12 患者甲 · 重点关注",
+      "style": {
+        "backgroundColor": "#B8860B",
+        "textColor": "#FFFFFF",
+        "radius": 4,
+        "fontSize": 16
+      },
+      "anim": {
+        "target": "Patients"
+      },
+      "children": []
+    },
+    {
+      "id": "home_btn_bed07",
+      "name": "home_btn_bed07",
+      "type": "button",
+      "kind": "widget",
+      "x": 508,
+      "y": 256,
+      "w": 272,
+      "h": 48,
+      "text": "▶ BED-07 患者乙 · 稳定",
+      "style": {
+        "backgroundColor": "#2A3438",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 16
+      },
+      "anim": {
+        "target": "Patients"
+      },
+      "children": []
+    },
+    {
+      "id": "home_btn_quick_alarm",
+      "name": "home_btn_quick_alarm",
+      "type": "button",
+      "kind": "widget",
+      "x": 508,
+      "y": 312,
+      "w": 272,
+      "h": 48,
+      "text": "⚠ 快速进入告警中心",
+      "style": {
+        "backgroundColor": "#EF3E50",
+        "textColor": "#FFFFFF",
+        "radius": 4,
+        "fontSize": 16
+      },
+      "anim": {
+        "target": "Alarm"
+      },
+      "children": []
+    },
+    {
+      "id": "home_hint",
+      "name": "home_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 368,
+      "w": 760,
+      "h": 26,
+      "text": "日间模式：告警音全级，交接班提醒开启",
+      "style": {
+        "textColor": "#AAB4B7",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "nav_patients",
+      "name": "nav_patients",
+      "type": "button",
+      "kind": "widget",
+      "x": 20,
+      "y": 404,
+      "w": 180,
+      "h": 58,
+      "text": "患者监护",
+      "style": {
+        "backgroundColor": "#2F6F5A",
+        "textColor": "#FFFFFF",
+        "radius": 4,
+        "fontSize": 17
+      },
+      "anim": {
+        "target": "Patients"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_orders",
+      "name": "nav_orders",
+      "type": "button",
+      "kind": "widget",
+      "x": 212,
+      "y": 404,
+      "w": 180,
+      "h": 58,
+      "text": "医嘱任务",
+      "style": {
+        "backgroundColor": "#3A5A7A",
+        "textColor": "#FFFFFF",
+        "radius": 4,
+        "fontSize": 17
+      },
+      "anim": {
+        "target": "Orders"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_devices",
+      "name": "nav_devices",
+      "type": "button",
+      "kind": "widget",
+      "x": 404,
+      "y": 404,
+      "w": 180,
+      "h": 58,
+      "text": "设备管理",
+      "style": {
+        "backgroundColor": "#5A4A22",
+        "textColor": "#FFFFFF",
+        "radius": 4,
+        "fontSize": 17
+      },
+      "anim": {
+        "target": "Devices"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_alarm",
+      "name": "nav_alarm",
+      "type": "button",
+      "kind": "widget",
+      "x": 596,
+      "y": 404,
+      "w": 184,
+      "h": 58,
+      "text": "告警中心",
+      "style": {
+        "backgroundColor": "#7A2E3A",
+        "textColor": "#FFFFFF",
+        "radius": 4,
+        "fontSize": 17
+      },
+      "anim": {
+        "target": "Alarm"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": true,
+  "aiGenerated": true
+}

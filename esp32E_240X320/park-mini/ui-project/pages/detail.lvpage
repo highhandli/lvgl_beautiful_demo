@@ -1,0 +1,297 @@
+{
+  "kind": "page",
+  "id": "Detail",
+  "name": "Detail",
+  "file": "pages/detail.lvpage",
+  "type": "screen",
+  "width": 240,
+  "height": 320,
+  "bgColor": "#10171D",
+  "children": [
+    {
+      "id": "detail_title",
+      "name": "detail_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 10,
+      "w": 150,
+      "h": 20,
+      "text": "分项用电对比",
+      "style": {
+        "textColor": "#F5FAFC",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "btn_detail_back",
+      "name": "btn_detail_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 184,
+      "y": 8,
+      "w": 46,
+      "h": 24,
+      "text": "◀ 返回",
+      "style": {
+        "backgroundColor": "#263B48",
+        "textColor": "#92A1AA",
+        "radius": 6,
+        "fontSize": 11
+      },
+      "children": []
+    },
+    {
+      "id": "ac_label",
+      "name": "ac_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 40,
+      "w": 120,
+      "h": 18,
+      "text": "空调 35%",
+      "style": {
+        "textColor": "#42C7EA",
+        "fontSize": 12
+      },
+      "children": []
+    },
+    {
+      "id": "ac_slider",
+      "name": "ac_slider",
+      "type": "slider",
+      "kind": "widget",
+      "x": 10,
+      "y": 60,
+      "w": 150,
+      "h": 28,
+      "value": 35.0,
+      "style": {
+        "backgroundColor": "#263B48",
+        "textColor": "#42C7EA",
+        "radius": 8
+      },
+      "valueKey": "ac",
+      "children": []
+    },
+    {
+      "id": "ac_bar",
+      "name": "ac_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 168,
+      "y": 60,
+      "w": 62,
+      "h": 28,
+      "value": 35.0,
+      "style": {
+        "backgroundColor": "#263B48",
+        "textColor": "#42C7EA",
+        "radius": 4
+      },
+      "valueKey": "ac",
+      "readOnly": true,
+      "children": []
+    },
+    {
+      "id": "light_label",
+      "name": "light_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 88,
+      "w": 120,
+      "h": 18,
+      "text": "照明 22%",
+      "style": {
+        "textColor": "#FFB548",
+        "fontSize": 12
+      },
+      "children": []
+    },
+    {
+      "id": "light_slider",
+      "name": "light_slider",
+      "type": "slider",
+      "kind": "widget",
+      "x": 10,
+      "y": 108,
+      "w": 150,
+      "h": 28,
+      "value": 22.0,
+      "style": {
+        "backgroundColor": "#263B48",
+        "textColor": "#FFB548",
+        "radius": 8
+      },
+      "valueKey": "light",
+      "children": []
+    },
+    {
+      "id": "light_bar",
+      "name": "light_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 168,
+      "y": 108,
+      "w": 62,
+      "h": 28,
+      "value": 22.0,
+      "style": {
+        "backgroundColor": "#263B48",
+        "textColor": "#FFB548",
+        "radius": 4
+      },
+      "valueKey": "light",
+      "readOnly": true,
+      "children": []
+    },
+    {
+      "id": "trip_title",
+      "name": "trip_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 140,
+      "w": 150,
+      "h": 18,
+      "text": "回路状态",
+      "style": {
+        "textColor": "#F5FAFC",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "dev_hvac",
+      "name": "dev_hvac",
+      "type": "device",
+      "kind": "widget",
+      "x": 10,
+      "y": 164,
+      "w": 96,
+      "h": 100,
+      "style": {
+        "textColor": "#F5FAFC"
+      },
+      "device": "wc_7c2bc15c55",
+      "state": "running",
+      "tips": "点击卡片启动暖通机组：handler 调 ui.device_state(id,\"run\")",
+      "children": []
+    },
+    {
+      "id": "trip_list",
+      "name": "trip_list",
+      "type": "container",
+      "kind": "widget",
+      "x": 118,
+      "y": 164,
+      "w": 112,
+      "h": 100,
+      "style": {
+        "bgColor": "#263B48",
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#3F4E59"
+      },
+      "children": [
+        {
+          "id": "trip_1",
+          "name": "trip_1",
+          "type": "sensor_status",
+          "kind": "widget",
+          "x": 6,
+          "y": 6,
+          "w": 100,
+          "h": 26,
+          "text": "● 1 号柜 正常",
+          "style": {
+            "backgroundColor": "#10171D",
+            "textColor": "#5FD69A",
+            "radius": 5,
+            "fontSize": 11
+          },
+          "children": []
+        },
+        {
+          "id": "trip_2",
+          "name": "trip_2",
+          "type": "sensor_status",
+          "kind": "widget",
+          "x": 6,
+          "y": 36,
+          "w": 100,
+          "h": 26,
+          "text": "● 2 号柜 偏高",
+          "style": {
+            "backgroundColor": "#10171D",
+            "textColor": "#FFB548",
+            "radius": 5,
+            "fontSize": 11
+          },
+          "children": []
+        },
+        {
+          "id": "trip_3",
+          "name": "trip_3",
+          "type": "sensor_status",
+          "kind": "widget",
+          "x": 6,
+          "y": 66,
+          "w": 100,
+          "h": 26,
+          "text": "● 3 号柜 正常",
+          "style": {
+            "backgroundColor": "#10171D",
+            "textColor": "#5FD69A",
+            "radius": 5,
+            "fontSize": 11
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "trip_note_2",
+      "name": "trip_note_2",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 274,
+      "w": 220,
+      "h": 20,
+      "text": "拖动滑块调节分项占比",
+      "style": {
+        "textColor": "#92A1AA",
+        "fontSize": 11
+      },
+      "children": []
+    },
+    {
+      "id": "nav_main_from_detail",
+      "name": "nav_main_from_detail",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 296,
+      "w": 220,
+      "h": 24,
+      "text": "回总览 ▶",
+      "style": {
+        "backgroundColor": "#2C6B82",
+        "textColor": "#F5FAFC",
+        "radius": 4,
+        "fontSize": 10
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

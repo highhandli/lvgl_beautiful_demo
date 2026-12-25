@@ -1,0 +1,332 @@
+{
+  "kind": "page",
+  "id": "Main",
+  "name": "Main",
+  "file": "pages/main.lvpage",
+  "type": "screen",
+  "width": 320,
+  "height": 480,
+  "bgColor": "#000000",
+  "children": [
+    {
+      "id": "brand",
+      "name": "brand",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 8,
+      "w": 160,
+      "h": 24,
+      "text": "客房中控",
+      "style": {
+        "textColor": "#ffffff",
+        "fontSize": 18,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "room_no",
+      "name": "room_no",
+      "type": "label",
+      "kind": "widget",
+      "x": 170,
+      "y": 8,
+      "w": 140,
+      "h": 24,
+      "text": "房间 XX-808",
+      "style": {
+        "textColor": "#a0a0a0",
+        "fontSize": 14,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "temp_arc",
+      "name": "temp_arc",
+      "type": "meter",
+      "kind": "widget",
+      "x": 10,
+      "y": 40,
+      "w": 130,
+      "h": 130,
+      "value": 24.0,
+      "style": {
+        "textColor": "#00c853",
+        "fontSize": 20
+      },
+      "children": []
+    },
+    {
+      "id": "temp_big",
+      "name": "temp_big",
+      "type": "label",
+      "kind": "widget",
+      "x": 45,
+      "y": 78,
+      "w": 60,
+      "h": 34,
+      "text": "24℃",
+      "style": {
+        "textColor": "#ffffff",
+        "fontSize": 22,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "temp_set_label",
+      "name": "temp_set_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 40,
+      "y": 114,
+      "w": 72,
+      "h": 20,
+      "text": "设定 24℃",
+      "style": {
+        "textColor": "#a0a0a0",
+        "fontSize": 13,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "summary_card",
+      "name": "summary_card",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 152,
+      "y": 40,
+      "w": 158,
+      "h": 62,
+      "text": "室内空气PM2.5 优",
+      "style": {
+        "backgroundColor": "#111111",
+        "textColor": "#00c853",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#333333",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "summary_card2",
+      "name": "summary_card2",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 152,
+      "y": 108,
+      "w": 158,
+      "h": 62,
+      "text": "灯组亮度 85%",
+      "style": {
+        "backgroundColor": "#111111",
+        "textColor": "#ffd600",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#333333",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "scene_now",
+      "name": "scene_now",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 10,
+      "y": 182,
+      "w": 300,
+      "h": 40,
+      "text": "场景 · 明亮",
+      "style": {
+        "backgroundColor": "#111111",
+        "textColor": "#ffffff",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#00c853",
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_row_title",
+      "name": "nav_row_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 232,
+      "w": 120,
+      "h": 20,
+      "text": "01 / 快捷入口",
+      "style": {
+        "textColor": "#00c853",
+        "fontSize": 13,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_climate",
+      "name": "nav_climate",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 258,
+      "w": 148,
+      "h": 60,
+      "text": " 温度控制",
+      "style": {
+        "backgroundColor": "#112a1e",
+        "textColor": "#00c853",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#00c853",
+        "fontSize": 16
+      },
+      "anim": {
+        "target": "Climate"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_scene",
+      "name": "nav_scene",
+      "type": "button",
+      "kind": "widget",
+      "x": 162,
+      "y": 258,
+      "w": 148,
+      "h": 60,
+      "text": "★ 场景模式",
+      "style": {
+        "backgroundColor": "#2a2411",
+        "textColor": "#ffd600",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#ffd600",
+        "fontSize": 16
+      },
+      "anim": {
+        "target": "Scene"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_service",
+      "name": "nav_service",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 328,
+      "w": 148,
+      "h": 60,
+      "text": "☎ 客房服务",
+      "style": {
+        "backgroundColor": "#111111",
+        "textColor": "#ffffff",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#333333",
+        "fontSize": 16
+      },
+      "anim": {
+        "target": "Service"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_alarm",
+      "name": "nav_alarm",
+      "type": "button",
+      "kind": "widget",
+      "x": 162,
+      "y": 328,
+      "w": 148,
+      "h": 60,
+      "text": "⚠ 告警记录",
+      "style": {
+        "backgroundColor": "#2a1114",
+        "textColor": "#ff1744",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#ff1744",
+        "fontSize": 16
+      },
+      "anim": {
+        "target": "Alarm"
+      },
+      "children": []
+    },
+    {
+      "id": "hint_bar",
+      "name": "hint_bar",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 400,
+      "w": 300,
+      "h": 28,
+      "text": "● 在线 6 台 · 2 条待处理告警",
+      "style": {
+        "backgroundColor": "#111111",
+        "textColor": "#a0a0a0",
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#333333",
+        "fontSize": 12,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_climate_tab",
+      "name": "nav_climate_tab",
+      "type": "button",
+      "kind": "widget",
+      "x": 112,
+      "y": 438,
+      "w": 96,
+      "h": 34,
+      "text": "温控",
+      "style": {
+        "backgroundColor": "#1a1a1a",
+        "textColor": "#a0a0a0",
+        "radius": 8,
+        "fontSize": 14
+      },
+      "anim": {
+        "target": "Climate"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_service_tab",
+      "name": "nav_service_tab",
+      "type": "button",
+      "kind": "widget",
+      "x": 212,
+      "y": 438,
+      "w": 98,
+      "h": 34,
+      "text": "服务",
+      "style": {
+        "backgroundColor": "#1a1a1a",
+        "textColor": "#a0a0a0",
+        "radius": 8,
+        "fontSize": 14
+      },
+      "anim": {
+        "target": "Service"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": true,
+  "aiGenerated": true
+}

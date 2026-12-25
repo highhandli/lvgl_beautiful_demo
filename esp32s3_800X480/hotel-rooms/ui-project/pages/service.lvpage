@@ -1,0 +1,359 @@
+{
+  "kind": "page",
+  "id": "Service",
+  "name": "Service",
+  "file": "pages/service.lvpage",
+  "type": "screen",
+  "width": 800,
+  "height": 480,
+  "bgColor": "#F4F5F5",
+  "children": [
+    {
+      "id": "service_header",
+      "name": "service_header",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 14,
+      "w": 420,
+      "h": 28,
+      "text": "◆ 客房服务 · 1208 房",
+      "style": {
+        "fontSize": 24,
+        "textColor": "#20282C"
+      },
+      "children": []
+    },
+    {
+      "id": "service_status",
+      "name": "service_status",
+      "type": "label",
+      "kind": "widget",
+      "x": 470,
+      "y": 18,
+      "w": 310,
+      "h": 24,
+      "text": "● 服务在线",
+      "style": {
+        "fontSize": 15,
+        "textColor": "#157E91",
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "service_panel",
+      "name": "service_panel",
+      "type": "container",
+      "kind": "widget",
+      "x": 20,
+      "y": 52,
+      "w": 760,
+      "h": 328,
+      "style": {
+        "bgColor": "#FFFFFF",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#BEC5C8"
+      },
+      "children": [
+        {
+          "id": "service_dnd_title",
+          "name": "service_dnd_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 18,
+          "y": 16,
+          "w": 200,
+          "h": 22,
+          "text": "免打扰",
+          "style": {
+            "fontSize": 17,
+            "textColor": "#20282C"
+          },
+          "children": []
+        },
+        {
+          "id": "service_dnd_switch",
+          "name": "service_dnd_switch",
+          "type": "led",
+          "kind": "widget",
+          "x": 300,
+          "y": 16,
+          "w": 52,
+          "h": 28,
+          "children": []
+        },
+        {
+          "id": "service_dnd_text",
+          "name": "service_dnd_text",
+          "type": "label",
+          "kind": "widget",
+          "x": 18,
+          "y": 50,
+          "w": 334,
+          "h": 20,
+          "text": "免打扰 · 已关闭",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#737D82"
+          },
+          "children": []
+        },
+        {
+          "id": "service_clean_title",
+          "name": "service_clean_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 18,
+          "y": 92,
+          "w": 200,
+          "h": 22,
+          "text": "请即扫",
+          "style": {
+            "fontSize": 17,
+            "textColor": "#20282C"
+          },
+          "children": []
+        },
+        {
+          "id": "service_clean_switch",
+          "name": "service_clean_switch",
+          "type": "led",
+          "kind": "widget",
+          "x": 300,
+          "y": 92,
+          "w": 52,
+          "h": 28,
+          "children": []
+        },
+        {
+          "id": "service_clean_text",
+          "name": "service_clean_text",
+          "type": "label",
+          "kind": "widget",
+          "x": 18,
+          "y": 126,
+          "w": 334,
+          "h": 20,
+          "text": "请即扫 · 未呼叫",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#737D82"
+          },
+          "children": []
+        },
+        {
+          "id": "service_call_title",
+          "name": "service_call_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 18,
+          "y": 168,
+          "w": 200,
+          "h": 22,
+          "text": "服务呼叫",
+          "style": {
+            "fontSize": 17,
+            "textColor": "#20282C"
+          },
+          "children": []
+        },
+        {
+          "id": "service_call_led",
+          "name": "service_call_led",
+          "type": "led",
+          "kind": "widget",
+          "x": 18,
+          "y": 202,
+          "w": 20,
+          "h": 20,
+          "children": []
+        },
+        {
+          "id": "service_call_text",
+          "name": "service_call_text",
+          "type": "label",
+          "kind": "widget",
+          "x": 48,
+          "y": 202,
+          "w": 304,
+          "h": 20,
+          "text": "服务呼叫 · 未提交",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#737D82"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_service_call",
+          "name": "btn_service_call",
+          "type": "button",
+          "kind": "widget",
+          "x": 18,
+          "y": 240,
+          "w": 150,
+          "h": 44,
+          "text": "呼叫前台",
+          "style": {
+            "bgColor": "#157E91",
+            "textColor": "#FFFFFF",
+            "fontSize": 16,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_service_cleared",
+          "name": "btn_service_cleared",
+          "type": "button",
+          "kind": "widget",
+          "x": 182,
+          "y": 240,
+          "w": 150,
+          "h": 44,
+          "text": "解除呼叫",
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#20282C",
+            "fontSize": 16,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "service_nav_bar",
+      "name": "service_nav_bar",
+      "type": "container",
+      "kind": "widget",
+      "x": 20,
+      "y": 392,
+      "w": 760,
+      "h": 56,
+      "style": {
+        "bgColor": "#FFFFFF",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#BEC5C8"
+      },
+      "children": [
+        {
+          "id": "sv_nav_main",
+          "name": "sv_nav_main",
+          "type": "button",
+          "kind": "widget",
+          "x": 10,
+          "y": 8,
+          "w": 140,
+          "h": 40,
+          "text": "总览",
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#20282C",
+            "fontSize": 16,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "anim": {
+            "target": "Main"
+          },
+          "children": []
+        },
+        {
+          "id": "sv_nav_climate",
+          "name": "sv_nav_climate",
+          "type": "button",
+          "kind": "widget",
+          "x": 162,
+          "y": 8,
+          "w": 140,
+          "h": 40,
+          "text": "温控",
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#20282C",
+            "fontSize": 16,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "anim": {
+            "target": "Climate"
+          },
+          "children": []
+        },
+        {
+          "id": "sv_nav_scene",
+          "name": "sv_nav_scene",
+          "type": "button",
+          "kind": "widget",
+          "x": 314,
+          "y": 8,
+          "w": 140,
+          "h": 40,
+          "text": "场景",
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#20282C",
+            "fontSize": 16,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "anim": {
+            "target": "Scene"
+          },
+          "children": []
+        },
+        {
+          "id": "sv_nav_service",
+          "name": "sv_nav_service",
+          "type": "label",
+          "kind": "widget",
+          "x": 466,
+          "y": 8,
+          "w": 140,
+          "h": 40,
+          "text": "服务",
+          "style": {
+            "bgColor": "#157E91",
+            "textColor": "#FFFFFF",
+            "fontSize": 16,
+            "radius": 8,
+            "textAlign": "center",
+            "padTop": 10
+          },
+          "children": []
+        },
+        {
+          "id": "sv_nav_settings",
+          "name": "sv_nav_settings",
+          "type": "button",
+          "kind": "widget",
+          "x": 618,
+          "y": 8,
+          "w": 132,
+          "h": 40,
+          "text": "设置",
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#20282C",
+            "fontSize": 16,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "anim": {
+            "target": "Settings"
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

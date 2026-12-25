@@ -1,0 +1,330 @@
+{
+  "kind": "page",
+  "id": "Settings",
+  "name": "Settings",
+  "file": "pages/settings.lvpage",
+  "type": "screen",
+  "width": 1024,
+  "height": 600,
+  "bgColor": "#0B1418",
+  "children": [
+    {
+      "id": "st_top",
+      "name": "st_top",
+      "type": "container",
+      "kind": "widget",
+      "x": 0,
+      "y": 0,
+      "w": 1024,
+      "h": 52,
+      "style": {
+        "bgColor": "#101E24",
+        "borderWidth": 1,
+        "borderColor": "#1E323B",
+        "radius": 0
+      },
+      "children": [
+        {
+          "id": "st_title",
+          "name": "st_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 14,
+          "w": 320,
+          "h": 26,
+          "text": "◆ 参数设置",
+          "style": {
+            "textColor": "#E6F4F1",
+            "fontSize": 20
+          },
+          "children": []
+        },
+        {
+          "id": "btn_back_overview_settings",
+          "name": "btn_back_overview_settings",
+          "type": "button",
+          "kind": "widget",
+          "x": 906,
+          "y": 8,
+          "w": 102,
+          "h": 36,
+          "text": "◀ 返回",
+          "style": {
+            "bgColor": "#1B3A44",
+            "textColor": "#BFE3DE",
+            "fontSize": 15,
+            "radius": 8
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "st_form",
+      "name": "st_form",
+      "type": "container",
+      "kind": "widget",
+      "x": 16,
+      "y": 64,
+      "w": 640,
+      "h": 460,
+      "style": {
+        "bgColor": "#0E1A20",
+        "borderWidth": 1,
+        "borderColor": "#1E323B",
+        "radius": 10
+      },
+      "children": [
+        {
+          "id": "st_form_title",
+          "name": "st_form_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 10,
+          "w": 300,
+          "h": 24,
+          "text": "◆ 工艺参数",
+          "style": {
+            "textColor": "#BFE3DE",
+            "fontSize": 17
+          },
+          "children": []
+        },
+        {
+          "id": "temp_label",
+          "name": "temp_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 48,
+          "w": 200,
+          "h": 24,
+          "text": "温度设定值",
+          "style": {
+            "textColor": "#9CB6BD",
+            "fontSize": 15
+          },
+          "children": []
+        },
+        {
+          "id": "temp_spinbox",
+          "name": "temp_spinbox",
+          "type": "spinbox",
+          "kind": "widget",
+          "x": 232,
+          "y": 44,
+          "w": 160,
+          "h": 32,
+          "value": 60.0,
+          "style": {
+            "bgColor": "#132830",
+            "textColor": "#E6F4F1",
+            "fontSize": 15,
+            "radius": 8
+          },
+          "children": []
+        },
+        {
+          "id": "setpoint_txt",
+          "name": "setpoint_txt",
+          "type": "label",
+          "kind": "widget",
+          "x": 408,
+          "y": 48,
+          "w": 216,
+          "h": 24,
+          "text": "温度设定值 60 ℃",
+          "style": {
+            "textColor": "#BFE3DE",
+            "fontSize": 15
+          },
+          "children": []
+        },
+        {
+          "id": "bright_label",
+          "name": "bright_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 100,
+          "w": 200,
+          "h": 24,
+          "text": "屏亮度",
+          "style": {
+            "textColor": "#9CB6BD",
+            "fontSize": 15
+          },
+          "children": []
+        },
+        {
+          "id": "brightness_slider",
+          "name": "brightness_slider",
+          "type": "bar",
+          "kind": "widget",
+          "x": 232,
+          "y": 100,
+          "w": 240,
+          "h": 24,
+          "value": 70.0,
+          "style": {
+            "bgColor": "#18A6A3",
+            "radius": 10
+          },
+          "children": []
+        },
+        {
+          "id": "brightness_txt",
+          "name": "brightness_txt",
+          "type": "label",
+          "kind": "widget",
+          "x": 488,
+          "y": 100,
+          "w": 136,
+          "h": 24,
+          "text": "屏亮度 70 %",
+          "style": {
+            "textColor": "#BFE3DE",
+            "fontSize": 15
+          },
+          "children": []
+        },
+        {
+          "id": "buzz_label",
+          "name": "buzz_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 152,
+          "w": 200,
+          "h": 24,
+          "text": "告警蜂鸣",
+          "style": {
+            "textColor": "#9CB6BD",
+            "fontSize": 15
+          },
+          "children": []
+        },
+        {
+          "id": "buzz_switch",
+          "name": "buzz_switch",
+          "type": "led",
+          "kind": "widget",
+          "x": 232,
+          "y": 148,
+          "w": 52,
+          "h": 28,
+          "checked": true,
+          "style": {
+            "bgColor": "#18A6A3"
+          },
+          "children": []
+        },
+        {
+          "id": "buzz_txt",
+          "name": "buzz_txt",
+          "type": "label",
+          "kind": "widget",
+          "x": 300,
+          "y": 152,
+          "w": 200,
+          "h": 24,
+          "text": "● 告警蜂鸣 开",
+          "style": {
+            "textColor": "#BFE3DE",
+            "fontSize": 15
+          },
+          "children": []
+        },
+        {
+          "id": "save_btn",
+          "name": "save_btn",
+          "type": "button",
+          "kind": "widget",
+          "x": 16,
+          "y": 204,
+          "w": 240,
+          "h": 48,
+          "text": "✓ 保存并下发",
+          "style": {
+            "bgColor": "#18A6A3",
+            "textColor": "#FFFFFF",
+            "fontSize": 17,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "save_hint",
+          "name": "save_hint",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 264,
+          "w": 600,
+          "h": 24,
+          "style": {
+            "textColor": "#22C55E",
+            "fontSize": 15
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "st_info",
+      "name": "st_info",
+      "type": "container",
+      "kind": "widget",
+      "x": 672,
+      "y": 64,
+      "w": 336,
+      "h": 460,
+      "style": {
+        "bgColor": "#0E1A20",
+        "borderWidth": 1,
+        "borderColor": "#1E323B",
+        "radius": 10
+      },
+      "children": [
+        {
+          "id": "st_info_title",
+          "name": "st_info_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 10,
+          "w": 300,
+          "h": 24,
+          "text": "◆ 系统信息",
+          "style": {
+            "textColor": "#BFE3DE",
+            "fontSize": 17
+          },
+          "children": []
+        },
+        {
+          "id": "st_info_txt",
+          "name": "st_info_txt",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 44,
+          "w": 304,
+          "h": 300,
+          "text": "HMI 版本：v2.4.1PLC 通讯：正常采样周期：200 ms设备总数：8 台",
+          "style": {
+            "textColor": "#9CB6BD",
+            "fontSize": 15
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

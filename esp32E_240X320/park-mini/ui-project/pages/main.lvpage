@@ -1,0 +1,272 @@
+{
+  "kind": "page",
+  "id": "Main",
+  "name": "Main",
+  "file": "pages/main.lvpage",
+  "type": "screen",
+  "width": 240,
+  "height": 320,
+  "bgColor": "#10171D",
+  "children": [
+    {
+      "id": "brand",
+      "name": "brand",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 10,
+      "w": 140,
+      "h": 20,
+      "text": "园区能耗中枢",
+      "style": {
+        "textColor": "#F5FAFC",
+        "fontSize": 15,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "clock",
+      "name": "clock",
+      "type": "label",
+      "kind": "widget",
+      "x": 150,
+      "y": 10,
+      "w": 80,
+      "h": 20,
+      "text": "10:26 周四",
+      "style": {
+        "textColor": "#92A1AA",
+        "fontSize": 12,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "hero_arc",
+      "name": "hero_arc",
+      "type": "meter",
+      "kind": "widget",
+      "x": 20,
+      "y": 38,
+      "w": 96,
+      "h": 96,
+      "value": 64.0,
+      "style": {
+        "textColor": "#F5FAFC",
+        "fontSize": 16,
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "hero_label",
+      "name": "hero_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 122,
+      "y": 46,
+      "w": 108,
+      "h": 26,
+      "text": "本月用电",
+      "style": {
+        "textColor": "#92A1AA",
+        "fontSize": 13
+      },
+      "children": []
+    },
+    {
+      "id": "hero_value",
+      "name": "hero_value",
+      "type": "label",
+      "kind": "widget",
+      "x": 122,
+      "y": 68,
+      "w": 108,
+      "h": 34,
+      "text": "6,420 kWh",
+      "style": {
+        "textColor": "#F5FAFC",
+        "fontSize": 20
+      },
+      "children": []
+    },
+    {
+      "id": "hero_note",
+      "name": "hero_note",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 122,
+      "y": 104,
+      "w": 108,
+      "h": 28,
+      "text": "↓4.6% 较上月",
+      "style": {
+        "backgroundColor": "#263B48",
+        "textColor": "#42C7EA",
+        "radius": 6,
+        "fontSize": 12,
+        "textAlign": "center",
+        "borderWidth": 1,
+        "borderColor": "#3F4E59"
+      },
+      "children": []
+    },
+    {
+      "id": "kpi_grid",
+      "name": "kpi_grid",
+      "type": "container",
+      "kind": "widget",
+      "x": 10,
+      "y": 142,
+      "w": 220,
+      "h": 60,
+      "style": {
+        "bgColor": "#263B48",
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#3F4E59"
+      },
+      "children": [
+        {
+          "id": "kpi_peak",
+          "name": "kpi_peak",
+          "type": "sensor_card",
+          "kind": "widget",
+          "x": 8,
+          "y": 6,
+          "w": 100,
+          "h": 48,
+          "text": "峰值 1,240kW",
+          "style": {
+            "backgroundColor": "#10171D",
+            "textColor": "#FFB548",
+            "radius": 6,
+            "fontSize": 12
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_cost",
+          "name": "kpi_cost",
+          "type": "sensor_card",
+          "kind": "widget",
+          "x": 114,
+          "y": 6,
+          "w": 100,
+          "h": 48,
+          "text": "电费 3,860 元",
+          "style": {
+            "backgroundColor": "#10171D",
+            "textColor": "#42C7EA",
+            "radius": 6,
+            "fontSize": 12
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "trip_note",
+      "name": "trip_note",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 210,
+      "w": 220,
+      "h": 22,
+      "text": "● 全部回路运行正常",
+      "style": {
+        "textColor": "#92A1AA",
+        "fontSize": 12
+      },
+      "children": []
+    },
+    {
+      "id": "nav_detail",
+      "name": "nav_detail",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 238,
+      "w": 68,
+      "h": 34,
+      "text": "分项",
+      "style": {
+        "backgroundColor": "#2C6B82",
+        "textColor": "#F5FAFC",
+        "radius": 6,
+        "fontSize": 13
+      },
+      "anim": {
+        "target": "Detail"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_trend",
+      "name": "nav_trend",
+      "type": "button",
+      "kind": "widget",
+      "x": 86,
+      "y": 238,
+      "w": 68,
+      "h": 34,
+      "text": "趋势",
+      "style": {
+        "backgroundColor": "#2C6B82",
+        "textColor": "#F5FAFC",
+        "radius": 6,
+        "fontSize": 13
+      },
+      "anim": {
+        "target": "Trend"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_settings",
+      "name": "nav_settings",
+      "type": "button",
+      "kind": "widget",
+      "x": 162,
+      "y": 238,
+      "w": 68,
+      "h": 34,
+      "text": "节能",
+      "style": {
+        "backgroundColor": "#42C7EA",
+        "textColor": "#10171D",
+        "radius": 6,
+        "fontSize": 13
+      },
+      "anim": {
+        "target": "Settings"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_btn",
+      "name": "alarm_btn",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 280,
+      "w": 220,
+      "h": 30,
+      "text": "⚠ 查看异常负载",
+      "style": {
+        "backgroundColor": "#263B48",
+        "textColor": "#FFB548",
+        "radius": 6,
+        "fontSize": 13,
+        "borderWidth": 1,
+        "borderColor": "#FFB548"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": true,
+  "aiGenerated": true
+}

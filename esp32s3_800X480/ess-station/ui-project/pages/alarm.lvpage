@@ -1,0 +1,254 @@
+{
+  "kind": "page",
+  "id": "Alarm",
+  "name": "Alarm",
+  "file": "pages/alarm.lvpage",
+  "type": "screen",
+  "width": 800,
+  "height": 480,
+  "bgColor": "#0d1117",
+  "children": [
+    {
+      "id": "alarm_title",
+      "name": "alarm_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 14,
+      "w": 300,
+      "h": 36,
+      "text": "告警中心",
+      "style": {
+        "textColor": "#f85149",
+        "fontSize": 24,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_back",
+      "name": "alarm_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 690,
+      "y": 14,
+      "w": 90,
+      "h": 36,
+      "text": "← 返回",
+      "style": {
+        "backgroundColor": "#21262d",
+        "textColor": "#8b949e",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "anim": {
+        "target": "Overview"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_kpi",
+      "name": "alarm_kpi",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 62,
+      "w": 200,
+      "h": 32,
+      "text": "未处理 3",
+      "style": {
+        "backgroundColor": "#4a1f24",
+        "textColor": "#ff7b72",
+        "radius": 8,
+        "fontSize": 16,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_kpi2",
+      "name": "alarm_kpi2",
+      "type": "label",
+      "kind": "widget",
+      "x": 240,
+      "y": 62,
+      "w": 200,
+      "h": 32,
+      "text": "今日新增 3",
+      "style": {
+        "backgroundColor": "#2a2113",
+        "textColor": "#d29922",
+        "radius": 8,
+        "fontSize": 16,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_kpi3",
+      "name": "alarm_kpi3",
+      "type": "label",
+      "kind": "widget",
+      "x": 460,
+      "y": 62,
+      "w": 200,
+      "h": 32,
+      "text": "已恢复 1",
+      "style": {
+        "backgroundColor": "#12261a",
+        "textColor": "#3fb950",
+        "radius": 8,
+        "fontSize": 16,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_tip",
+      "name": "alarm_tip",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 110,
+      "w": 760,
+      "h": 40,
+      "text": "告警列表：B1 枪口过温、A2 通信抖动、储能簇 SOC 偏低",
+      "style": {
+        "backgroundColor": "#161b22",
+        "textColor": "#8b949e",
+        "radius": 8,
+        "fontSize": 14,
+        "textAlign": "center",
+        "borderWidth": 1,
+        "borderColor": "#30363d"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_a1",
+      "name": "alarm_a1",
+      "type": "button",
+      "kind": "widget",
+      "x": 20,
+      "y": 166,
+      "w": 240,
+      "h": 44,
+      "text": "B1 枪口过温",
+      "style": {
+        "backgroundColor": "#4a1f24",
+        "textColor": "#ff7b72",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_a1_state",
+      "name": "alarm_a1_state",
+      "type": "label",
+      "kind": "widget",
+      "x": 272,
+      "y": 166,
+      "w": 120,
+      "h": 44,
+      "text": "待确认",
+      "style": {
+        "textColor": "#f85149",
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_a2",
+      "name": "alarm_a2",
+      "type": "button",
+      "kind": "widget",
+      "x": 20,
+      "y": 222,
+      "w": 240,
+      "h": 44,
+      "text": "A2 通信抖动",
+      "style": {
+        "backgroundColor": "#2a2113",
+        "textColor": "#d29922",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_a2_state",
+      "name": "alarm_a2_state",
+      "type": "label",
+      "kind": "widget",
+      "x": 272,
+      "y": 222,
+      "w": 120,
+      "h": 44,
+      "text": "待确认",
+      "style": {
+        "textColor": "#d29922",
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_a3",
+      "name": "alarm_a3",
+      "type": "button",
+      "kind": "widget",
+      "x": 20,
+      "y": 278,
+      "w": 240,
+      "h": 44,
+      "text": "储能簇 SOC 偏低",
+      "style": {
+        "backgroundColor": "#132030",
+        "textColor": "#58a6ff",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_a3_state",
+      "name": "alarm_a3_state",
+      "type": "label",
+      "kind": "widget",
+      "x": 272,
+      "y": 278,
+      "w": 120,
+      "h": 44,
+      "text": "待确认",
+      "style": {
+        "textColor": "#58a6ff",
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "ack_all",
+      "name": "ack_all",
+      "type": "button",
+      "kind": "widget",
+      "x": 516,
+      "y": 166,
+      "w": 264,
+      "h": 48,
+      "text": "全部确认",
+      "style": {
+        "backgroundColor": "#1f6feb",
+        "textColor": "#ffffff",
+        "radius": 10,
+        "fontSize": 17
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

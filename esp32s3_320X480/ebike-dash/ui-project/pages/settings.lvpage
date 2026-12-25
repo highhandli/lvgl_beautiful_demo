@@ -1,0 +1,148 @@
+{
+  "kind": "page",
+  "id": "Settings",
+  "name": "Settings",
+  "file": "pages/settings.lvpage",
+  "type": "screen",
+  "width": 320,
+  "height": 480,
+  "bgColor": "#111a14",
+  "children": [
+    {
+      "id": "set_head",
+      "name": "set_head",
+      "type": "label",
+      "kind": "widget",
+      "x": 8,
+      "y": 10,
+      "w": 200,
+      "h": 24,
+      "text": "设置校准",
+      "style": {
+        "textColor": "#e8f0e4",
+        "fontSize": 20
+      },
+      "children": []
+    },
+    {
+      "id": "set_back",
+      "name": "set_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 218,
+      "y": 8,
+      "w": 94,
+      "h": 30,
+      "text": "◀ 返回",
+      "style": {
+        "bgColor": "#223026",
+        "textColor": "#9db29a",
+        "fontSize": 13,
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "set_group1",
+      "name": "set_group1",
+      "type": "container",
+      "kind": "widget",
+      "x": 8,
+      "y": 46,
+      "w": 304,
+      "h": 108,
+      "style": {
+        "bgColor": "#1a241d",
+        "radius": 10,
+        "borderColor": "#2c3a2f",
+        "borderWidth": 1
+      },
+      "children": [
+        {
+          "id": "set_bright_label",
+          "name": "set_bright_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 10,
+          "y": 8,
+          "w": 100,
+          "h": 16,
+          "text": "屏幕亮度",
+          "style": {
+            "textColor": "#9db29a",
+            "fontSize": 12
+          },
+          "children": []
+        },
+        {
+          "id": "bright_val",
+          "name": "bright_val",
+          "type": "label",
+          "kind": "widget",
+          "x": 220,
+          "y": 8,
+          "w": 74,
+          "h": 16,
+          "text": "80%",
+          "style": {
+            "textColor": "#a3e635",
+            "fontSize": 12,
+            "textAlign": "right"
+          },
+          "children": []
+        },
+        {
+          "id": "bright_slider",
+          "name": "bright_slider",
+          "type": "bar",
+          "kind": "widget",
+          "x": 10,
+          "y": 28,
+          "w": 284,
+          "h": 20,
+          "value": 80.0,
+          "style": {
+            "bgColor": "#2c3a2f",
+            "textColor": "#4ade80"
+          },
+          "children": []
+        },
+        {
+          "id": "bright_bar",
+          "name": "bright_bar",
+          "type": "bar",
+          "kind": "widget",
+          "x": 10,
+          "y": 54,
+          "w": 284,
+          "h": 8,
+          "value": 80.0,
+          "style": {
+            "bgColor": "#2c3a2f",
+            "textColor": "#4ade80"
+          },
+          "children": []
+        },
+        {
+          "id": "unit_label",
+          "name": "unit_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 10,
+          "y": 74,
+          "w": 100,
+          "h": 16,
+          "text": "里程单位",
+          "style": {
+            "textColor": "#9db29a",
+            "fontSize": 12
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

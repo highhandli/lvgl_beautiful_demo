@@ -1,0 +1,248 @@
+{
+  "kind": "page",
+  "id": "RunLog",
+  "name": "RunLog",
+  "file": "pages/runLog.lvpage",
+  "type": "screen",
+  "width": 480,
+  "height": 480,
+  "bgColor": "#f4f5f7",
+  "children": [
+    {
+      "id": "log_title",
+      "name": "log_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 14,
+      "w": 240,
+      "h": 28,
+      "text": "运行记录",
+      "style": {
+        "textColor": "#111827",
+        "fontSize": 18,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "filter_dropdown",
+      "name": "filter_dropdown",
+      "type": "dropdown",
+      "kind": "widget",
+      "x": 16,
+      "y": 50,
+      "w": 160,
+      "h": 36,
+      "options": [
+        "今日",
+        "近7天",
+        "近30天"
+      ],
+      "style": {
+        "bgColor": "#ffffff",
+        "textColor": "#111827",
+        "radius": 8,
+        "fontSize": 14,
+        "borderWidth": 1,
+        "borderColor": "#e5e7eb"
+      },
+      "children": []
+    },
+    {
+      "id": "log_filter_hint",
+      "name": "log_filter_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 190,
+      "y": 56,
+      "w": 274,
+      "h": 26,
+      "text": "筛选 今日 · 共 12 条",
+      "style": {
+        "textColor": "#6b7280",
+        "fontSize": 13,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "log_chart",
+      "name": "log_chart",
+      "type": "chart",
+      "kind": "widget",
+      "x": 16,
+      "y": 98,
+      "w": 448,
+      "h": 150,
+      "text": "轿厢运行楼层曲线",
+      "style": {
+        "bgColor": "#ffffff",
+        "textColor": "#3b82f6",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#e5e7eb",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "log_row_1",
+      "name": "log_row_1",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 260,
+      "w": 448,
+      "h": 26,
+      "text": "09:38  困人报警 · 07 层",
+      "style": {
+        "bgColor": "#ffffff",
+        "textColor": "#ef4444",
+        "radius": 6,
+        "fontSize": 14,
+        "textAlign": "left",
+        "borderWidth": 1,
+        "borderColor": "#e5e7eb"
+      },
+      "children": []
+    },
+    {
+      "id": "log_row_2",
+      "name": "log_row_2",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 292,
+      "w": 448,
+      "h": 26,
+      "text": "09:12  门锁异常 · 03 层",
+      "style": {
+        "bgColor": "#ffffff",
+        "textColor": "#f59e0b",
+        "radius": 6,
+        "fontSize": 14,
+        "textAlign": "left",
+        "borderWidth": 1,
+        "borderColor": "#e5e7eb"
+      },
+      "children": []
+    },
+    {
+      "id": "log_row_3",
+      "name": "log_row_3",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 324,
+      "w": 448,
+      "h": 26,
+      "text": "08:40  平层偏差提示 · 09 层",
+      "style": {
+        "bgColor": "#ffffff",
+        "textColor": "#6b7280",
+        "radius": 6,
+        "fontSize": 14,
+        "textAlign": "left",
+        "borderWidth": 1,
+        "borderColor": "#e5e7eb"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_log_export",
+      "name": "btn_log_export",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 362,
+      "w": 214,
+      "h": 48,
+      "text": "↑ 导出记录",
+      "style": {
+        "bgColor": "#3b82f6",
+        "textColor": "#ffffff",
+        "radius": 10,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "btn_log_alarm",
+      "name": "btn_log_alarm",
+      "type": "button",
+      "kind": "widget",
+      "x": 250,
+      "y": 362,
+      "w": 214,
+      "h": 48,
+      "text": "⚠ 查看告警",
+      "style": {
+        "bgColor": "#fdeaea",
+        "textColor": "#ef4444",
+        "radius": 10,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "btn_log_back",
+      "name": "btn_log_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 426,
+      "w": 140,
+      "h": 44,
+      "text": "◀ 返回总览",
+      "style": {
+        "bgColor": "#ffffff",
+        "textColor": "#6b7280",
+        "radius": 10,
+        "fontSize": 15,
+        "borderWidth": 1,
+        "borderColor": "#d5dbe3"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_log_car",
+      "name": "btn_log_car",
+      "type": "button",
+      "kind": "widget",
+      "x": 170,
+      "y": 426,
+      "w": 140,
+      "h": 44,
+      "text": "轿厢操控 ▶",
+      "style": {
+        "bgColor": "#e8eef8",
+        "textColor": "#3b82f6",
+        "radius": 10,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "btn_log_maint",
+      "name": "btn_log_maint",
+      "type": "button",
+      "kind": "widget",
+      "x": 324,
+      "y": 426,
+      "w": 140,
+      "h": 44,
+      "text": "◆ 维保模式",
+      "style": {
+        "bgColor": "#fdf4e3",
+        "textColor": "#f59e0b",
+        "radius": 10,
+        "fontSize": 15
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

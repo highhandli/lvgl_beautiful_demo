@@ -1,0 +1,378 @@
+{
+  "kind": "page",
+  "id": "Guns",
+  "name": "Guns",
+  "file": "pages/guns.lvpage",
+  "type": "screen",
+  "width": 800,
+  "height": 480,
+  "bgColor": "#0d1117",
+  "children": [
+    {
+      "id": "guns_title",
+      "name": "guns_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 14,
+      "w": 300,
+      "h": 36,
+      "text": "充电枪口矩阵",
+      "style": {
+        "textColor": "#e6edf3",
+        "fontSize": 24,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "guns_back",
+      "name": "guns_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 690,
+      "y": 14,
+      "w": 90,
+      "h": 36,
+      "text": "← 返回",
+      "style": {
+        "backgroundColor": "#21262d",
+        "textColor": "#8b949e",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "anim": {
+        "target": "Overview"
+      },
+      "children": []
+    },
+    {
+      "id": "gun_a1",
+      "name": "gun_a1",
+      "type": "device",
+      "kind": "widget",
+      "x": 20,
+      "y": 62,
+      "w": 96,
+      "h": 100,
+      "style": {
+        "backgroundColor": "#161b22",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#30363d"
+      },
+      "device": "charger",
+      "state": "running",
+      "tips": "A1 枪口，启动按钮调 ui.device_state(gun_a1,run)，停止调 stop",
+      "children": []
+    },
+    {
+      "id": "gun_a2",
+      "name": "gun_a2",
+      "type": "device",
+      "kind": "widget",
+      "x": 126,
+      "y": 62,
+      "w": 96,
+      "h": 100,
+      "style": {
+        "backgroundColor": "#161b22",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#30363d"
+      },
+      "device": "charger",
+      "state": "running",
+      "tips": "A2 枪口，启动按钮调 ui.device_state(gun_a2,run)，停止调 stop",
+      "children": []
+    },
+    {
+      "id": "gun_a3",
+      "name": "gun_a3",
+      "type": "device",
+      "kind": "widget",
+      "x": 232,
+      "y": 62,
+      "w": 96,
+      "h": 100,
+      "style": {
+        "backgroundColor": "#161b22",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#30363d"
+      },
+      "device": "charger",
+      "state": "stopped",
+      "tips": "A3 枪口空闲待命，可由调度系统下发启动",
+      "children": []
+    },
+    {
+      "id": "gun_b1",
+      "name": "gun_b1",
+      "type": "device",
+      "kind": "widget",
+      "x": 338,
+      "y": 62,
+      "w": 96,
+      "h": 100,
+      "style": {
+        "backgroundColor": "#161b22",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#4a1f24"
+      },
+      "device": "charger",
+      "state": "fault",
+      "tips": "B1 枪口故障锁定，复位按钮调 ui.device_state(gun_b1,reset)",
+      "children": []
+    },
+    {
+      "id": "gun_b2",
+      "name": "gun_b2",
+      "type": "device",
+      "kind": "widget",
+      "x": 444,
+      "y": 62,
+      "w": 96,
+      "h": 100,
+      "style": {
+        "backgroundColor": "#161b22",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#30363d"
+      },
+      "device": "charger",
+      "state": "running",
+      "tips": "B2 枪口充电中，停止按钮调 ui.device_state(gun_b2,stop)",
+      "children": []
+    },
+    {
+      "id": "gun_b3",
+      "name": "gun_b3",
+      "type": "device",
+      "kind": "widget",
+      "x": 550,
+      "y": 62,
+      "w": 96,
+      "h": 100,
+      "style": {
+        "backgroundColor": "#161b22",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#30363d"
+      },
+      "device": "charger",
+      "state": "stopped",
+      "tips": "B3 枪口空闲待命，等待车辆接入",
+      "children": []
+    },
+    {
+      "id": "gun_c1",
+      "name": "gun_c1",
+      "type": "device",
+      "kind": "widget",
+      "x": 656,
+      "y": 62,
+      "w": 96,
+      "h": 100,
+      "style": {
+        "backgroundColor": "#161b22",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#30363d"
+      },
+      "device": "charger",
+      "state": "stopped",
+      "tips": "C1 枪口空闲待命，等待车辆接入",
+      "children": []
+    },
+    {
+      "id": "gun_a1_state",
+      "name": "gun_a1_state",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 168,
+      "w": 96,
+      "h": 24,
+      "text": "● 充电中",
+      "style": {
+        "textColor": "#3fb950",
+        "fontSize": 13,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "gun_a2_state",
+      "name": "gun_a2_state",
+      "type": "label",
+      "kind": "widget",
+      "x": 126,
+      "y": 168,
+      "w": 96,
+      "h": 24,
+      "text": "● 充电中",
+      "style": {
+        "textColor": "#3fb950",
+        "fontSize": 13,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "gun_b1_state",
+      "name": "gun_b1_state",
+      "type": "label",
+      "kind": "widget",
+      "x": 338,
+      "y": 168,
+      "w": 96,
+      "h": 24,
+      "text": "⚠ 故障",
+      "style": {
+        "textColor": "#f85149",
+        "fontSize": 13,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "gun_action_a",
+      "name": "gun_action_a",
+      "type": "button",
+      "kind": "widget",
+      "x": 20,
+      "y": 200,
+      "w": 96,
+      "h": 40,
+      "text": "启动",
+      "style": {
+        "backgroundColor": "#1f6feb",
+        "textColor": "#ffffff",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "gun_action_a_stop",
+      "name": "gun_action_a_stop",
+      "type": "button",
+      "kind": "widget",
+      "x": 126,
+      "y": 200,
+      "w": 96,
+      "h": 40,
+      "text": "停止",
+      "style": {
+        "backgroundColor": "#21262d",
+        "textColor": "#e6edf3",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "gun_action_b_fault",
+      "name": "gun_action_b_fault",
+      "type": "button",
+      "kind": "widget",
+      "x": 338,
+      "y": 200,
+      "w": 96,
+      "h": 40,
+      "text": "复位",
+      "style": {
+        "backgroundColor": "#d29922",
+        "textColor": "#0d1117",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "gun_session",
+      "name": "gun_session",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 20,
+      "y": 252,
+      "w": 300,
+      "h": 88,
+      "text": "当前会话 车辆甲实时输出 96 kW · 42 min",
+      "style": {
+        "backgroundColor": "#161b22",
+        "textColor": "#58a6ff",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#30363d",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "gun_temp",
+      "name": "gun_temp",
+      "type": "sensor_chart",
+      "kind": "widget",
+      "x": 336,
+      "y": 252,
+      "w": 416,
+      "h": 152,
+      "text": "枪口温度趋势",
+      "style": {
+        "backgroundColor": "#161b22",
+        "textColor": "#d29922",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#30363d",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "gun_kpi",
+      "name": "gun_kpi",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 20,
+      "y": 352,
+      "w": 300,
+      "h": 46,
+      "text": "8 支枪 · 充电中 3 · 故障 1",
+      "style": {
+        "backgroundColor": "#2a2113",
+        "textColor": "#d29922",
+        "radius": 8,
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "gun_hint",
+      "name": "gun_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 410,
+      "w": 732,
+      "h": 48,
+      "text": "提示：故障枪口需先复位再投入服务",
+      "style": {
+        "backgroundColor": "#161b22",
+        "textColor": "#8b949e",
+        "radius": 8,
+        "fontSize": 15,
+        "textAlign": "center",
+        "borderWidth": 1,
+        "borderColor": "#30363d"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

@@ -1,0 +1,360 @@
+{
+  "kind": "page",
+  "id": "Device",
+  "name": "Device",
+  "file": "pages/device.lvpage",
+  "type": "screen",
+  "width": 480,
+  "height": 480,
+  "bgColor": "#0d1117",
+  "children": [
+    {
+      "id": "btn_device_back",
+      "name": "btn_device_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 12,
+      "w": 72,
+      "h": 40,
+      "text": "◀ 返回",
+      "style": {
+        "bgColor": "#21262d",
+        "textColor": "#e6edf3",
+        "fontSize": 14,
+        "radius": 8,
+        "borderColor": "#30363d",
+        "borderWidth": 1
+      },
+      "children": []
+    },
+    {
+      "id": "dev_title",
+      "name": "dev_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 100,
+      "y": 16,
+      "w": 220,
+      "h": 28,
+      "text": "设备控制 · 扫地机 A",
+      "style": {
+        "textColor": "#e6edf3",
+        "fontSize": 19
+      },
+      "children": []
+    },
+    {
+      "id": "dev_state",
+      "name": "dev_state",
+      "type": "label",
+      "kind": "widget",
+      "x": 324,
+      "y": 18,
+      "w": 140,
+      "h": 26,
+      "text": "● 待机",
+      "style": {
+        "textColor": "#3fb950",
+        "fontSize": 15,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "vac_robot2",
+      "name": "vac_robot2",
+      "type": "device",
+      "kind": "widget",
+      "x": 16,
+      "y": 60,
+      "w": 96,
+      "h": 100,
+      "device": "robot_vacuum",
+      "state": "stopped",
+      "tips": "机器人图元：启动调 run，停止调 stop，复位调 reset，急停调 fault",
+      "children": []
+    },
+    {
+      "id": "dev_info_panel",
+      "name": "dev_info_panel",
+      "type": "panel",
+      "kind": "widget",
+      "x": 124,
+      "y": 60,
+      "w": 208,
+      "h": 100,
+      "style": {
+        "bgColor": "#161b22",
+        "borderColor": "#30363d",
+        "borderWidth": 1,
+        "radius": 12
+      },
+      "children": [
+        {
+          "id": "dev_info_name",
+          "name": "dev_info_name",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 10,
+          "w": 184,
+          "h": 24,
+          "text": "主刷转速 1200 rpm",
+          "style": {
+            "textColor": "#e6edf3",
+            "fontSize": 16
+          },
+          "children": []
+        },
+        {
+          "id": "dev_info_line1",
+          "name": "dev_info_line1",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 38,
+          "w": 184,
+          "h": 22,
+          "text": "电量 78% · 尘盒 68%",
+          "style": {
+            "textColor": "#8b949e",
+            "fontSize": 13
+          },
+          "children": []
+        },
+        {
+          "id": "dev_info_line2",
+          "name": "dev_info_line2",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 62,
+          "w": 184,
+          "h": 22,
+          "text": "水箱 52% · 滤网 84%",
+          "style": {
+            "textColor": "#8b949e",
+            "fontSize": 13
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "dev_battery_arc",
+      "name": "dev_battery_arc",
+      "type": "meter",
+      "kind": "widget",
+      "x": 344,
+      "y": 60,
+      "w": 120,
+      "h": 120,
+      "text": "78%",
+      "value": 78.0,
+      "style": {
+        "textColor": "#3fb950",
+        "fontSize": 20
+      },
+      "children": []
+    },
+    {
+      "id": "dev_hint",
+      "name": "dev_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 168,
+      "w": 300,
+      "h": 22,
+      "text": "无任务执行 · 停靠充电座",
+      "style": {
+        "textColor": "#8b949e",
+        "fontSize": 13
+      },
+      "children": []
+    },
+    {
+      "id": "btn_dev_start",
+      "name": "btn_dev_start",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 200,
+      "w": 108,
+      "h": 56,
+      "text": "▶ 启动",
+      "style": {
+        "bgColor": "#238636",
+        "textColor": "#ffffff",
+        "fontSize": 17,
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "btn_dev_stop",
+      "name": "btn_dev_stop",
+      "type": "button",
+      "kind": "widget",
+      "x": 136,
+      "y": 200,
+      "w": 108,
+      "h": 56,
+      "text": "■ 停止",
+      "style": {
+        "bgColor": "#21262d",
+        "textColor": "#e6edf3",
+        "fontSize": 17,
+        "radius": 10,
+        "borderColor": "#30363d",
+        "borderWidth": 1
+      },
+      "children": []
+    },
+    {
+      "id": "btn_dev_reset",
+      "name": "btn_dev_reset",
+      "type": "button",
+      "kind": "widget",
+      "x": 256,
+      "y": 200,
+      "w": 100,
+      "h": 56,
+      "text": " 复位",
+      "style": {
+        "bgColor": "#1f6feb",
+        "textColor": "#ffffff",
+        "fontSize": 16,
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "btn_dev_estop",
+      "name": "btn_dev_estop",
+      "type": "button",
+      "kind": "widget",
+      "x": 368,
+      "y": 200,
+      "w": 96,
+      "h": 56,
+      "text": "⚠ 急停",
+      "style": {
+        "bgColor": "#da3633",
+        "textColor": "#ffffff",
+        "fontSize": 16,
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "dev_fan_slider",
+      "name": "dev_fan_slider",
+      "type": "slider",
+      "kind": "widget",
+      "x": 16,
+      "y": 276,
+      "w": 300,
+      "h": 20,
+      "value": 45.0,
+      "style": {
+        "bgColor": "#21262d",
+        "textColor": "#58a6ff"
+      },
+      "children": []
+    },
+    {
+      "id": "dev_fan_bar",
+      "name": "dev_fan_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 16,
+      "y": 304,
+      "w": 300,
+      "h": 12,
+      "value": 45.0,
+      "style": {
+        "bgColor": "#21262d",
+        "textColor": "#58a6ff",
+        "radius": 6
+      },
+      "children": []
+    },
+    {
+      "id": "dev_fan_label",
+      "name": "dev_fan_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 322,
+      "w": 300,
+      "h": 22,
+      "text": "风机档位 45 %",
+      "style": {
+        "textColor": "#8b949e",
+        "fontSize": 13
+      },
+      "children": []
+    },
+    {
+      "id": "dev_status_list",
+      "name": "dev_status_list",
+      "type": "list",
+      "kind": "widget",
+      "x": 328,
+      "y": 276,
+      "w": 136,
+      "h": 68,
+      "style": {
+        "bgColor": "#161b22",
+        "textColor": "#e6edf3",
+        "fontSize": 12,
+        "radius": 8,
+        "borderColor": "#30363d",
+        "borderWidth": 1
+      },
+      "children": []
+    },
+    {
+      "id": "dev_mode_switch",
+      "name": "dev_mode_switch",
+      "type": "sensor_switch",
+      "kind": "widget",
+      "x": 16,
+      "y": 356,
+      "w": 220,
+      "h": 44,
+      "text": "自动回充",
+      "checked": true,
+      "style": {
+        "bgColor": "#161b22",
+        "textColor": "#3fb950",
+        "fontSize": 14,
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "dev_chart",
+      "name": "dev_chart",
+      "type": "chart",
+      "kind": "widget",
+      "x": 248,
+      "y": 356,
+      "w": 216,
+      "h": 108,
+      "text": "近 7 日清扫面积",
+      "style": {
+        "bgColor": "#161b22",
+        "textColor": "#58a6ff",
+        "fontSize": 12,
+        "radius": 10
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

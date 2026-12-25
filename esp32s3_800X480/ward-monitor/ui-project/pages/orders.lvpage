@@ -1,0 +1,293 @@
+{
+  "kind": "page",
+  "id": "Orders",
+  "name": "Orders",
+  "file": "pages/orders.lvpage",
+  "type": "screen",
+  "width": 800,
+  "height": 480,
+  "bgColor": "#20272A",
+  "children": [
+    {
+      "id": "ord_header",
+      "name": "ord_header",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 12,
+      "w": 420,
+      "h": 36,
+      "text": "医嘱任务 · 输液泵执行",
+      "style": {
+        "textColor": "#F8FAF9",
+        "fontSize": 22
+      },
+      "children": []
+    },
+    {
+      "id": "ord_btn_back",
+      "name": "ord_btn_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 600,
+      "y": 12,
+      "w": 180,
+      "h": 36,
+      "text": "← 返回总览",
+      "style": {
+        "backgroundColor": "#2A3438",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 15
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    },
+    {
+      "id": "ord_task_state",
+      "name": "ord_task_state",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 20,
+      "y": 58,
+      "w": 380,
+      "h": 44,
+      "text": "待执行 · 复位完成",
+      "style": {
+        "backgroundColor": "#141A1C",
+        "textColor": "#FFCA3A",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166",
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "ord_rate_arc",
+      "name": "ord_rate_arc",
+      "type": "meter",
+      "kind": "widget",
+      "x": 20,
+      "y": 118,
+      "w": 150,
+      "h": 150,
+      "text": "42",
+      "value": 42.0,
+      "style": {
+        "textColor": "#FFCA3A",
+        "fontSize": 16,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "ord_rate_label",
+      "name": "ord_rate_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 276,
+      "w": 150,
+      "h": 28,
+      "text": "输注速率 42 mL/h",
+      "style": {
+        "textColor": "#AAB4B7",
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "ord_rate_slider",
+      "name": "ord_rate_slider",
+      "type": "slider",
+      "kind": "widget",
+      "x": 20,
+      "y": 310,
+      "w": 150,
+      "h": 24,
+      "value": 42.0,
+      "style": {
+        "backgroundColor": "#2A3438",
+        "textColor": "#FFCA3A",
+        "radius": 12
+      },
+      "children": []
+    },
+    {
+      "id": "dev_infusion",
+      "name": "dev_infusion",
+      "type": "device",
+      "kind": "widget",
+      "x": 190,
+      "y": 118,
+      "w": 96,
+      "h": 100,
+      "text": "输注泵 BED-12",
+      "device": "wc_e2af94b9c3",
+      "state": "stopped",
+      "tips": "由启动/暂停/停止/复位按钮调用 ui.device_state 驱动，速率滑块调 ui.device_level",
+      "children": []
+    },
+    {
+      "id": "ord_state_label",
+      "name": "ord_state_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 300,
+      "y": 118,
+      "w": 480,
+      "h": 100,
+      "text": "◇ 输注泵已复位 · 待命",
+      "style": {
+        "backgroundColor": "#141A1C",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166",
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "ord_btn_start",
+      "name": "ord_btn_start",
+      "type": "button",
+      "kind": "widget",
+      "x": 20,
+      "y": 356,
+      "w": 180,
+      "h": 52,
+      "text": "▶ 启动输注",
+      "style": {
+        "backgroundColor": "#FFCA3A",
+        "textColor": "#20272A",
+        "radius": 4,
+        "fontSize": 17
+      },
+      "children": []
+    },
+    {
+      "id": "ord_btn_pause",
+      "name": "ord_btn_pause",
+      "type": "button",
+      "kind": "widget",
+      "x": 212,
+      "y": 356,
+      "w": 180,
+      "h": 52,
+      "text": " 暂停",
+      "style": {
+        "backgroundColor": "#2A3438",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "ord_btn_stop",
+      "name": "ord_btn_stop",
+      "type": "button",
+      "kind": "widget",
+      "x": 404,
+      "y": 356,
+      "w": 180,
+      "h": 52,
+      "text": "■ 停止",
+      "style": {
+        "backgroundColor": "#EF3E50",
+        "textColor": "#FFFFFF",
+        "radius": 4,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "ord_btn_reset",
+      "name": "ord_btn_reset",
+      "type": "button",
+      "kind": "widget",
+      "x": 596,
+      "y": 356,
+      "w": 184,
+      "h": 52,
+      "text": "◇ 复位",
+      "style": {
+        "backgroundColor": "#2A3438",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "ord_task_list",
+      "name": "ord_task_list",
+      "type": "label",
+      "kind": "widget",
+      "x": 300,
+      "y": 232,
+      "w": 480,
+      "h": 106,
+      "text": "08:00 医嘱核对 ✓08:15 输液泵挂载 ✓08:20 启动输注（进行中）08:50 巡视记录（未开始）",
+      "style": {
+        "backgroundColor": "#141A1C",
+        "textColor": "#AAB4B7",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "ord_btn_goto_devices",
+      "name": "ord_btn_goto_devices",
+      "type": "button",
+      "kind": "widget",
+      "x": 20,
+      "y": 418,
+      "w": 380,
+      "h": 48,
+      "text": "查看设备管理 ▶",
+      "style": {
+        "backgroundColor": "#3A5A7A",
+        "textColor": "#FFFFFF",
+        "radius": 4,
+        "fontSize": 16
+      },
+      "anim": {
+        "target": "Devices"
+      },
+      "children": []
+    },
+    {
+      "id": "ord_nav_main",
+      "name": "ord_nav_main",
+      "type": "button",
+      "kind": "widget",
+      "x": 404,
+      "y": 418,
+      "w": 376,
+      "h": 48,
+      "text": "总览",
+      "style": {
+        "backgroundColor": "#2A3438",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 16
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

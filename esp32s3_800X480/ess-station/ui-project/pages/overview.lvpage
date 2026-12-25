@@ -1,0 +1,323 @@
+{
+  "kind": "page",
+  "id": "Overview",
+  "name": "Overview",
+  "file": "pages/overview.lvpage",
+  "type": "screen",
+  "width": 800,
+  "height": 480,
+  "bgColor": "#0d1117",
+  "children": [
+    {
+      "id": "ov_title",
+      "name": "ov_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 14,
+      "w": 320,
+      "h": 36,
+      "text": "储能充电运营台",
+      "style": {
+        "textColor": "#e6edf3",
+        "fontSize": 24,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "ov_clock",
+      "name": "ov_clock",
+      "type": "label",
+      "kind": "widget",
+      "x": 620,
+      "y": 16,
+      "w": 160,
+      "h": 32,
+      "text": "14:26 周四",
+      "style": {
+        "textColor": "#8b949e",
+        "fontSize": 16,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "kpi_soc",
+      "name": "kpi_soc",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 20,
+      "y": 60,
+      "w": 244,
+      "h": 88,
+      "text": "电池簇 SOC 76 %",
+      "style": {
+        "backgroundColor": "#161b22",
+        "textColor": "#3fb950",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#30363d",
+        "fontSize": 18
+      },
+      "children": []
+    },
+    {
+      "id": "kpi_power",
+      "name": "kpi_power",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 278,
+      "y": 60,
+      "w": 244,
+      "h": 88,
+      "text": "实时功率 312 kW",
+      "style": {
+        "backgroundColor": "#161b22",
+        "textColor": "#58a6ff",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#30363d",
+        "fontSize": 18
+      },
+      "children": []
+    },
+    {
+      "id": "kpi_order",
+      "name": "kpi_order",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 536,
+      "y": 60,
+      "w": 244,
+      "h": 88,
+      "text": "今日订单 47 单",
+      "style": {
+        "backgroundColor": "#161b22",
+        "textColor": "#d29922",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#30363d",
+        "fontSize": 18
+      },
+      "children": []
+    },
+    {
+      "id": "ov_pool_label",
+      "name": "ov_pool_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 160,
+      "w": 180,
+      "h": 26,
+      "text": "站点功率池",
+      "style": {
+        "textColor": "#8b949e",
+        "fontSize": 15,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "ov_pool_bar",
+      "name": "ov_pool_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 20,
+      "y": 190,
+      "w": 480,
+      "h": 22,
+      "value": 68.0,
+      "style": {
+        "backgroundColor": "#161b22",
+        "textColor": "#3fb950",
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#30363d"
+      },
+      "children": []
+    },
+    {
+      "id": "ov_pool_val",
+      "name": "ov_pool_val",
+      "type": "label",
+      "kind": "widget",
+      "x": 508,
+      "y": 160,
+      "w": 272,
+      "h": 26,
+      "text": "已用 312 / 480 kW",
+      "style": {
+        "textColor": "#e6edf3",
+        "fontSize": 16,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "ov_chart",
+      "name": "ov_chart",
+      "type": "sensor_chart",
+      "kind": "widget",
+      "x": 20,
+      "y": 224,
+      "w": 480,
+      "h": 180,
+      "text": "近 6 小时功率曲线",
+      "style": {
+        "backgroundColor": "#161b22",
+        "textColor": "#58a6ff",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#30363d",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "gun_sum",
+      "name": "gun_sum",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 516,
+      "y": 224,
+      "w": 264,
+      "h": 46,
+      "text": "枪口 8 支 · 充电中 3",
+      "style": {
+        "backgroundColor": "#12261a",
+        "textColor": "#3fb950",
+        "radius": 8,
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "ord_sum",
+      "name": "ord_sum",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 516,
+      "y": 280,
+      "w": 264,
+      "h": 46,
+      "text": "服务费收入 ¥ 1,286",
+      "style": {
+        "backgroundColor": "#2a2113",
+        "textColor": "#d29922",
+        "radius": 8,
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "srv_sum",
+      "name": "srv_sum",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 516,
+      "y": 336,
+      "w": 264,
+      "h": 46,
+      "text": "可用率 97.5 %",
+      "style": {
+        "backgroundColor": "#132030",
+        "textColor": "#58a6ff",
+        "radius": 8,
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_guns",
+      "name": "nav_guns",
+      "type": "button",
+      "kind": "widget",
+      "x": 172,
+      "y": 416,
+      "w": 140,
+      "h": 52,
+      "text": "枪口",
+      "style": {
+        "backgroundColor": "#173a2b",
+        "textColor": "#e6edf3",
+        "radius": 8,
+        "fontSize": 17
+      },
+      "anim": {
+        "target": "Guns"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_power",
+      "name": "nav_power",
+      "type": "button",
+      "kind": "widget",
+      "x": 324,
+      "y": 416,
+      "w": 140,
+      "h": 52,
+      "text": "功率",
+      "style": {
+        "backgroundColor": "#173a2b",
+        "textColor": "#e6edf3",
+        "radius": 8,
+        "fontSize": 17
+      },
+      "anim": {
+        "target": "Power"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_orders",
+      "name": "nav_orders",
+      "type": "button",
+      "kind": "widget",
+      "x": 476,
+      "y": 416,
+      "w": 140,
+      "h": 52,
+      "text": "订单",
+      "style": {
+        "backgroundColor": "#173a2b",
+        "textColor": "#e6edf3",
+        "radius": 8,
+        "fontSize": 17
+      },
+      "anim": {
+        "target": "Orders"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_alarm",
+      "name": "nav_alarm",
+      "type": "button",
+      "kind": "widget",
+      "x": 628,
+      "y": 416,
+      "w": 152,
+      "h": 52,
+      "text": "告警",
+      "style": {
+        "backgroundColor": "#4a1f24",
+        "textColor": "#ff7b72",
+        "radius": 8,
+        "fontSize": 17
+      },
+      "anim": {
+        "target": "Alarm"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": true,
+  "aiGenerated": true
+}

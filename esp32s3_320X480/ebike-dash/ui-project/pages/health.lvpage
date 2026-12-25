@@ -1,0 +1,340 @@
+{
+  "kind": "page",
+  "id": "Health",
+  "name": "Health",
+  "file": "pages/health.lvpage",
+  "type": "screen",
+  "width": 320,
+  "height": 480,
+  "bgColor": "#111a14",
+  "children": [
+    {
+      "id": "health_head",
+      "name": "health_head",
+      "type": "label",
+      "kind": "widget",
+      "x": 8,
+      "y": 10,
+      "w": 200,
+      "h": 24,
+      "text": "车辆状态",
+      "style": {
+        "textColor": "#e8f0e4",
+        "fontSize": 20
+      },
+      "children": []
+    },
+    {
+      "id": "health_back",
+      "name": "health_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 218,
+      "y": 8,
+      "w": 94,
+      "h": 30,
+      "text": "◀ 返回",
+      "style": {
+        "bgColor": "#223026",
+        "textColor": "#9db29a",
+        "fontSize": 13,
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "health_motor_panel",
+      "name": "health_motor_panel",
+      "type": "container",
+      "kind": "widget",
+      "x": 8,
+      "y": 46,
+      "w": 304,
+      "h": 150,
+      "style": {
+        "bgColor": "#1a241d",
+        "radius": 12,
+        "borderColor": "#2c3a2f",
+        "borderWidth": 1
+      },
+      "children": [
+        {
+          "id": "motor_main",
+          "name": "motor_main",
+          "type": "device",
+          "kind": "widget",
+          "x": 10,
+          "y": 10,
+          "w": 96,
+          "h": 100,
+          "device": "motor",
+          "state": "stopped",
+          "tips": "主驱动电机；启动/停止/复位按钮分别调 ui.device_state(\"motor_main\",\"run\"/\"stop\"/\"reset\")",
+          "children": []
+        },
+        {
+          "id": "health_state",
+          "name": "health_state",
+          "type": "label",
+          "kind": "widget",
+          "x": 120,
+          "y": 12,
+          "w": 174,
+          "h": 20,
+          "text": "○ 电机已停止",
+          "style": {
+            "textColor": "#fbbf24",
+            "fontSize": 14
+          },
+          "children": []
+        },
+        {
+          "id": "health_hint",
+          "name": "health_hint",
+          "type": "label",
+          "kind": "widget",
+          "x": 120,
+          "y": 36,
+          "w": 174,
+          "h": 18,
+          "text": "待机中 · 请确认安全",
+          "style": {
+            "textColor": "#9db29a",
+            "fontSize": 12
+          },
+          "children": []
+        },
+        {
+          "id": "health_kpi1",
+          "name": "health_kpi1",
+          "type": "sensor_card",
+          "kind": "widget",
+          "x": 120,
+          "y": 62,
+          "w": 84,
+          "h": 54,
+          "text": "转速 0rpm",
+          "style": {
+            "bgColor": "#223026",
+            "textColor": "#4ade80",
+            "fontSize": 12,
+            "radius": 8
+          },
+          "children": []
+        },
+        {
+          "id": "health_kpi2",
+          "name": "health_kpi2",
+          "type": "sensor_card",
+          "kind": "widget",
+          "x": 210,
+          "y": 62,
+          "w": 84,
+          "h": 54,
+          "text": "温度 31℃",
+          "style": {
+            "bgColor": "#223026",
+            "textColor": "#fbbf24",
+            "fontSize": 12,
+            "radius": 8
+          },
+          "children": []
+        },
+        {
+          "id": "health_hint2",
+          "name": "health_hint2",
+          "type": "label",
+          "kind": "widget",
+          "x": 120,
+          "y": 122,
+          "w": 174,
+          "h": 16,
+          "text": "固件 v2.4 · 信号正常",
+          "style": {
+            "textColor": "#9db29a",
+            "fontSize": 11
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "health_cmd",
+      "name": "health_cmd",
+      "type": "container",
+      "kind": "widget",
+      "x": 8,
+      "y": 204,
+      "w": 304,
+      "h": 96,
+      "style": {
+        "bgColor": "#1a241d",
+        "radius": 10,
+        "borderColor": "#2c3a2f",
+        "borderWidth": 1
+      },
+      "children": [
+        {
+          "id": "health_start",
+          "name": "health_start",
+          "type": "button",
+          "kind": "widget",
+          "x": 10,
+          "y": 8,
+          "w": 140,
+          "h": 38,
+          "text": "启动电机",
+          "style": {
+            "bgColor": "#4ade80",
+            "textColor": "#111a14",
+            "fontSize": 14,
+            "radius": 10
+          },
+          "children": []
+        },
+        {
+          "id": "health_stop",
+          "name": "health_stop",
+          "type": "button",
+          "kind": "widget",
+          "x": 162,
+          "y": 8,
+          "w": 130,
+          "h": 38,
+          "text": "停止",
+          "style": {
+            "bgColor": "#ef4444",
+            "textColor": "#ffffff",
+            "fontSize": 14,
+            "radius": 10,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "health_reset",
+          "name": "health_reset",
+          "type": "button",
+          "kind": "widget",
+          "x": 10,
+          "y": 52,
+          "w": 282,
+          "h": 34,
+          "text": "◇ 复位故障",
+          "style": {
+            "bgColor": "#2c3a2f",
+            "textColor": "#a3e635",
+            "fontSize": 13,
+            "radius": 10
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "health_alarm",
+      "name": "health_alarm",
+      "type": "sensor_alarm",
+      "kind": "widget",
+      "x": 8,
+      "y": 310,
+      "w": 146,
+      "h": 56,
+      "text": "⚠ 1 条提醒",
+      "style": {
+        "bgColor": "#3a1e1e",
+        "textColor": "#ef4444",
+        "fontSize": 13,
+        "radius": 10,
+        "borderColor": "#ef4444",
+        "borderWidth": 1
+      },
+      "children": []
+    },
+    {
+      "id": "health_status",
+      "name": "health_status",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 166,
+      "y": 310,
+      "w": 146,
+      "h": 56,
+      "text": "● 刹车 正常",
+      "style": {
+        "bgColor": "#223026",
+        "textColor": "#4ade80",
+        "fontSize": 13,
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "health_led",
+      "name": "health_led",
+      "type": "led",
+      "kind": "widget",
+      "x": 20,
+      "y": 380,
+      "w": 16,
+      "h": 16,
+      "checked": true,
+      "children": []
+    },
+    {
+      "id": "health_led_txt",
+      "name": "health_led_txt",
+      "type": "label",
+      "kind": "widget",
+      "x": 44,
+      "y": 378,
+      "w": 160,
+      "h": 18,
+      "text": "整车自检 通过",
+      "style": {
+        "textColor": "#4ade80",
+        "fontSize": 12
+      },
+      "children": []
+    },
+    {
+      "id": "health_nav_settings",
+      "name": "health_nav_settings",
+      "type": "button",
+      "kind": "widget",
+      "x": 8,
+      "y": 418,
+      "w": 146,
+      "h": 46,
+      "text": "设置校准 ▶",
+      "style": {
+        "bgColor": "#223026",
+        "textColor": "#9db29a",
+        "fontSize": 14,
+        "radius": 12
+      },
+      "children": []
+    },
+    {
+      "id": "health_nav_home",
+      "name": "health_nav_home",
+      "type": "button",
+      "kind": "widget",
+      "x": 166,
+      "y": 418,
+      "w": 146,
+      "h": 46,
+      "text": "回到主表",
+      "style": {
+        "bgColor": "#223026",
+        "textColor": "#9db29a",
+        "fontSize": 14,
+        "radius": 12
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

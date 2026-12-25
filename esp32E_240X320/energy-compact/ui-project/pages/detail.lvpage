@@ -1,0 +1,170 @@
+{
+  "kind": "page",
+  "id": "Detail",
+  "name": "Detail",
+  "file": "pages/detail.lvpage",
+  "type": "screen",
+  "width": 240,
+  "height": 320,
+  "bgColor": "#F4F5F5",
+  "children": [
+    {
+      "id": "detail_title",
+      "name": "detail_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 8,
+      "w": 150,
+      "h": 26,
+      "text": "分时明细",
+      "style": {
+        "textColor": "#20282C",
+        "fontSize": 20,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "period_roller",
+      "name": "period_roller",
+      "type": "roller",
+      "kind": "widget",
+      "x": 10,
+      "y": 38,
+      "w": 110,
+      "h": 60,
+      "options": [
+        "尖峰时段",
+        "平段",
+        "谷段"
+      ],
+      "style": {
+        "backgroundColor": "#FFFFFF",
+        "textColor": "#20282C",
+        "fontSize": 15,
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#BEC5C8"
+      },
+      "children": []
+    },
+    {
+      "id": "period_kwh",
+      "name": "period_kwh",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 128,
+      "y": 38,
+      "w": 102,
+      "h": 60,
+      "text": "42.6 kWh",
+      "style": {
+        "backgroundColor": "#FFFFFF",
+        "textColor": "#157E91",
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#BEC5C8",
+        "fontSize": 16,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "period_peak",
+      "name": "period_peak",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 102,
+      "w": 220,
+      "h": 18,
+      "text": "峰值 0.31 kW",
+      "style": {
+        "textColor": "#737D82",
+        "fontSize": 12,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "detail_chart",
+      "name": "detail_chart",
+      "type": "chart",
+      "kind": "widget",
+      "x": 10,
+      "y": 124,
+      "w": 220,
+      "h": 86,
+      "text": "小时用电走势",
+      "style": {
+        "backgroundColor": "#FFFFFF",
+        "textColor": "#20282C",
+        "fontSize": 12,
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#BEC5C8"
+      },
+      "children": []
+    },
+    {
+      "id": "detail_bar",
+      "name": "detail_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 10,
+      "y": 218,
+      "w": 220,
+      "h": 14,
+      "value": 68.0,
+      "style": {
+        "backgroundColor": "#BEC5C8",
+        "radius": 7
+      },
+      "children": []
+    },
+    {
+      "id": "detail_bar_label",
+      "name": "detail_bar_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 236,
+      "w": 220,
+      "h": 18,
+      "text": "占日总量 68%",
+      "style": {
+        "textColor": "#737D82",
+        "fontSize": 12,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "back_detail",
+      "name": "back_detail",
+      "type": "button",
+      "kind": "widget",
+      "x": 70,
+      "y": 262,
+      "w": 100,
+      "h": 34,
+      "text": "◀ 返回总览",
+      "style": {
+        "backgroundColor": "#FFFFFF",
+        "textColor": "#157E91",
+        "borderWidth": 2,
+        "borderColor": "#157E91",
+        "fontSize": 14,
+        "radius": 8
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

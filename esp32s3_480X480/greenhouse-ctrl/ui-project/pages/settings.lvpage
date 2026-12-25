@@ -1,0 +1,235 @@
+{
+  "kind": "page",
+  "id": "Settings",
+  "name": "Settings",
+  "file": "pages/settings.lvpage",
+  "type": "screen",
+  "width": 480,
+  "height": 480,
+  "bgColor": "#10171D",
+  "children": [
+    {
+      "id": "set_header",
+      "name": "set_header",
+      "type": "label",
+      "kind": "widget",
+      "x": 12,
+      "y": 10,
+      "w": 300,
+      "h": 30,
+      "text": "◀ 参数设置",
+      "style": {
+        "textColor": "#F5FAFC",
+        "fontSize": 18
+      },
+      "children": []
+    },
+    {
+      "id": "set_back",
+      "name": "set_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 396,
+      "y": 8,
+      "w": 72,
+      "h": 32,
+      "text": "返回",
+      "style": {
+        "backgroundColor": "#1f3340",
+        "textColor": "#F5FAFC",
+        "radius": 6,
+        "fontSize": 14
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    },
+    {
+      "id": "temp_target_label",
+      "name": "temp_target_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 12,
+      "y": 52,
+      "w": 200,
+      "h": 24,
+      "text": "目标温度 24 ℃",
+      "style": {
+        "textColor": "#F5FAFC",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "temp_arc",
+      "name": "temp_arc",
+      "type": "meter",
+      "kind": "widget",
+      "x": 356,
+      "y": 44,
+      "w": 110,
+      "h": 110,
+      "value": 24.0,
+      "style": {
+        "textColor": "#42C7EA",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "temp_target",
+      "name": "temp_target",
+      "type": "slider",
+      "kind": "widget",
+      "x": 12,
+      "y": 84,
+      "w": 330,
+      "h": 20,
+      "value": 24.0,
+      "children": []
+    },
+    {
+      "id": "auto_state",
+      "name": "auto_state",
+      "type": "label",
+      "kind": "widget",
+      "x": 12,
+      "y": 118,
+      "w": 200,
+      "h": 24,
+      "text": "自动联动 — 已开启",
+      "style": {
+        "textColor": "#22d38a",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "auto_switch",
+      "name": "auto_switch",
+      "type": "switch",
+      "kind": "widget",
+      "x": 12,
+      "y": 146,
+      "w": 52,
+      "h": 28,
+      "checked": true,
+      "children": []
+    },
+    {
+      "id": "vent_label",
+      "name": "vent_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 12,
+      "y": 186,
+      "w": 200,
+      "h": 24,
+      "text": "通风档位 中",
+      "style": {
+        "textColor": "#92A1AA",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "vent_dropdown",
+      "name": "vent_dropdown",
+      "type": "dropdown",
+      "kind": "widget",
+      "x": 200,
+      "y": 184,
+      "w": 140,
+      "h": 36,
+      "options": [
+        "低",
+        "中",
+        "高"
+      ],
+      "style": {
+        "backgroundColor": "#1C2C36",
+        "textColor": "#F5FAFC",
+        "radius": 6,
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "theme_label",
+      "name": "theme_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 12,
+      "y": 230,
+      "w": 200,
+      "h": 24,
+      "text": "界面亮度调节",
+      "style": {
+        "textColor": "#92A1AA",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "roller_theme",
+      "name": "roller_theme",
+      "type": "roller",
+      "kind": "widget",
+      "x": 200,
+      "y": 226,
+      "w": 140,
+      "h": 80,
+      "options": [
+        "暗",
+        "较暗",
+        "标准",
+        "较亮",
+        "亮"
+      ],
+      "style": {
+        "backgroundColor": "#1C2C36",
+        "textColor": "#F5FAFC",
+        "radius": 6,
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "settings_hint",
+      "name": "settings_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 12,
+      "y": 320,
+      "w": 300,
+      "h": 24,
+      "style": {
+        "textColor": "#22d38a",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "btn_save_settings",
+      "name": "btn_save_settings",
+      "type": "button",
+      "kind": "widget",
+      "x": 12,
+      "y": 360,
+      "w": 456,
+      "h": 48,
+      "text": "保存参数",
+      "style": {
+        "backgroundColor": "#42C7EA",
+        "textColor": "#06181f",
+        "radius": 8,
+        "fontSize": 16
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

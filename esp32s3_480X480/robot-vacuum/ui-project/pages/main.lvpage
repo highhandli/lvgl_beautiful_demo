@@ -1,0 +1,364 @@
+{
+  "kind": "page",
+  "id": "Main",
+  "name": "Main",
+  "file": "pages/main.lvpage",
+  "type": "screen",
+  "width": 480,
+  "height": 480,
+  "bgColor": "#0d1117",
+  "children": [
+    {
+      "id": "home_title",
+      "name": "home_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 12,
+      "w": 260,
+      "h": 28,
+      "text": "扫地机器人 · 客厅",
+      "style": {
+        "textColor": "#e6edf3",
+        "fontSize": 22
+      },
+      "children": []
+    },
+    {
+      "id": "home_state",
+      "name": "home_state",
+      "type": "label",
+      "kind": "widget",
+      "x": 300,
+      "y": 14,
+      "w": 164,
+      "h": 26,
+      "text": "● 待机",
+      "style": {
+        "textColor": "#3fb950",
+        "fontSize": 16,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "vac_robot",
+      "name": "vac_robot",
+      "type": "device",
+      "kind": "widget",
+      "x": 16,
+      "y": 52,
+      "w": 96,
+      "h": 100,
+      "device": "robot_vacuum",
+      "state": "stopped",
+      "tips": "机器人图元：启动按钮调 ui.device_state(id,\"run\")，回充调 stop",
+      "children": []
+    },
+    {
+      "id": "home_card",
+      "name": "home_card",
+      "type": "panel",
+      "kind": "widget",
+      "x": 124,
+      "y": 52,
+      "w": 208,
+      "h": 100,
+      "style": {
+        "bgColor": "#161b22",
+        "borderColor": "#30363d",
+        "borderWidth": 1,
+        "radius": 12
+      },
+      "children": [
+        {
+          "id": "home_area_label",
+          "name": "home_area_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 10,
+          "w": 184,
+          "h": 24,
+          "text": "今日清扫面积",
+          "style": {
+            "textColor": "#8b949e",
+            "fontSize": 13
+          },
+          "children": []
+        },
+        {
+          "id": "home_area_value",
+          "name": "home_area_value",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 32,
+          "w": 184,
+          "h": 32,
+          "text": "42.6 m²",
+          "style": {
+            "textColor": "#58a6ff",
+            "fontSize": 24
+          },
+          "children": []
+        },
+        {
+          "id": "home_hint",
+          "name": "home_hint",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 66,
+          "w": 184,
+          "h": 24,
+          "text": "任务待下发 · 电量充足",
+          "style": {
+            "textColor": "#8b949e",
+            "fontSize": 13
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "home_battery_arc",
+      "name": "home_battery_arc",
+      "type": "meter",
+      "kind": "widget",
+      "x": 344,
+      "y": 52,
+      "w": 120,
+      "h": 120,
+      "text": "78%",
+      "value": 78.0,
+      "style": {
+        "textColor": "#3fb950",
+        "fontSize": 20
+      },
+      "children": []
+    },
+    {
+      "id": "home_battery_label",
+      "name": "home_battery_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 344,
+      "y": 172,
+      "w": 120,
+      "h": 22,
+      "text": "电量 · 剩余续航 68 分",
+      "style": {
+        "textColor": "#8b949e",
+        "fontSize": 12,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_home_start",
+      "name": "btn_home_start",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 200,
+      "w": 140,
+      "h": 52,
+      "text": "▶ 开始清扫",
+      "style": {
+        "bgColor": "#238636",
+        "textColor": "#ffffff",
+        "fontSize": 18,
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "btn_home_dock",
+      "name": "btn_home_dock",
+      "type": "button",
+      "kind": "widget",
+      "x": 170,
+      "y": 200,
+      "w": 140,
+      "h": 52,
+      "text": " 回充",
+      "style": {
+        "bgColor": "#1f6feb",
+        "textColor": "#ffffff",
+        "fontSize": 18,
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "btn_home_map",
+      "name": "btn_home_map",
+      "type": "button",
+      "kind": "widget",
+      "x": 20,
+      "y": 388,
+      "w": 140,
+      "h": 52,
+      "text": "◀ 清扫地图",
+      "style": {
+        "bgColor": "#21262d",
+        "textColor": "#e6edf3",
+        "fontSize": 16,
+        "radius": 10,
+        "borderColor": "#30363d",
+        "borderWidth": 1
+      },
+      "children": []
+    },
+    {
+      "id": "home_sensor",
+      "name": "home_sensor",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 16,
+      "y": 266,
+      "w": 448,
+      "h": 44,
+      "text": "● 激光雷达正常 · 碰撞传感器无触发",
+      "style": {
+        "bgColor": "#161b22",
+        "textColor": "#3fb950",
+        "fontSize": 14,
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "btn_home_device",
+      "name": "btn_home_device",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 322,
+      "w": 212,
+      "h": 48,
+      "text": "设备控制 ▶",
+      "style": {
+        "bgColor": "#21262d",
+        "textColor": "#58a6ff",
+        "fontSize": 16,
+        "radius": 10,
+        "borderColor": "#30363d",
+        "borderWidth": 1
+      },
+      "children": []
+    },
+    {
+      "id": "btn_nav_log",
+      "name": "btn_nav_log",
+      "type": "button",
+      "kind": "widget",
+      "x": 240,
+      "y": 322,
+      "w": 108,
+      "h": 48,
+      "text": "记录",
+      "style": {
+        "bgColor": "#161b22",
+        "textColor": "#8b949e",
+        "fontSize": 15,
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "btn_nav_settings",
+      "name": "btn_nav_settings",
+      "type": "button",
+      "kind": "widget",
+      "x": 360,
+      "y": 322,
+      "w": 104,
+      "h": 48,
+      "text": "设置",
+      "style": {
+        "bgColor": "#161b22",
+        "textColor": "#8b949e",
+        "fontSize": 15,
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "home_kpi_panel",
+      "name": "home_kpi_panel",
+      "type": "panel",
+      "kind": "widget",
+      "x": 16,
+      "y": 384,
+      "w": 448,
+      "h": 78,
+      "style": {
+        "bgColor": "#161b22",
+        "borderColor": "#30363d",
+        "borderWidth": 1,
+        "radius": 12
+      },
+      "children": [
+        {
+          "id": "home_kpi_left",
+          "name": "home_kpi_left",
+          "type": "sensor_card",
+          "kind": "widget",
+          "x": 8,
+          "y": 10,
+          "w": 140,
+          "h": 58,
+          "text": "清扫时长 36 分钟",
+          "style": {
+            "bgColor": "#0d1117",
+            "textColor": "#e6edf3",
+            "fontSize": 13,
+            "radius": 8
+          },
+          "children": []
+        },
+        {
+          "id": "home_kpi_mid",
+          "name": "home_kpi_mid",
+          "type": "sensor_card",
+          "kind": "widget",
+          "x": 156,
+          "y": 10,
+          "w": 140,
+          "h": 58,
+          "text": "覆盖房间 2 / 3 间",
+          "style": {
+            "bgColor": "#0d1117",
+            "textColor": "#e6edf3",
+            "fontSize": 13,
+            "radius": 8
+          },
+          "children": []
+        },
+        {
+          "id": "home_kpi_right",
+          "name": "home_kpi_right",
+          "type": "sensor_card",
+          "kind": "widget",
+          "x": 304,
+          "y": 10,
+          "w": 136,
+          "h": 58,
+          "text": "尘盒容量 68% 可用",
+          "style": {
+            "bgColor": "#0d1117",
+            "textColor": "#d29922",
+            "fontSize": 13,
+            "radius": 8
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "version": 1,
+  "home": true,
+  "aiGenerated": true
+}

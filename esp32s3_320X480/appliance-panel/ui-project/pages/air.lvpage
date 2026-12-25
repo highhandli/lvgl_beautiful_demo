@@ -1,0 +1,395 @@
+{
+  "kind": "page",
+  "id": "Air",
+  "name": "Air",
+  "file": "pages/air.lvpage",
+  "type": "screen",
+  "width": 320,
+  "height": 480,
+  "bgColor": "#111a14",
+  "children": [
+    {
+      "id": "air_title",
+      "name": "air_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 10,
+      "w": 180,
+      "h": 30,
+      "text": "厨房净化器",
+      "style": {
+        "textColor": "#e8f0e4",
+        "fontSize": 20
+      },
+      "children": []
+    },
+    {
+      "id": "air_state",
+      "name": "air_state",
+      "type": "label",
+      "kind": "widget",
+      "x": 190,
+      "y": 12,
+      "w": 120,
+      "h": 26,
+      "text": "○ 待机",
+      "style": {
+        "textColor": "#a3e635",
+        "fontSize": 13,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "air_hero",
+      "name": "air_hero",
+      "type": "container",
+      "kind": "widget",
+      "x": 10,
+      "y": 46,
+      "w": 300,
+      "h": 130,
+      "style": {
+        "bgColor": "#1a241d",
+        "radius": 12,
+        "borderWidth": 1,
+        "borderColor": "#2c3a2f"
+      },
+      "children": [
+        {
+          "id": "air_purifier_2",
+          "name": "air_purifier_2",
+          "type": "device",
+          "kind": "widget",
+          "x": 8,
+          "y": 8,
+          "w": 96,
+          "h": 100,
+          "text": "净化器",
+          "style": {
+            "radius": 10,
+            "borderWidth": 1,
+            "borderColor": "#fbbf24"
+          },
+          "device": "air_purifier",
+          "state": "stopped",
+          "tips": "开启按钮调 ui.device_state(id,\"run\")",
+          "children": []
+        },
+        {
+          "id": "pm_bar",
+          "name": "pm_bar",
+          "type": "bar",
+          "kind": "widget",
+          "x": 116,
+          "y": 18,
+          "w": 170,
+          "h": 16,
+          "value": 22.0,
+          "style": {
+            "bgColor": "#2c3a2f",
+            "textColor": "#4ade80"
+          },
+          "children": []
+        },
+        {
+          "id": "pm_label",
+          "name": "pm_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 116,
+          "y": 42,
+          "w": 170,
+          "h": 26,
+          "text": "PM2.5 22 g/m³",
+          "style": {
+            "textColor": "#e8f0e4",
+            "fontSize": 15
+          },
+          "children": []
+        },
+        {
+          "id": "air_fan_read",
+          "name": "air_fan_read",
+          "type": "label",
+          "kind": "widget",
+          "x": 116,
+          "y": 76,
+          "w": 170,
+          "h": 24,
+          "text": "风速 5 档",
+          "style": {
+            "textColor": "#9db29a",
+            "fontSize": 13
+          },
+          "readOnly": true,
+          "children": []
+        },
+        {
+          "id": "filter_lbl",
+          "name": "filter_lbl",
+          "type": "label",
+          "kind": "widget",
+          "x": 116,
+          "y": 100,
+          "w": 170,
+          "h": 22,
+          "text": "滤芯寿命 82%",
+          "style": {
+            "textColor": "#a3e635",
+            "fontSize": 12
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "air_sec",
+      "name": "air_sec",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 182,
+      "w": 140,
+      "h": 20,
+      "text": "02 / 风量调节",
+      "style": {
+        "textColor": "#4ade80",
+        "fontSize": 13
+      },
+      "children": []
+    },
+    {
+      "id": "air_fan",
+      "name": "air_fan",
+      "type": "slider",
+      "kind": "widget",
+      "x": 10,
+      "y": 208,
+      "w": 300,
+      "h": 20,
+      "value": 5.0,
+      "style": {
+        "bgColor": "#2c3a2f",
+        "textColor": "#4ade80"
+      },
+      "valueKey": "air_fan",
+      "children": []
+    },
+    {
+      "id": "auto_switch",
+      "name": "auto_switch",
+      "type": "switch",
+      "kind": "widget",
+      "x": 10,
+      "y": 238,
+      "w": 50,
+      "h": 28,
+      "checked": true,
+      "style": {
+        "bgColor": "#2c3a2f",
+        "textColor": "#4ade80"
+      },
+      "children": []
+    },
+    {
+      "id": "auto_hint",
+      "name": "auto_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 70,
+      "y": 240,
+      "w": 240,
+      "h": 24,
+      "text": "● 自动模式 · 按空气联动",
+      "style": {
+        "textColor": "#9db29a",
+        "fontSize": 13
+      },
+      "children": []
+    },
+    {
+      "id": "btn_air_on",
+      "name": "btn_air_on",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 278,
+      "w": 144,
+      "h": 42,
+      "text": "▶ 开启净化",
+      "style": {
+        "bgColor": "#4ade80",
+        "textColor": "#0f1a12",
+        "radius": 8,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "btn_air_off",
+      "name": "btn_air_off",
+      "type": "button",
+      "kind": "widget",
+      "x": 166,
+      "y": 278,
+      "w": 144,
+      "h": 42,
+      "text": "■ 关闭",
+      "style": {
+        "bgColor": "#8a6720",
+        "textColor": "#ffffff",
+        "radius": 8,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "btn_air_reset",
+      "name": "btn_air_reset",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 328,
+      "w": 144,
+      "h": 38,
+      "text": "◆ 复位",
+      "style": {
+        "bgColor": "#26333f",
+        "textColor": "#e8f0e4",
+        "radius": 8,
+        "fontSize": 15,
+        "borderWidth": 1,
+        "borderColor": "#fbbf24"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_back_air",
+      "name": "btn_back_air",
+      "type": "button",
+      "kind": "widget",
+      "x": 166,
+      "y": 328,
+      "w": 144,
+      "h": 38,
+      "text": "← 返回",
+      "style": {
+        "bgColor": "#1a241d",
+        "textColor": "#9db29a",
+        "radius": 8,
+        "fontSize": 15,
+        "borderWidth": 1,
+        "borderColor": "#2c3a2f"
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_row_a",
+      "name": "nav_row_a",
+      "type": "container",
+      "kind": "widget",
+      "x": 10,
+      "y": 428,
+      "w": 300,
+      "h": 44,
+      "style": {
+        "bgColor": "#1a241d",
+        "radius": 10
+      },
+      "children": [
+        {
+          "id": "nav_a_main",
+          "name": "nav_a_main",
+          "type": "button",
+          "kind": "widget",
+          "x": 4,
+          "y": 4,
+          "w": 70,
+          "h": 36,
+          "text": "首页",
+          "style": {
+            "bgColor": "#3e6f50",
+            "textColor": "#ffffff",
+            "radius": 8,
+            "fontSize": 14
+          },
+          "anim": {
+            "target": "Main"
+          },
+          "children": []
+        },
+        {
+          "id": "nav_a_coffee",
+          "name": "nav_a_coffee",
+          "type": "button",
+          "kind": "widget",
+          "x": 80,
+          "y": 4,
+          "w": 70,
+          "h": 36,
+          "text": "咖啡",
+          "style": {
+            "bgColor": "#26333f",
+            "textColor": "#ffffff",
+            "radius": 8,
+            "fontSize": 14
+          },
+          "anim": {
+            "target": "Coffee"
+          },
+          "children": []
+        },
+        {
+          "id": "nav_a_wash",
+          "name": "nav_a_wash",
+          "type": "button",
+          "kind": "widget",
+          "x": 156,
+          "y": 4,
+          "w": 70,
+          "h": 36,
+          "text": "洗涤",
+          "style": {
+            "bgColor": "#8a6720",
+            "textColor": "#ffffff",
+            "radius": 8,
+            "fontSize": 14
+          },
+          "anim": {
+            "target": "Wash"
+          },
+          "children": []
+        },
+        {
+          "id": "nav_a_set",
+          "name": "nav_a_set",
+          "type": "button",
+          "kind": "widget",
+          "x": 232,
+          "y": 4,
+          "w": 64,
+          "h": 36,
+          "text": "设置",
+          "style": {
+            "bgColor": "#26333f",
+            "textColor": "#ffffff",
+            "radius": 8,
+            "fontSize": 14
+          },
+          "anim": {
+            "target": "Settings"
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

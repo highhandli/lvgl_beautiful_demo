@@ -1,0 +1,257 @@
+{
+  "kind": "page",
+  "id": "Settings",
+  "name": "Settings",
+  "file": "pages/settings.lvpage",
+  "type": "screen",
+  "width": 480,
+  "height": 480,
+  "bgColor": "#F4F5F5",
+  "children": [
+    {
+      "id": "settings_title",
+      "name": "settings_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 12,
+      "w": 448,
+      "h": 32,
+      "text": "终端设置",
+      "style": {
+        "fontSize": 18,
+        "textColor": "#20282C",
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "set_block",
+      "name": "set_block",
+      "type": "container",
+      "kind": "widget",
+      "x": 16,
+      "y": 52,
+      "w": 448,
+      "h": 230,
+      "children": [
+        {
+          "id": "set_scan_label",
+          "name": "set_scan_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 14,
+          "w": 200,
+          "h": 32,
+          "text": "扫码语音提示",
+          "style": {
+            "fontSize": 15,
+            "textColor": "#20282C"
+          },
+          "children": []
+        },
+        {
+          "id": "set_scan_switch",
+          "name": "set_scan_switch",
+          "type": "led",
+          "kind": "widget",
+          "x": 356,
+          "y": 16,
+          "w": 56,
+          "h": 28,
+          "checked": true,
+          "style": {
+            "bgColor": "#157E91",
+            "radius": 14
+          },
+          "children": []
+        },
+        {
+          "id": "set_vibrate_label",
+          "name": "set_vibrate_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 62,
+          "w": 200,
+          "h": 32,
+          "text": "作业震动反馈",
+          "style": {
+            "fontSize": 15,
+            "textColor": "#20282C"
+          },
+          "children": []
+        },
+        {
+          "id": "set_vibrate_switch",
+          "name": "set_vibrate_switch",
+          "type": "led",
+          "kind": "widget",
+          "x": 356,
+          "y": 64,
+          "w": 56,
+          "h": 28,
+          "checked": true,
+          "style": {
+            "bgColor": "#157E91",
+            "radius": 14
+          },
+          "children": []
+        },
+        {
+          "id": "set_mode_label",
+          "name": "set_mode_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 110,
+          "w": 200,
+          "h": 32,
+          "text": "作业模式",
+          "style": {
+            "fontSize": 15,
+            "textColor": "#20282C"
+          },
+          "children": []
+        },
+        {
+          "id": "set_mode_dropdown",
+          "name": "set_mode_dropdown",
+          "type": "label",
+          "kind": "widget",
+          "x": 300,
+          "y": 108,
+          "w": 112,
+          "h": 36,
+          "options": [
+            "标准",
+            "快速",
+            "节能"
+          ],
+          "style": {
+            "bgColor": "#FFFFFF",
+            "textColor": "#20282C",
+            "radius": 6
+          },
+          "children": []
+        },
+        {
+          "id": "set_bright_label",
+          "name": "set_bright_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 158,
+          "w": 200,
+          "h": 32,
+          "text": "屏幕亮度",
+          "style": {
+            "fontSize": 15,
+            "textColor": "#20282C"
+          },
+          "children": []
+        },
+        {
+          "id": "set_bright_slider",
+          "name": "set_bright_slider",
+          "type": "bar",
+          "kind": "widget",
+          "x": 216,
+          "y": 164,
+          "w": 196,
+          "h": 24,
+          "value": 70.0,
+          "style": {
+            "bgColor": "#BEC5C8",
+            "borderColor": "#157E91",
+            "radius": 8
+          },
+          "valueKey": "brightness",
+          "children": []
+        },
+        {
+          "id": "set_bright_value",
+          "name": "set_bright_value",
+          "type": "label",
+          "kind": "widget",
+          "x": 216,
+          "y": 196,
+          "w": 196,
+          "h": 24,
+          "text": "70 %",
+          "style": {
+            "fontSize": 14,
+            "textColor": "#157E91",
+            "textAlign": "center"
+          },
+          "readOnly": true,
+          "children": []
+        }
+      ],
+      "style": {
+        "backgroundColor": "#ffffff",
+        "borderWidth": 1,
+        "borderColor": "#d5dbe3",
+        "radius": 8,
+        "textColor": "#1a5a7a"
+      }
+    },
+    {
+      "id": "save_hint",
+      "name": "save_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 320,
+      "w": 260,
+      "h": 52,
+      "text": "参数修改后请保存生效",
+      "style": {
+        "fontSize": 14,
+        "textColor": "#737D82",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_save",
+      "name": "btn_save",
+      "type": "button",
+      "kind": "widget",
+      "x": 300,
+      "y": 320,
+      "w": 164,
+      "h": 52,
+      "text": "✓ 保存设置",
+      "style": {
+        "bgColor": "#157E91",
+        "textColor": "#FFFFFF",
+        "radius": 10,
+        "fontSize": 17
+      },
+      "children": []
+    },
+    {
+      "id": "btn_settings_back",
+      "name": "btn_settings_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 352,
+      "y": 404,
+      "w": 112,
+      "h": 48,
+      "text": "← 返回总览",
+      "style": {
+        "bgColor": "#E4EEF0",
+        "textColor": "#20282C",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

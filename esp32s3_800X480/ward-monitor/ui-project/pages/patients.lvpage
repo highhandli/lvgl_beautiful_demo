@@ -1,0 +1,336 @@
+{
+  "kind": "page",
+  "id": "Patients",
+  "name": "Patients",
+  "file": "pages/patients.lvpage",
+  "type": "screen",
+  "width": 800,
+  "height": 480,
+  "bgColor": "#20272A",
+  "children": [
+    {
+      "id": "pat_header",
+      "name": "pat_header",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 12,
+      "w": 420,
+      "h": 36,
+      "text": "患者监护 · 病区床位总览",
+      "style": {
+        "textColor": "#F8FAF9",
+        "fontSize": 22
+      },
+      "children": []
+    },
+    {
+      "id": "pat_kpi",
+      "name": "pat_kpi",
+      "type": "label",
+      "kind": "widget",
+      "x": 440,
+      "y": 12,
+      "w": 140,
+      "h": 36,
+      "text": "重点关注 2 床",
+      "style": {
+        "textColor": "#FFCA3A",
+        "fontSize": 15,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "pat_btn_back",
+      "name": "pat_btn_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 600,
+      "y": 12,
+      "w": 180,
+      "h": 36,
+      "text": "← 返回总览",
+      "style": {
+        "backgroundColor": "#2A3438",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 15
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    },
+    {
+      "id": "pat_filter",
+      "name": "pat_filter",
+      "type": "dropdown",
+      "kind": "widget",
+      "x": 20,
+      "y": 58,
+      "w": 190,
+      "h": 40,
+      "text": "风险筛选",
+      "options": [
+        "全部床位",
+        "重点关注",
+        "高风险"
+      ],
+      "style": {
+        "backgroundColor": "#141A1C",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "pat_led_bed12",
+      "name": "pat_led_bed12",
+      "type": "led",
+      "kind": "widget",
+      "x": 232,
+      "y": 64,
+      "w": 24,
+      "h": 24,
+      "checked": true,
+      "children": []
+    },
+    {
+      "id": "pat_led_label",
+      "name": "pat_led_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 264,
+      "y": 58,
+      "w": 180,
+      "h": 32,
+      "text": "BED-12 风险标记",
+      "style": {
+        "textColor": "#AAB4B7",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "pat_table",
+      "name": "pat_table",
+      "type": "table",
+      "kind": "widget",
+      "x": 20,
+      "y": 110,
+      "w": 520,
+      "h": 200,
+      "style": {
+        "backgroundColor": "#141A1C",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "pat_spo2_arc",
+      "name": "pat_spo2_arc",
+      "type": "meter",
+      "kind": "widget",
+      "x": 560,
+      "y": 110,
+      "w": 104,
+      "h": 104,
+      "text": "91%",
+      "value": 91.0,
+      "style": {
+        "textColor": "#EF3E50",
+        "fontSize": 16,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "pat_detail",
+      "name": "pat_detail",
+      "type": "label",
+      "kind": "widget",
+      "x": 560,
+      "y": 226,
+      "w": 220,
+      "h": 84,
+      "text": "BED-12 患者甲 HR 118 SpO 91%",
+      "style": {
+        "backgroundColor": "#141A1C",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "pat_btn_view_bed12",
+      "name": "pat_btn_view_bed12",
+      "type": "button",
+      "kind": "widget",
+      "x": 20,
+      "y": 320,
+      "w": 250,
+      "h": 52,
+      "text": "查看 BED-12 监护详情",
+      "style": {
+        "backgroundColor": "#B8860B",
+        "textColor": "#FFFFFF",
+        "radius": 4,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "pat_btn_ack",
+      "name": "pat_btn_ack",
+      "type": "button",
+      "kind": "widget",
+      "x": 290,
+      "y": 320,
+      "w": 250,
+      "h": 52,
+      "text": "✓ 确认关注标记",
+      "style": {
+        "backgroundColor": "#2F6F5A",
+        "textColor": "#FFFFFF",
+        "radius": 4,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "pat_btn_goto_orders",
+      "name": "pat_btn_goto_orders",
+      "type": "button",
+      "kind": "widget",
+      "x": 560,
+      "y": 320,
+      "w": 220,
+      "h": 52,
+      "text": "医嘱任务 ▶",
+      "style": {
+        "backgroundColor": "#3A5A7A",
+        "textColor": "#FFFFFF",
+        "radius": 4,
+        "fontSize": 16
+      },
+      "anim": {
+        "target": "Orders"
+      },
+      "children": []
+    },
+    {
+      "id": "pat_note",
+      "name": "pat_note",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 384,
+      "w": 760,
+      "h": 26,
+      "text": "提示：BED-12 患者甲 SpO 低于 92% 阈值，优先巡视",
+      "style": {
+        "textColor": "#AAB4B7",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "pat_nav_main",
+      "name": "pat_nav_main",
+      "type": "button",
+      "kind": "widget",
+      "x": 20,
+      "y": 414,
+      "w": 180,
+      "h": 52,
+      "text": "总览",
+      "style": {
+        "backgroundColor": "#2A3438",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 15
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    },
+    {
+      "id": "pat_nav_devices",
+      "name": "pat_nav_devices",
+      "type": "button",
+      "kind": "widget",
+      "x": 212,
+      "y": 414,
+      "w": 180,
+      "h": 52,
+      "text": "设备管理",
+      "style": {
+        "backgroundColor": "#5A4A22",
+        "textColor": "#FFFFFF",
+        "radius": 4,
+        "fontSize": 15
+      },
+      "anim": {
+        "target": "Devices"
+      },
+      "children": []
+    },
+    {
+      "id": "pat_nav_alarm",
+      "name": "pat_nav_alarm",
+      "type": "button",
+      "kind": "widget",
+      "x": 404,
+      "y": 414,
+      "w": 180,
+      "h": 52,
+      "text": "告警中心",
+      "style": {
+        "backgroundColor": "#7A2E3A",
+        "textColor": "#FFFFFF",
+        "radius": 4,
+        "fontSize": 15
+      },
+      "anim": {
+        "target": "Alarm"
+      },
+      "children": []
+    },
+    {
+      "id": "pat_nav_orders",
+      "name": "pat_nav_orders",
+      "type": "button",
+      "kind": "widget",
+      "x": 596,
+      "y": 414,
+      "w": 184,
+      "h": 52,
+      "text": "医嘱任务",
+      "style": {
+        "backgroundColor": "#3A5A7A",
+        "textColor": "#FFFFFF",
+        "radius": 4,
+        "fontSize": 15
+      },
+      "anim": {
+        "target": "Orders"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

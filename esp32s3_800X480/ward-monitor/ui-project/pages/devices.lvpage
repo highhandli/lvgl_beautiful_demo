@@ -1,0 +1,323 @@
+{
+  "kind": "page",
+  "id": "Devices",
+  "name": "Devices",
+  "file": "pages/devices.lvpage",
+  "type": "screen",
+  "width": 800,
+  "height": 480,
+  "bgColor": "#20272A",
+  "children": [
+    {
+      "id": "dev_header",
+      "name": "dev_header",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 12,
+      "w": 420,
+      "h": 36,
+      "text": "设备管理 · 在线率 86%",
+      "style": {
+        "textColor": "#F8FAF9",
+        "fontSize": 22
+      },
+      "children": []
+    },
+    {
+      "id": "dev_btn_back",
+      "name": "dev_btn_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 600,
+      "y": 12,
+      "w": 180,
+      "h": 36,
+      "text": "← 返回总览",
+      "style": {
+        "backgroundColor": "#2A3438",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 15
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    },
+    {
+      "id": "dev_monitor",
+      "name": "dev_monitor",
+      "type": "device",
+      "kind": "widget",
+      "x": 20,
+      "y": 58,
+      "w": 96,
+      "h": 100,
+      "text": "监护仪 BED-12",
+      "device": "wc_cf14436f2a",
+      "state": "running",
+      "tips": "由启动/停止/复位按钮调用 ui.device_state 驱动",
+      "children": []
+    },
+    {
+      "id": "dev_oxygen",
+      "name": "dev_oxygen",
+      "type": "device",
+      "kind": "widget",
+      "x": 132,
+      "y": 58,
+      "w": 96,
+      "h": 100,
+      "text": "氧压 BED-07",
+      "device": "wc_7cd71a03ac",
+      "state": "stopped",
+      "tips": "由启动/停止/复位按钮调用 ui.device_state 驱动",
+      "children": []
+    },
+    {
+      "id": "dev_bar",
+      "name": "dev_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 244,
+      "y": 58,
+      "w": 536,
+      "h": 18,
+      "value": 86.0,
+      "style": {
+        "backgroundColor": "#2A3438",
+        "textColor": "#6FB6E8",
+        "radius": 9
+      },
+      "children": []
+    },
+    {
+      "id": "dev_bar_label",
+      "name": "dev_bar_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 244,
+      "y": 82,
+      "w": 536,
+      "h": 26,
+      "text": "在线率 86% · 2 台运行 / 1 台待机 / 1 台维护",
+      "style": {
+        "textColor": "#AAB4B7",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "dev_btn_mon_start",
+      "name": "dev_btn_mon_start",
+      "type": "button",
+      "kind": "widget",
+      "x": 244,
+      "y": 120,
+      "w": 180,
+      "h": 44,
+      "text": "▶ 启动监护仪",
+      "style": {
+        "backgroundColor": "#FFCA3A",
+        "textColor": "#20272A",
+        "radius": 4,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "dev_btn_mon_stop",
+      "name": "dev_btn_mon_stop",
+      "type": "button",
+      "kind": "widget",
+      "x": 436,
+      "y": 120,
+      "w": 160,
+      "h": 44,
+      "text": "■ 停止监护仪",
+      "style": {
+        "backgroundColor": "#EF3E50",
+        "textColor": "#FFFFFF",
+        "radius": 4,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "dev_btn_mon_reset",
+      "name": "dev_btn_mon_reset",
+      "type": "button",
+      "kind": "widget",
+      "x": 608,
+      "y": 120,
+      "w": 172,
+      "h": 44,
+      "text": "◇ 复位监护仪",
+      "style": {
+        "backgroundColor": "#2A3438",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "dev_btn_oxy_start",
+      "name": "dev_btn_oxy_start",
+      "type": "button",
+      "kind": "widget",
+      "x": 244,
+      "y": 172,
+      "w": 180,
+      "h": 44,
+      "text": "▶ 启动氧压监测",
+      "style": {
+        "backgroundColor": "#2F6F5A",
+        "textColor": "#FFFFFF",
+        "radius": 4,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "dev_btn_oxy_stop",
+      "name": "dev_btn_oxy_stop",
+      "type": "button",
+      "kind": "widget",
+      "x": 436,
+      "y": 172,
+      "w": 160,
+      "h": 44,
+      "text": "■ 停止供氧",
+      "style": {
+        "backgroundColor": "#EF3E50",
+        "textColor": "#FFFFFF",
+        "radius": 4,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "dev_btn_oxy_reset",
+      "name": "dev_btn_oxy_reset",
+      "type": "button",
+      "kind": "widget",
+      "x": 608,
+      "y": 172,
+      "w": 172,
+      "h": 44,
+      "text": "◇ 复位氧压监测",
+      "style": {
+        "backgroundColor": "#2A3438",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "dev_detail",
+      "name": "dev_detail",
+      "type": "label",
+      "kind": "widget",
+      "x": 244,
+      "y": 232,
+      "w": 536,
+      "h": 60,
+      "text": "监护仪 BED-12 · 运行中 · 25 fps",
+      "style": {
+        "backgroundColor": "#141A1C",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166",
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "dev_arc",
+      "name": "dev_arc",
+      "type": "meter",
+      "kind": "widget",
+      "x": 244,
+      "y": 302,
+      "w": 104,
+      "h": 104,
+      "text": "86",
+      "value": 86.0,
+      "style": {
+        "textColor": "#6FB6E8",
+        "fontSize": 16,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "dev_maintenance",
+      "name": "dev_maintenance",
+      "type": "label",
+      "kind": "widget",
+      "x": 364,
+      "y": 302,
+      "w": 416,
+      "h": 104,
+      "text": "维护提醒：氧压 BED-07 已运行 720 h建议 72 h 内校准",
+      "style": {
+        "backgroundColor": "#141A1C",
+        "textColor": "#FFCA3A",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "dev_btn_goto_alarm",
+      "name": "dev_btn_goto_alarm",
+      "type": "button",
+      "kind": "widget",
+      "x": 20,
+      "y": 418,
+      "w": 380,
+      "h": 48,
+      "text": "前往告警中心 ▶",
+      "style": {
+        "backgroundColor": "#7A2E3A",
+        "textColor": "#FFFFFF",
+        "radius": 4,
+        "fontSize": 16
+      },
+      "anim": {
+        "target": "Alarm"
+      },
+      "children": []
+    },
+    {
+      "id": "dev_nav_main",
+      "name": "dev_nav_main",
+      "type": "button",
+      "kind": "widget",
+      "x": 404,
+      "y": 418,
+      "w": 376,
+      "h": 48,
+      "text": "总览",
+      "style": {
+        "backgroundColor": "#2A3438",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 16
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

@@ -1,0 +1,425 @@
+{
+  "kind": "page",
+  "id": "Energy",
+  "name": "Energy",
+  "file": "pages/energy.lvpage",
+  "type": "screen",
+  "width": 1024,
+  "height": 600,
+  "bgColor": "#0f172a",
+  "children": [
+    {
+      "id": "eng_top",
+      "name": "eng_top",
+      "type": "container",
+      "kind": "widget",
+      "x": 0,
+      "y": 0,
+      "w": 1024,
+      "h": 56,
+      "style": {
+        "bgColor": "#132033",
+        "radius": 0
+      },
+      "children": [
+        {
+          "id": "eng_title",
+          "name": "eng_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 14,
+          "w": 300,
+          "h": 28,
+          "text": "◆ 能耗与里程",
+          "style": {
+            "fontSize": 20,
+            "textColor": "#e0f2fe"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_back_energy",
+          "name": "btn_back_energy",
+          "type": "button",
+          "kind": "widget",
+          "x": 900,
+          "y": 10,
+          "w": 104,
+          "h": 38,
+          "text": "◀ 返回",
+          "style": {
+            "bgColor": "#1e293b",
+            "textColor": "#94a3b8",
+            "fontSize": 15,
+            "radius": 8
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "eng_kpi",
+      "name": "eng_kpi",
+      "type": "container",
+      "kind": "widget",
+      "x": 20,
+      "y": 72,
+      "w": 984,
+      "h": 92,
+      "style": {
+        "bgColor": "#182338",
+        "borderColor": "#2b3b55",
+        "borderWidth": 1,
+        "radius": 14
+      },
+      "children": [
+        {
+          "id": "eng_k1",
+          "name": "eng_k1",
+          "type": "label",
+          "kind": "widget",
+          "x": 24,
+          "y": 12,
+          "w": 200,
+          "h": 22,
+          "text": "今日里程",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#64748b"
+          },
+          "children": []
+        },
+        {
+          "id": "eng_k1v",
+          "name": "eng_k1v",
+          "type": "label",
+          "kind": "widget",
+          "x": 24,
+          "y": 36,
+          "w": 200,
+          "h": 38,
+          "text": "86.4 km ▲",
+          "style": {
+            "fontSize": 24,
+            "textColor": "#4ade80"
+          },
+          "children": []
+        },
+        {
+          "id": "eng_k2",
+          "name": "eng_k2",
+          "type": "label",
+          "kind": "widget",
+          "x": 260,
+          "y": 12,
+          "w": 200,
+          "h": 22,
+          "text": "百公里电耗",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#64748b"
+          },
+          "children": []
+        },
+        {
+          "id": "eng_k2v",
+          "name": "eng_k2v",
+          "type": "label",
+          "kind": "widget",
+          "x": 260,
+          "y": 36,
+          "w": 200,
+          "h": 38,
+          "text": "14.2 kWh",
+          "style": {
+            "fontSize": 24,
+            "textColor": "#e0f2fe"
+          },
+          "children": []
+        },
+        {
+          "id": "eng_k3",
+          "name": "eng_k3",
+          "type": "label",
+          "kind": "widget",
+          "x": 500,
+          "y": 12,
+          "w": 200,
+          "h": 22,
+          "text": "电池健康度",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#64748b"
+          },
+          "children": []
+        },
+        {
+          "id": "eng_k3v",
+          "name": "eng_k3v",
+          "type": "label",
+          "kind": "widget",
+          "x": 500,
+          "y": 36,
+          "w": 200,
+          "h": 38,
+          "text": "96 %",
+          "style": {
+            "fontSize": 24,
+            "textColor": "#38bdf8"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "eng_chart",
+      "name": "eng_chart",
+      "type": "sensor_chart",
+      "kind": "widget",
+      "x": 20,
+      "y": 180,
+      "w": 640,
+      "h": 280,
+      "text": "近 7 日能耗构成",
+      "style": {
+        "bgColor": "#16202f",
+        "borderColor": "#2b3b55",
+        "borderWidth": 1,
+        "radius": 14,
+        "textColor": "#7dd3fc"
+      },
+      "children": []
+    },
+    {
+      "id": "eng_side",
+      "name": "eng_side",
+      "type": "container",
+      "kind": "widget",
+      "x": 676,
+      "y": 180,
+      "w": 328,
+      "h": 280,
+      "style": {
+        "bgColor": "#182338",
+        "borderColor": "#2b3b55",
+        "borderWidth": 1,
+        "radius": 14
+      },
+      "children": [
+        {
+          "id": "eng_s1",
+          "name": "eng_s1",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 14,
+          "w": 280,
+          "h": 24,
+          "text": "空调能耗占比",
+          "style": {
+            "fontSize": 15,
+            "textColor": "#94a3b8"
+          },
+          "children": []
+        },
+        {
+          "id": "eng_b1",
+          "name": "eng_b1",
+          "type": "bar",
+          "kind": "widget",
+          "x": 20,
+          "y": 44,
+          "w": 280,
+          "h": 18,
+          "value": 32.0,
+          "style": {
+            "textColor": "#0ea5e9"
+          },
+          "children": []
+        },
+        {
+          "id": "eng_s2",
+          "name": "eng_s2",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 76,
+          "w": 280,
+          "h": 24,
+          "text": "驱动系统占比",
+          "style": {
+            "fontSize": 15,
+            "textColor": "#94a3b8"
+          },
+          "children": []
+        },
+        {
+          "id": "eng_b2",
+          "name": "eng_b2",
+          "type": "bar",
+          "kind": "widget",
+          "x": 20,
+          "y": 106,
+          "w": 280,
+          "h": 18,
+          "value": 54.0,
+          "style": {
+            "textColor": "#38bdf8"
+          },
+          "children": []
+        },
+        {
+          "id": "eng_s3",
+          "name": "eng_s3",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 138,
+          "w": 280,
+          "h": 24,
+          "text": "车载电器占比",
+          "style": {
+            "fontSize": 15,
+            "textColor": "#94a3b8"
+          },
+          "children": []
+        },
+        {
+          "id": "eng_b3",
+          "name": "eng_b3",
+          "type": "bar",
+          "kind": "widget",
+          "x": 20,
+          "y": 168,
+          "w": 280,
+          "h": 18,
+          "value": 14.0,
+          "style": {
+            "textColor": "#fbbf24"
+          },
+          "children": []
+        },
+        {
+          "id": "eng_tip",
+          "name": "eng_tip",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 206,
+          "w": 280,
+          "h": 52,
+          "text": "对比上周下降 ↓8.2%，驾驶建议保持经济模式",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#64748b"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "eng_btm",
+      "name": "eng_btm",
+      "type": "container",
+      "kind": "widget",
+      "x": 20,
+      "y": 476,
+      "w": 984,
+      "h": 100,
+      "style": {
+        "bgColor": "#132033",
+        "radius": 12
+      },
+      "children": [
+        {
+          "id": "btn_eng_drive",
+          "name": "btn_eng_drive",
+          "type": "button",
+          "kind": "widget",
+          "x": 16,
+          "y": 26,
+          "w": 220,
+          "h": 48,
+          "text": "驾驶",
+          "style": {
+            "bgColor": "#1e3a5f",
+            "textColor": "#e0f2fe",
+            "fontSize": 17,
+            "radius": 10
+          },
+          "anim": {
+            "target": "Drive"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_eng_control",
+          "name": "btn_eng_control",
+          "type": "button",
+          "kind": "widget",
+          "x": 252,
+          "y": 26,
+          "w": 220,
+          "h": 48,
+          "text": "车辆控制",
+          "style": {
+            "bgColor": "#1e3a5f",
+            "textColor": "#e0f2fe",
+            "fontSize": 17,
+            "radius": 10
+          },
+          "anim": {
+            "target": "Control"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_eng_settings",
+          "name": "btn_eng_settings",
+          "type": "button",
+          "kind": "widget",
+          "x": 488,
+          "y": 26,
+          "w": 220,
+          "h": 48,
+          "text": "座舱设置",
+          "style": {
+            "bgColor": "#1e3a5f",
+            "textColor": "#e0f2fe",
+            "fontSize": 17,
+            "radius": 10
+          },
+          "anim": {
+            "target": "Settings"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_eng_home",
+          "name": "btn_eng_home",
+          "type": "button",
+          "kind": "widget",
+          "x": 724,
+          "y": 26,
+          "w": 244,
+          "h": 48,
+          "text": "返回总览",
+          "style": {
+            "bgColor": "#0ea5e9",
+            "textColor": "#ffffff",
+            "fontSize": 17,
+            "radius": 10
+          },
+          "anim": {
+            "target": "Drive"
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

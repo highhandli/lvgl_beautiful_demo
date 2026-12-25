@@ -1,0 +1,254 @@
+{
+  "kind": "page",
+  "id": "Settings",
+  "name": "Settings",
+  "file": "pages/settings.lvpage",
+  "type": "screen",
+  "width": 1024,
+  "height": 600,
+  "bgColor": "#0B1020",
+  "children": [
+    {
+      "id": "set_title",
+      "name": "set_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 16,
+      "w": 400,
+      "h": 38,
+      "text": " 参数设置",
+      "style": {
+        "textColor": "#F6F1FF",
+        "fontSize": 26,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "back_settings",
+      "name": "back_settings",
+      "type": "button",
+      "kind": "widget",
+      "x": 880,
+      "y": 16,
+      "w": 124,
+      "h": 40,
+      "text": "← 返回总览",
+      "style": {
+        "backgroundColor": "#473B67",
+        "textColor": "#F1E9FF",
+        "radius": 10,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "set_left",
+      "name": "set_left",
+      "type": "container",
+      "kind": "widget",
+      "x": 20,
+      "y": 68,
+      "w": 480,
+      "h": 470,
+      "style": {
+        "backgroundColor": "#171E38",
+        "radius": 16,
+        "borderWidth": 1,
+        "borderColor": "#473B67",
+        "padAll": 16
+      },
+      "children": [
+        {
+          "id": "set_group1",
+          "name": "set_group1",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 8,
+          "w": 440,
+          "h": 26,
+          "text": "安全限值",
+          "style": {
+            "textColor": "#C7A9FF",
+            "fontSize": 18
+          },
+          "children": []
+        },
+        {
+          "id": "limit_label",
+          "name": "limit_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 44,
+          "w": 240,
+          "h": 28,
+          "text": "流速上限",
+          "style": {
+            "textColor": "#B9B3D7",
+            "fontSize": 16
+          },
+          "children": []
+        },
+        {
+          "id": "limit_spin",
+          "name": "limit_spin",
+          "type": "spinbox",
+          "kind": "widget",
+          "x": 300,
+          "y": 40,
+          "w": 160,
+          "h": 40,
+          "value": 60.0,
+          "style": {
+            "backgroundColor": "#292D3F",
+            "textColor": "#F6F1FF",
+            "radius": 10,
+            "fontSize": 16
+          },
+          "children": []
+        },
+        {
+          "id": "limit_value",
+          "name": "limit_value",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 92,
+          "w": 440,
+          "h": 26,
+          "text": "上限 60 mL/h",
+          "style": {
+            "textColor": "#8E8AA7",
+            "fontSize": 14
+          },
+          "children": []
+        },
+        {
+          "id": "occ_switch2",
+          "name": "occ_switch2",
+          "type": "led",
+          "kind": "widget",
+          "x": 16,
+          "y": 132,
+          "w": 60,
+          "h": 30,
+          "text": "阻塞报警",
+          "checked": true,
+          "style": {
+            "backgroundColor": "#5BE0A2",
+            "textColor": "#0B1020",
+            "fontSize": 14
+          },
+          "children": []
+        },
+        {
+          "id": "nurse_switch",
+          "name": "nurse_switch",
+          "type": "led",
+          "kind": "widget",
+          "x": 16,
+          "y": 180,
+          "w": 60,
+          "h": 30,
+          "text": "护士呼叫",
+          "checked": true,
+          "style": {
+            "backgroundColor": "#A63AF5",
+            "textColor": "#FFFFFF",
+            "fontSize": 14
+          },
+          "children": []
+        },
+        {
+          "id": "nurse_hint",
+          "name": "nurse_hint",
+          "type": "label",
+          "kind": "widget",
+          "x": 96,
+          "y": 182,
+          "w": 360,
+          "h": 26,
+          "text": "护士呼叫 · 已开启",
+          "style": {
+            "textColor": "#8E8AA7",
+            "fontSize": 15
+          },
+          "children": []
+        },
+        {
+          "id": "dim_label",
+          "name": "dim_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 232,
+          "w": 240,
+          "h": 28,
+          "text": "屏幕亮度",
+          "style": {
+            "textColor": "#B9B3D7",
+            "fontSize": 16
+          },
+          "children": []
+        },
+        {
+          "id": "dim_slider",
+          "name": "dim_slider",
+          "type": "bar",
+          "kind": "widget",
+          "x": 16,
+          "y": 268,
+          "w": 440,
+          "h": 26,
+          "value": 75.0,
+          "style": {
+            "backgroundColor": "#292D3F",
+            "textColor": "#F06EDC",
+            "radius": 12
+          },
+          "children": []
+        },
+        {
+          "id": "dim_hint",
+          "name": "dim_hint",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 306,
+          "w": 440,
+          "h": 26,
+          "text": "亮度 75 %",
+          "style": {
+            "textColor": "#8E8AA7",
+            "fontSize": 14
+          },
+          "children": []
+        },
+        {
+          "id": "save_params",
+          "name": "save_params",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 352,
+          "w": 200,
+          "h": 56,
+          "text": "✓ 保存参数",
+          "style": {
+            "backgroundColor": "#A63AF5",
+            "textColor": "#FFFFFF",
+            "radius": 14,
+            "fontSize": 18
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

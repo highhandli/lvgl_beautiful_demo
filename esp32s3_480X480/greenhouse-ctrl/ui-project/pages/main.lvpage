@@ -1,0 +1,287 @@
+{
+  "kind": "page",
+  "id": "Main",
+  "name": "Main",
+  "file": "pages/main.lvpage",
+  "type": "screen",
+  "width": 480,
+  "height": 480,
+  "bgColor": "#10171D",
+  "children": [
+    {
+      "id": "top_bar",
+      "name": "top_bar",
+      "type": "container",
+      "kind": "widget",
+      "x": 12,
+      "y": 12,
+      "w": 456,
+      "h": 48,
+      "style": {
+        "bgColor": "#182630",
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#3F4E59"
+      },
+      "children": [
+        {
+          "id": "brand",
+          "name": "brand",
+          "type": "label",
+          "kind": "widget",
+          "x": 14,
+          "y": 10,
+          "w": 200,
+          "h": 28,
+          "text": "绿境环控 · 3 号棚",
+          "style": {
+            "textColor": "#F5FAFC",
+            "fontSize": 18,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "online_status",
+          "name": "online_status",
+          "type": "sensor_status",
+          "kind": "widget",
+          "x": 288,
+          "y": 8,
+          "w": 156,
+          "h": 32,
+          "text": "● 在线 3 台",
+          "style": {
+            "backgroundColor": "#22d38a",
+            "textColor": "#071b15",
+            "radius": 6,
+            "fontSize": 14,
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "temp_card",
+      "name": "temp_card",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 12,
+      "y": 72,
+      "w": 144,
+      "h": 96,
+      "text": "棚内温度 24 ℃",
+      "style": {
+        "backgroundColor": "#1C2C36",
+        "textColor": "#42C7EA",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#3F4E59",
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "hum_card",
+      "name": "hum_card",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 168,
+      "y": 72,
+      "w": 144,
+      "h": 96,
+      "text": "空气湿度 68 %",
+      "style": {
+        "backgroundColor": "#1C2C36",
+        "textColor": "#22d38a",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#2f4b48",
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "co2_card",
+      "name": "co2_card",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 324,
+      "y": 72,
+      "w": 144,
+      "h": 96,
+      "text": "CO2 浓度 520 ppm",
+      "style": {
+        "backgroundColor": "#1C2C36",
+        "textColor": "#FFB548",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#4a4127",
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "env_chart",
+      "name": "env_chart",
+      "type": "chart",
+      "kind": "widget",
+      "x": 12,
+      "y": 180,
+      "w": 260,
+      "h": 160,
+      "text": "今日温湿度曲线",
+      "style": {
+        "bgColor": "#182630",
+        "textColor": "#42C7EA",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#3F4E59",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "dev_winch",
+      "name": "dev_winch",
+      "type": "device",
+      "kind": "widget",
+      "x": 284,
+      "y": 180,
+      "w": 90,
+      "h": 96,
+      "style": {
+        "bgColor": "#263B48",
+        "textColor": "#F5FAFC",
+        "radius": 10
+      },
+      "device": "greenhouse_winch",
+      "state": "running",
+      "tips": "按钮命令 ui.device_state(\"dev_winch\",\"starting\"/\"stopping\") 驱动卷帘机；打开/收拢后落 running/stopped",
+      "children": []
+    },
+    {
+      "id": "dev_fan",
+      "name": "dev_fan",
+      "type": "device",
+      "kind": "widget",
+      "x": 378,
+      "y": 180,
+      "w": 90,
+      "h": 96,
+      "style": {
+        "bgColor": "#263B48",
+        "textColor": "#F5FAFC",
+        "radius": 10
+      },
+      "device": "fan",
+      "state": "stopped",
+      "tips": "ui.device_state(\"dev_fan\",\"starting\"/\"stopping\") 控制通风风机",
+      "children": []
+    },
+    {
+      "id": "quick_title",
+      "name": "quick_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 12,
+      "y": 350,
+      "w": 150,
+      "h": 24,
+      "text": "快捷入口",
+      "style": {
+        "textColor": "#92A1AA",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "btn_to_ctrl",
+      "name": "btn_to_ctrl",
+      "type": "button",
+      "kind": "widget",
+      "x": 12,
+      "y": 378,
+      "w": 108,
+      "h": 48,
+      "text": "执行机构",
+      "style": {
+        "backgroundColor": "#42C7EA",
+        "textColor": "#06181f",
+        "radius": 8,
+        "fontSize": 16
+      },
+      "anim": {
+        "target": "Control"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_to_trend",
+      "name": "btn_to_trend",
+      "type": "button",
+      "kind": "widget",
+      "x": 128,
+      "y": 378,
+      "w": 108,
+      "h": 48,
+      "text": "昼夜曲线",
+      "style": {
+        "backgroundColor": "#1f3340",
+        "textColor": "#F5FAFC",
+        "radius": 8,
+        "fontSize": 16
+      },
+      "anim": {
+        "target": "Trend"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_to_alarm",
+      "name": "btn_to_alarm",
+      "type": "button",
+      "kind": "widget",
+      "x": 244,
+      "y": 378,
+      "w": 108,
+      "h": 48,
+      "text": "告警中心",
+      "style": {
+        "backgroundColor": "#3a2a24",
+        "textColor": "#FFB548",
+        "radius": 8,
+        "fontSize": 16
+      },
+      "anim": {
+        "target": "Alarm"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_to_settings",
+      "name": "btn_to_settings",
+      "type": "button",
+      "kind": "widget",
+      "x": 360,
+      "y": 378,
+      "w": 108,
+      "h": 48,
+      "text": "参数设置",
+      "style": {
+        "backgroundColor": "#1f3340",
+        "textColor": "#F5FAFC",
+        "radius": 8,
+        "fontSize": 16
+      },
+      "anim": {
+        "target": "Settings"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": true,
+  "aiGenerated": true
+}

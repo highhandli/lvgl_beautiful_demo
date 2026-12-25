@@ -1,0 +1,392 @@
+{
+  "kind": "page",
+  "id": "CleanMap",
+  "name": "CleanMap",
+  "file": "pages/cleanMap.lvpage",
+  "type": "screen",
+  "width": 480,
+  "height": 480,
+  "bgColor": "#0d1117",
+  "children": [
+    {
+      "id": "btn_map_back",
+      "name": "btn_map_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 12,
+      "w": 72,
+      "h": 40,
+      "text": "◀ 返回",
+      "style": {
+        "bgColor": "#21262d",
+        "textColor": "#e6edf3",
+        "fontSize": 14,
+        "radius": 8,
+        "borderColor": "#30363d",
+        "borderWidth": 1
+      },
+      "children": []
+    },
+    {
+      "id": "map_title",
+      "name": "map_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 100,
+      "y": 16,
+      "w": 200,
+      "h": 28,
+      "text": "清扫地图 · 全屋",
+      "style": {
+        "textColor": "#e6edf3",
+        "fontSize": 20
+      },
+      "children": []
+    },
+    {
+      "id": "map_state",
+      "name": "map_state",
+      "type": "label",
+      "kind": "widget",
+      "x": 300,
+      "y": 18,
+      "w": 164,
+      "h": 26,
+      "text": "● 就绪",
+      "style": {
+        "textColor": "#58a6ff",
+        "fontSize": 15,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "map_panel",
+      "name": "map_panel",
+      "type": "panel",
+      "kind": "widget",
+      "x": 16,
+      "y": 60,
+      "w": 300,
+      "h": 220,
+      "style": {
+        "bgColor": "#161b22",
+        "borderColor": "#30363d",
+        "borderWidth": 1,
+        "radius": 12
+      },
+      "children": [
+        {
+          "id": "map_room_a",
+          "name": "map_room_a",
+          "type": "sensor_status",
+          "kind": "widget",
+          "x": 12,
+          "y": 12,
+          "w": 276,
+          "h": 34,
+          "text": "✓ 客厅 · 已清扫 · 面积 18.4 m²",
+          "style": {
+            "bgColor": "#0d1117",
+            "textColor": "#3fb950",
+            "fontSize": 13,
+            "radius": 6
+          },
+          "children": []
+        },
+        {
+          "id": "map_room_b",
+          "name": "map_room_b",
+          "type": "sensor_status",
+          "kind": "widget",
+          "x": 12,
+          "y": 52,
+          "w": 276,
+          "h": 34,
+          "text": "✓ 卧室 · 已清扫 · 面积 12.8 m²",
+          "style": {
+            "bgColor": "#0d1117",
+            "textColor": "#3fb950",
+            "fontSize": 13,
+            "radius": 6
+          },
+          "children": []
+        },
+        {
+          "id": "map_room_c",
+          "name": "map_room_c",
+          "type": "sensor_status",
+          "kind": "widget",
+          "x": 12,
+          "y": 92,
+          "w": 276,
+          "h": 34,
+          "text": "▶ 书房 · 清扫中 · 面积 8.6 m²",
+          "style": {
+            "bgColor": "#0d1117",
+            "textColor": "#58a6ff",
+            "fontSize": 13,
+            "radius": 6
+          },
+          "children": []
+        },
+        {
+          "id": "map_room_d",
+          "name": "map_room_d",
+          "type": "sensor_status",
+          "kind": "widget",
+          "x": 12,
+          "y": 132,
+          "w": 276,
+          "h": 34,
+          "text": "○ 厨房 · 待清扫 · 面积 6.2 m²",
+          "style": {
+            "bgColor": "#0d1117",
+            "textColor": "#8b949e",
+            "fontSize": 13,
+            "radius": 6
+          },
+          "children": []
+        },
+        {
+          "id": "map_cover_bar",
+          "name": "map_cover_bar",
+          "type": "bar",
+          "kind": "widget",
+          "x": 12,
+          "y": 174,
+          "w": 276,
+          "h": 14,
+          "value": 58.0,
+          "style": {
+            "bgColor": "#0d1117",
+            "textColor": "#58a6ff",
+            "radius": 6
+          },
+          "children": []
+        },
+        {
+          "id": "map_cover_label",
+          "name": "map_cover_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 192,
+          "w": 276,
+          "h": 20,
+          "text": "地图覆盖 58% · 预计剩余 12 分钟",
+          "style": {
+            "textColor": "#8b949e",
+            "fontSize": 12
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "mode_roller",
+      "name": "mode_roller",
+      "type": "roller",
+      "kind": "widget",
+      "x": 328,
+      "y": 60,
+      "w": 136,
+      "h": 120,
+      "options": [
+        "全屋清扫",
+        "定点清扫",
+        "沿边清扫"
+      ],
+      "style": {
+        "bgColor": "#161b22",
+        "textColor": "#e6edf3",
+        "fontSize": 14,
+        "radius": 10,
+        "borderColor": "#30363d",
+        "borderWidth": 1
+      },
+      "children": []
+    },
+    {
+      "id": "mode_label",
+      "name": "mode_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 328,
+      "y": 184,
+      "w": 136,
+      "h": 22,
+      "text": "当前模式 · 全屋清扫",
+      "style": {
+        "textColor": "#8b949e",
+        "fontSize": 12,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "suck_slider",
+      "name": "suck_slider",
+      "type": "slider",
+      "kind": "widget",
+      "x": 328,
+      "y": 216,
+      "w": 136,
+      "h": 20,
+      "value": 70.0,
+      "style": {
+        "bgColor": "#21262d",
+        "textColor": "#58a6ff"
+      },
+      "children": []
+    },
+    {
+      "id": "suck_bar",
+      "name": "suck_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 328,
+      "y": 242,
+      "w": 136,
+      "h": 12,
+      "value": 70.0,
+      "style": {
+        "bgColor": "#21262d",
+        "textColor": "#58a6ff",
+        "radius": 6
+      },
+      "children": []
+    },
+    {
+      "id": "suck_label",
+      "name": "suck_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 328,
+      "y": 258,
+      "w": 136,
+      "h": 20,
+      "text": "吸力档位 70 / 100",
+      "style": {
+        "textColor": "#8b949e",
+        "fontSize": 12,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "map_hint",
+      "name": "map_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 290,
+      "w": 300,
+      "h": 24,
+      "text": "任务尚未开始 · 可点击下方按钮",
+      "style": {
+        "textColor": "#8b949e",
+        "fontSize": 13
+      },
+      "children": []
+    },
+    {
+      "id": "map_alarm",
+      "name": "map_alarm",
+      "type": "sensor_alarm",
+      "kind": "widget",
+      "x": 328,
+      "y": 288,
+      "w": 136,
+      "h": 28,
+      "text": "无异常",
+      "style": {
+        "bgColor": "#0d1117",
+        "textColor": "#3fb950",
+        "fontSize": 13,
+        "radius": 6
+      },
+      "children": []
+    },
+    {
+      "id": "btn_map_start",
+      "name": "btn_map_start",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 328,
+      "w": 212,
+      "h": 56,
+      "text": "▶ 执行清扫任务",
+      "style": {
+        "bgColor": "#238636",
+        "textColor": "#ffffff",
+        "fontSize": 18,
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "btn_map_pause",
+      "name": "btn_map_pause",
+      "type": "button",
+      "kind": "widget",
+      "x": 240,
+      "y": 328,
+      "w": 108,
+      "h": 56,
+      "text": " 暂停",
+      "style": {
+        "bgColor": "#21262d",
+        "textColor": "#d29922",
+        "fontSize": 16,
+        "radius": 10,
+        "borderColor": "#d29922",
+        "borderWidth": 1
+      },
+      "children": []
+    },
+    {
+      "id": "btn_map_nav_dev",
+      "name": "btn_map_nav_dev",
+      "type": "button",
+      "kind": "widget",
+      "x": 360,
+      "y": 328,
+      "w": 104,
+      "h": 56,
+      "text": "控制 ▶",
+      "style": {
+        "bgColor": "#161b22",
+        "textColor": "#58a6ff",
+        "fontSize": 15,
+        "radius": 10,
+        "borderColor": "#30363d",
+        "borderWidth": 1
+      },
+      "children": []
+    },
+    {
+      "id": "map_chart",
+      "name": "map_chart",
+      "type": "sensor_chart",
+      "kind": "widget",
+      "x": 16,
+      "y": 396,
+      "w": 448,
+      "h": 68,
+      "text": "清扫轨迹速度趋势",
+      "style": {
+        "bgColor": "#161b22",
+        "textColor": "#58a6ff",
+        "fontSize": 13,
+        "radius": 10
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

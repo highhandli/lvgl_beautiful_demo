@@ -1,0 +1,205 @@
+{
+  "kind": "page",
+  "id": "Alarm",
+  "name": "Alarm",
+  "file": "pages/alarm.lvpage",
+  "type": "screen",
+  "width": 320,
+  "height": 480,
+  "bgColor": "#000000",
+  "children": [
+    {
+      "id": "alarm_title",
+      "name": "alarm_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 8,
+      "w": 200,
+      "h": 24,
+      "text": "告警记录",
+      "style": {
+        "textColor": "#ff1744",
+        "fontSize": 18,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_count",
+      "name": "alarm_count",
+      "type": "label",
+      "kind": "widget",
+      "x": 190,
+      "y": 8,
+      "w": 120,
+      "h": 24,
+      "text": "2 条待处理",
+      "style": {
+        "textColor": "#a0a0a0",
+        "fontSize": 14,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_banner",
+      "name": "alarm_banner",
+      "type": "sensor_alarm",
+      "kind": "widget",
+      "x": 10,
+      "y": 40,
+      "w": 300,
+      "h": 64,
+      "text": "⚠ 室温异常 · 28.5℃",
+      "style": {
+        "backgroundColor": "#2a1114",
+        "textColor": "#ff1744",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#ff1744",
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_list_title",
+      "name": "alarm_list_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 112,
+      "w": 130,
+      "h": 20,
+      "text": "02 / 告警详情",
+      "style": {
+        "textColor": "#ff1744",
+        "fontSize": 13,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_row1",
+      "name": "alarm_row1",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 10,
+      "y": 136,
+      "w": 300,
+      "h": 44,
+      "text": "⚠ 卧室温度 28.5℃ · 10:42",
+      "style": {
+        "backgroundColor": "#111111",
+        "textColor": "#ff1744",
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#ff1744",
+        "fontSize": 13,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_row2",
+      "name": "alarm_row2",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 10,
+      "y": 186,
+      "w": 300,
+      "h": 44,
+      "text": "● 门磁未闭 · 10:20",
+      "style": {
+        "backgroundColor": "#111111",
+        "textColor": "#ffd600",
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#333333",
+        "fontSize": 13,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_ack_btn",
+      "name": "alarm_ack_btn",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 244,
+      "w": 148,
+      "h": 44,
+      "text": "✓ 确认处理",
+      "style": {
+        "backgroundColor": "#00c853",
+        "textColor": "#000000",
+        "radius": 10,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_mute_btn",
+      "name": "alarm_mute_btn",
+      "type": "button",
+      "kind": "widget",
+      "x": 162,
+      "y": 244,
+      "w": 148,
+      "h": 44,
+      "text": "静音",
+      "style": {
+        "backgroundColor": "#1a1a1a",
+        "textColor": "#a0a0a0",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#333333",
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_hint",
+      "name": "alarm_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 300,
+      "w": 300,
+      "h": 20,
+      "text": "请及时处理 · 前台将收到通知",
+      "style": {
+        "textColor": "#a0a0a0",
+        "fontSize": 12,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_back_alarm",
+      "name": "nav_back_alarm",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 438,
+      "w": 300,
+      "h": 34,
+      "text": "← 返回总览",
+      "style": {
+        "backgroundColor": "#1a1a1a",
+        "textColor": "#a0a0a0",
+        "radius": 8,
+        "fontSize": 14
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

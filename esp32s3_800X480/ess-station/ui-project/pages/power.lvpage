@@ -1,0 +1,320 @@
+{
+  "kind": "page",
+  "id": "Power",
+  "name": "Power",
+  "file": "pages/power.lvpage",
+  "type": "screen",
+  "width": 800,
+  "height": 480,
+  "bgColor": "#0d1117",
+  "children": [
+    {
+      "id": "pow_title",
+      "name": "pow_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 14,
+      "w": 300,
+      "h": 36,
+      "text": "功率调度",
+      "style": {
+        "textColor": "#e6edf3",
+        "fontSize": 24,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "pow_back",
+      "name": "pow_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 690,
+      "y": 14,
+      "w": 90,
+      "h": 36,
+      "text": "← 返回",
+      "style": {
+        "backgroundColor": "#21262d",
+        "textColor": "#8b949e",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "anim": {
+        "target": "Overview"
+      },
+      "children": []
+    },
+    {
+      "id": "pool_card",
+      "name": "pool_card",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 20,
+      "y": 62,
+      "w": 260,
+      "h": 100,
+      "text": "站点功率池 480 kW · 余量 168",
+      "style": {
+        "backgroundColor": "#161b22",
+        "textColor": "#58a6ff",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#30363d",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "current_arc",
+      "name": "current_arc",
+      "type": "meter",
+      "kind": "widget",
+      "x": 300,
+      "y": 62,
+      "w": 120,
+      "h": 100,
+      "value": 312.0,
+      "style": {
+        "textColor": "#3fb950",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "current_val",
+      "name": "current_val",
+      "type": "label",
+      "kind": "widget",
+      "x": 300,
+      "y": 168,
+      "w": 120,
+      "h": 26,
+      "text": "312 A",
+      "style": {
+        "textColor": "#3fb950",
+        "fontSize": 16,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "storage_card",
+      "name": "storage_card",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 440,
+      "y": 62,
+      "w": 340,
+      "h": 100,
+      "text": "储能补偿放电 60 kW · SOC 76 %",
+      "style": {
+        "backgroundColor": "#161b22",
+        "textColor": "#d29922",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#30363d",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "peak_label",
+      "name": "peak_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 180,
+      "w": 200,
+      "h": 26,
+      "text": "峰值限制",
+      "style": {
+        "textColor": "#8b949e",
+        "fontSize": 15,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "peak_slider",
+      "name": "peak_slider",
+      "type": "slider",
+      "kind": "widget",
+      "x": 20,
+      "y": 208,
+      "w": 340,
+      "h": 32,
+      "value": 400.0,
+      "style": {
+        "backgroundColor": "#161b22",
+        "textColor": "#58a6ff",
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#30363d"
+      },
+      "children": []
+    },
+    {
+      "id": "peak_val",
+      "name": "peak_val",
+      "type": "label",
+      "kind": "widget",
+      "x": 372,
+      "y": 208,
+      "w": 64,
+      "h": 32,
+      "text": "400 kW",
+      "style": {
+        "textColor": "#e6edf3",
+        "fontSize": 16,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "offset_label",
+      "name": "offset_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 252,
+      "w": 200,
+      "h": 26,
+      "text": "储能出力",
+      "style": {
+        "textColor": "#8b949e",
+        "fontSize": 15,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "offset_slider",
+      "name": "offset_slider",
+      "type": "slider",
+      "kind": "widget",
+      "x": 20,
+      "y": 280,
+      "w": 340,
+      "h": 32,
+      "value": 60.0,
+      "style": {
+        "backgroundColor": "#161b22",
+        "textColor": "#d29922",
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#30363d"
+      },
+      "children": []
+    },
+    {
+      "id": "offset_val",
+      "name": "offset_val",
+      "type": "label",
+      "kind": "widget",
+      "x": 372,
+      "y": 280,
+      "w": 64,
+      "h": 32,
+      "text": "60 kW",
+      "style": {
+        "textColor": "#e6edf3",
+        "fontSize": 16,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "sched_switch",
+      "name": "sched_switch",
+      "type": "led",
+      "kind": "widget",
+      "x": 20,
+      "y": 330,
+      "w": 60,
+      "h": 32,
+      "checked": true,
+      "style": {
+        "textColor": "#3fb950"
+      },
+      "children": []
+    },
+    {
+      "id": "sched_state",
+      "name": "sched_state",
+      "type": "label",
+      "kind": "widget",
+      "x": 92,
+      "y": 330,
+      "w": 280,
+      "h": 32,
+      "text": "● 自动调度已启用",
+      "style": {
+        "textColor": "#3fb950",
+        "fontSize": 15,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "pool_val",
+      "name": "pool_val",
+      "type": "label",
+      "kind": "widget",
+      "x": 440,
+      "y": 180,
+      "w": 340,
+      "h": 32,
+      "text": "余量 168 kW",
+      "style": {
+        "textColor": "#8b949e",
+        "fontSize": 16,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "apply_btn",
+      "name": "apply_btn",
+      "type": "button",
+      "kind": "widget",
+      "x": 440,
+      "y": 240,
+      "w": 340,
+      "h": 56,
+      "text": "下发调度策略",
+      "style": {
+        "backgroundColor": "#1f6feb",
+        "textColor": "#ffffff",
+        "radius": 10,
+        "fontSize": 18
+      },
+      "children": []
+    },
+    {
+      "id": "pow_hint",
+      "name": "pow_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 372,
+      "w": 760,
+      "h": 44,
+      "text": "调度动作：限制峰值 → 增加储能补偿 → 均分剩余功率至充电终端",
+      "style": {
+        "backgroundColor": "#161b22",
+        "textColor": "#8b949e",
+        "radius": 8,
+        "fontSize": 14,
+        "textAlign": "center",
+        "borderWidth": 1,
+        "borderColor": "#30363d"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

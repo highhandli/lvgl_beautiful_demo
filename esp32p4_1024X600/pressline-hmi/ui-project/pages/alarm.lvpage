@@ -1,0 +1,363 @@
+{
+  "kind": "page",
+  "id": "Alarm",
+  "name": "Alarm",
+  "file": "pages/alarm.lvpage",
+  "type": "screen",
+  "width": 1024,
+  "height": 600,
+  "bgColor": "#0B1418",
+  "children": [
+    {
+      "id": "al_top",
+      "name": "al_top",
+      "type": "container",
+      "kind": "widget",
+      "x": 0,
+      "y": 0,
+      "w": 1024,
+      "h": 52,
+      "style": {
+        "bgColor": "#101E24",
+        "borderWidth": 1,
+        "borderColor": "#1E323B",
+        "radius": 0
+      },
+      "children": [
+        {
+          "id": "al_title",
+          "name": "al_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 14,
+          "w": 320,
+          "h": 26,
+          "text": "◆ 告警中心",
+          "style": {
+            "textColor": "#E6F4F1",
+            "fontSize": 20
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_kpi_pending",
+          "name": "alarm_kpi_pending",
+          "type": "label",
+          "kind": "widget",
+          "x": 380,
+          "y": 16,
+          "w": 200,
+          "h": 22,
+          "text": "未处理 3 条",
+          "style": {
+            "textColor": "#F87171",
+            "fontSize": 15
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_kpi_today",
+          "name": "alarm_kpi_today",
+          "type": "label",
+          "kind": "widget",
+          "x": 600,
+          "y": 16,
+          "w": 200,
+          "h": 22,
+          "text": "今日新增 5 条",
+          "style": {
+            "textColor": "#F59E0B",
+            "fontSize": 15
+          },
+          "children": []
+        },
+        {
+          "id": "btn_back_overview_alarm",
+          "name": "btn_back_overview_alarm",
+          "type": "button",
+          "kind": "widget",
+          "x": 906,
+          "y": 8,
+          "w": 102,
+          "h": 36,
+          "text": "◀ 返回",
+          "style": {
+            "bgColor": "#1B3A44",
+            "textColor": "#BFE3DE",
+            "fontSize": 15,
+            "radius": 8
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "al_filter",
+      "name": "al_filter",
+      "type": "container",
+      "kind": "widget",
+      "x": 16,
+      "y": 64,
+      "w": 992,
+      "h": 64,
+      "style": {
+        "bgColor": "#0E1A20",
+        "borderWidth": 1,
+        "borderColor": "#1E323B",
+        "radius": 10
+      },
+      "children": [
+        {
+          "id": "alarm_filter_dropdown",
+          "name": "alarm_filter_dropdown",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 14,
+          "w": 220,
+          "h": 36,
+          "options": [
+            "全部告警",
+            "仅未处理",
+            "仅故障",
+            "仅警告"
+          ],
+          "style": {
+            "bgColor": "#132830",
+            "textColor": "#BFE3DE",
+            "fontSize": 15,
+            "radius": 8
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_filter_txt",
+          "name": "alarm_filter_txt",
+          "type": "label",
+          "kind": "widget",
+          "x": 252,
+          "y": 20,
+          "w": 300,
+          "h": 24,
+          "text": "当前筛选：全部告警",
+          "style": {
+            "textColor": "#9CB6BD",
+            "fontSize": 15
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_filter_detail",
+          "name": "alarm_filter_detail",
+          "type": "button",
+          "kind": "widget",
+          "x": 840,
+          "y": 14,
+          "w": 136,
+          "h": 36,
+          "text": "查看详情",
+          "style": {
+            "bgColor": "#1B3A44",
+            "textColor": "#BFE3DE",
+            "fontSize": 15,
+            "radius": 8
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "al_list_panel",
+      "name": "al_list_panel",
+      "type": "container",
+      "kind": "widget",
+      "x": 16,
+      "y": 140,
+      "w": 640,
+      "h": 384,
+      "style": {
+        "bgColor": "#0E1A20",
+        "borderWidth": 1,
+        "borderColor": "#1E323B",
+        "radius": 10
+      },
+      "children": [
+        {
+          "id": "al_list_title",
+          "name": "al_list_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 10,
+          "w": 300,
+          "h": 24,
+          "text": "◆ 告警列表",
+          "style": {
+            "textColor": "#BFE3DE",
+            "fontSize": 17
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_row1",
+          "name": "alarm_row1",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 44,
+          "w": 420,
+          "h": 24,
+          "text": "⚠ 主泵出口压力偏高",
+          "style": {
+            "textColor": "#F87171",
+            "fontSize": 15
+          },
+          "children": []
+        },
+        {
+          "id": "btn_alarm_ack1",
+          "name": "btn_alarm_ack1",
+          "type": "button",
+          "kind": "widget",
+          "x": 452,
+          "y": 40,
+          "w": 172,
+          "h": 32,
+          "text": "确认",
+          "style": {
+            "bgColor": "#18A6A3",
+            "textColor": "#FFFFFF",
+            "fontSize": 15,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_row2",
+          "name": "alarm_row2",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 88,
+          "w": 420,
+          "h": 24,
+          "text": "⚠ 电机绕组温度波动",
+          "style": {
+            "textColor": "#F59E0B",
+            "fontSize": 15
+          },
+          "children": []
+        },
+        {
+          "id": "btn_alarm_ack2",
+          "name": "btn_alarm_ack2",
+          "type": "button",
+          "kind": "widget",
+          "x": 452,
+          "y": 84,
+          "w": 172,
+          "h": 32,
+          "text": "确认",
+          "style": {
+            "bgColor": "#18A6A3",
+            "textColor": "#FFFFFF",
+            "fontSize": 15,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_row3",
+          "name": "alarm_row3",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 132,
+          "w": 420,
+          "h": 24,
+          "text": "⚠ 调节阀反馈偏差",
+          "style": {
+            "textColor": "#F59E0B",
+            "fontSize": 15
+          },
+          "children": []
+        },
+        {
+          "id": "btn_alarm_clear",
+          "name": "btn_alarm_clear",
+          "type": "button",
+          "kind": "widget",
+          "x": 452,
+          "y": 128,
+          "w": 172,
+          "h": 32,
+          "text": "长按清除",
+          "style": {
+            "bgColor": "#4A2630",
+            "textColor": "#FCA5A5",
+            "fontSize": 15,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "al_detail_panel",
+      "name": "al_detail_panel",
+      "type": "container",
+      "kind": "widget",
+      "x": 672,
+      "y": 140,
+      "w": 336,
+      "h": 384,
+      "style": {
+        "bgColor": "#0E1A20",
+        "borderWidth": 1,
+        "borderColor": "#1E323B",
+        "radius": 10
+      },
+      "children": [
+        {
+          "id": "al_detail_title",
+          "name": "al_detail_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 10,
+          "w": 300,
+          "h": 24,
+          "text": "◆ 告警详情",
+          "style": {
+            "textColor": "#BFE3DE",
+            "fontSize": 17
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_detail",
+          "name": "alarm_detail",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 44,
+          "w": 304,
+          "h": 300,
+          "text": "告警来源：P-101 主循环泵触发阈值：出口压力 > 6.0 bar建议动作：检查下游阀门开度",
+          "style": {
+            "textColor": "#9CB6BD",
+            "fontSize": 15
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

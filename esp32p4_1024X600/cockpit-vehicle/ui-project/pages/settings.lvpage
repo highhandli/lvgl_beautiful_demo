@@ -1,0 +1,484 @@
+{
+  "kind": "page",
+  "id": "Settings",
+  "name": "Settings",
+  "file": "pages/settings.lvpage",
+  "type": "screen",
+  "width": 1024,
+  "height": 600,
+  "bgColor": "#0f172a",
+  "children": [
+    {
+      "id": "set_top",
+      "name": "set_top",
+      "type": "container",
+      "kind": "widget",
+      "x": 0,
+      "y": 0,
+      "w": 1024,
+      "h": 56,
+      "style": {
+        "bgColor": "#132033",
+        "radius": 0
+      },
+      "children": [
+        {
+          "id": "set_title",
+          "name": "set_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 14,
+          "w": 300,
+          "h": 28,
+          "text": "◆ 座舱设置",
+          "style": {
+            "fontSize": 20,
+            "textColor": "#e0f2fe"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_settings_back",
+          "name": "btn_settings_back",
+          "type": "button",
+          "kind": "widget",
+          "x": 900,
+          "y": 10,
+          "w": 104,
+          "h": 38,
+          "text": "◀ 返回",
+          "style": {
+            "bgColor": "#1e293b",
+            "textColor": "#94a3b8",
+            "fontSize": 15,
+            "radius": 8
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "set_group",
+      "name": "set_group",
+      "type": "container",
+      "kind": "widget",
+      "x": 20,
+      "y": 72,
+      "w": 640,
+      "h": 380,
+      "style": {
+        "bgColor": "#182338",
+        "borderColor": "#2b3b55",
+        "borderWidth": 1,
+        "radius": 14
+      },
+      "children": [
+        {
+          "id": "row1",
+          "name": "row1",
+          "type": "label",
+          "kind": "widget",
+          "x": 24,
+          "y": 16,
+          "w": 200,
+          "h": 24,
+          "text": "屏幕亮度",
+          "style": {
+            "fontSize": 16,
+            "textColor": "#cbd5e1"
+          },
+          "children": []
+        },
+        {
+          "id": "bright_slider",
+          "name": "bright_slider",
+          "type": "bar",
+          "kind": "widget",
+          "x": 240,
+          "y": 18,
+          "w": 200,
+          "h": 20,
+          "value": 70.0,
+          "style": {
+            "textColor": "#38bdf8"
+          },
+          "children": []
+        },
+        {
+          "id": "bright_bar",
+          "name": "bright_bar",
+          "type": "bar",
+          "kind": "widget",
+          "x": 456,
+          "y": 18,
+          "w": 150,
+          "h": 20,
+          "value": 70.0,
+          "style": {
+            "textColor": "#0ea5e9"
+          },
+          "children": []
+        },
+        {
+          "id": "row2",
+          "name": "row2",
+          "type": "label",
+          "kind": "widget",
+          "x": 24,
+          "y": 66,
+          "w": 200,
+          "h": 24,
+          "text": "提示音音量",
+          "style": {
+            "fontSize": 16,
+            "textColor": "#cbd5e1"
+          },
+          "children": []
+        },
+        {
+          "id": "vol_slider",
+          "name": "vol_slider",
+          "type": "bar",
+          "kind": "widget",
+          "x": 240,
+          "y": 68,
+          "w": 200,
+          "h": 20,
+          "value": 45.0,
+          "style": {
+            "textColor": "#38bdf8"
+          },
+          "children": []
+        },
+        {
+          "id": "vol_label",
+          "name": "vol_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 456,
+          "y": 64,
+          "w": 150,
+          "h": 26,
+          "text": "45 %",
+          "style": {
+            "fontSize": 15,
+            "textColor": "#94a3b8"
+          },
+          "children": []
+        },
+        {
+          "id": "row3",
+          "name": "row3",
+          "type": "label",
+          "kind": "widget",
+          "x": 24,
+          "y": 116,
+          "w": 200,
+          "h": 24,
+          "text": "后排送风",
+          "style": {
+            "fontSize": 16,
+            "textColor": "#cbd5e1"
+          },
+          "children": []
+        },
+        {
+          "id": "sw_rear",
+          "name": "sw_rear",
+          "type": "led",
+          "kind": "widget",
+          "x": 240,
+          "y": 112,
+          "w": 60,
+          "h": 32,
+          "checked": true,
+          "children": []
+        },
+        {
+          "id": "rear_state",
+          "name": "rear_state",
+          "type": "label",
+          "kind": "widget",
+          "x": 330,
+          "y": 114,
+          "w": 250,
+          "h": 26,
+          "text": "● 后排送风 · 已开启",
+          "style": {
+            "fontSize": 15,
+            "textColor": "#4ade80"
+          },
+          "children": []
+        },
+        {
+          "id": "row4",
+          "name": "row4",
+          "type": "label",
+          "kind": "widget",
+          "x": 24,
+          "y": 166,
+          "w": 200,
+          "h": 24,
+          "text": "夜间模式",
+          "style": {
+            "fontSize": 16,
+            "textColor": "#cbd5e1"
+          },
+          "children": []
+        },
+        {
+          "id": "sw_night",
+          "name": "sw_night",
+          "type": "led",
+          "kind": "widget",
+          "x": 240,
+          "y": 162,
+          "w": 60,
+          "h": 32,
+          "children": []
+        },
+        {
+          "id": "row5",
+          "name": "row5",
+          "type": "label",
+          "kind": "widget",
+          "x": 24,
+          "y": 216,
+          "w": 200,
+          "h": 24,
+          "text": "单位选择",
+          "style": {
+            "fontSize": 16,
+            "textColor": "#cbd5e1"
+          },
+          "children": []
+        },
+        {
+          "id": "unit_dropdown",
+          "name": "unit_dropdown",
+          "type": "label",
+          "kind": "widget",
+          "x": 240,
+          "y": 210,
+          "w": 180,
+          "h": 38,
+          "options": [
+            "km · 公制",
+            "mile · 英制"
+          ],
+          "children": []
+        },
+        {
+          "id": "save_state",
+          "name": "save_state",
+          "type": "label",
+          "kind": "widget",
+          "x": 24,
+          "y": 268,
+          "w": 580,
+          "h": 26,
+          "text": "修改后请点击保存",
+          "style": {
+            "fontSize": 14,
+            "textColor": "#64748b"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_save_settings",
+          "name": "btn_save_settings",
+          "type": "button",
+          "kind": "widget",
+          "x": 400,
+          "y": 310,
+          "w": 204,
+          "h": 52,
+          "text": "保存设置",
+          "style": {
+            "bgColor": "#0ea5e9",
+            "textColor": "#ffffff",
+            "fontSize": 18,
+            "radius": 12,
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "set_danger",
+      "name": "set_danger",
+      "type": "container",
+      "kind": "widget",
+      "x": 676,
+      "y": 72,
+      "w": 328,
+      "h": 380,
+      "style": {
+        "bgColor": "#1f1520",
+        "borderColor": "#7f1d1d",
+        "borderWidth": 1,
+        "radius": 14
+      },
+      "children": [
+        {
+          "id": "danger_title",
+          "name": "danger_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 16,
+          "w": 280,
+          "h": 24,
+          "text": "⚠ 危险操作区",
+          "style": {
+            "fontSize": 16,
+            "textColor": "#f87171"
+          },
+          "children": []
+        },
+        {
+          "id": "danger_desc",
+          "name": "danger_desc",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 52,
+          "w": 280,
+          "h": 70,
+          "text": "恢复出厂将清除驾驶偏好与能耗记录，无法撤销",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#94a3b8"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_factory",
+          "name": "btn_factory",
+          "type": "button",
+          "kind": "widget",
+          "x": 20,
+          "y": 140,
+          "w": 288,
+          "h": 56,
+          "text": "长按恢复出厂",
+          "style": {
+            "bgColor": "#b91c1c",
+            "textColor": "#ffffff",
+            "fontSize": 18,
+            "radius": 12,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "sys_info",
+          "name": "sys_info",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 220,
+          "w": 288,
+          "h": 60,
+          "text": "系统版本 · v4.2.1 在线设备 6 台 · 信号良好",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#64748b"
+          },
+          "children": []
+        },
+        {
+          "id": "led_sys",
+          "name": "led_sys",
+          "type": "led",
+          "kind": "widget",
+          "x": 20,
+          "y": 300,
+          "w": 24,
+          "h": 24,
+          "checked": true,
+          "children": []
+        },
+        {
+          "id": "led_text",
+          "name": "led_text",
+          "type": "label",
+          "kind": "widget",
+          "x": 56,
+          "y": 300,
+          "w": 240,
+          "h": 26,
+          "text": "座舱系统自检正常",
+          "style": {
+            "fontSize": 14,
+            "textColor": "#4ade80"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "set_btm",
+      "name": "set_btm",
+      "type": "container",
+      "kind": "widget",
+      "x": 20,
+      "y": 476,
+      "w": 984,
+      "h": 100,
+      "style": {
+        "bgColor": "#132033",
+        "radius": 12
+      },
+      "children": [
+        {
+          "id": "btn_set_drive",
+          "name": "btn_set_drive",
+          "type": "button",
+          "kind": "widget",
+          "x": 16,
+          "y": 26,
+          "w": 220,
+          "h": 48,
+          "text": "驾驶",
+          "style": {
+            "bgColor": "#1e3a5f",
+            "textColor": "#e0f2fe",
+            "fontSize": 17,
+            "radius": 10
+          },
+          "anim": {
+            "target": "Drive"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_set_control",
+          "name": "btn_set_control",
+          "type": "button",
+          "kind": "widget",
+          "x": 252,
+          "y": 26,
+          "w": 220,
+          "h": 48,
+          "text": "车辆控制",
+          "style": {
+            "bgColor": "#1e3a5f",
+            "textColor": "#e0f2fe",
+            "fontSize": 17,
+            "radius": 10
+          },
+          "anim": {
+            "target": "Control"
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

@@ -1,0 +1,249 @@
+{
+  "kind": "page",
+  "id": "Trip",
+  "name": "Trip",
+  "file": "pages/trip.lvpage",
+  "type": "screen",
+  "width": 320,
+  "height": 480,
+  "bgColor": "#111a14",
+  "children": [
+    {
+      "id": "trip_head",
+      "name": "trip_head",
+      "type": "label",
+      "kind": "widget",
+      "x": 8,
+      "y": 10,
+      "w": 200,
+      "h": 24,
+      "text": "导航行程",
+      "style": {
+        "textColor": "#e8f0e4",
+        "fontSize": 20
+      },
+      "children": []
+    },
+    {
+      "id": "trip_back",
+      "name": "trip_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 218,
+      "y": 8,
+      "w": 94,
+      "h": 30,
+      "text": "◀ 返回",
+      "style": {
+        "bgColor": "#223026",
+        "textColor": "#9db29a",
+        "fontSize": 13,
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "trip_roller",
+      "name": "trip_roller",
+      "type": "roller",
+      "kind": "widget",
+      "x": 8,
+      "y": 46,
+      "w": 304,
+      "h": 96,
+      "options": [
+        "通勤路线 8 km",
+        "环湖路线 15 km",
+        "山道挑战 24 km"
+      ],
+      "style": {
+        "bgColor": "#1a241d",
+        "textColor": "#a3e635",
+        "fontSize": 15,
+        "radius": 10,
+        "borderColor": "#2c3a2f",
+        "borderWidth": 1
+      },
+      "children": []
+    },
+    {
+      "id": "trip_info",
+      "name": "trip_info",
+      "type": "container",
+      "kind": "widget",
+      "x": 8,
+      "y": 152,
+      "w": 304,
+      "h": 60,
+      "style": {
+        "bgColor": "#1a241d",
+        "radius": 10,
+        "borderColor": "#2c3a2f",
+        "borderWidth": 1
+      },
+      "children": [
+        {
+          "id": "trip_odo",
+          "name": "trip_odo",
+          "type": "label",
+          "kind": "widget",
+          "x": 10,
+          "y": 8,
+          "w": 140,
+          "h": 18,
+          "text": "里程 8 km",
+          "style": {
+            "textColor": "#e8f0e4",
+            "fontSize": 13
+          },
+          "children": []
+        },
+        {
+          "id": "trip_time",
+          "name": "trip_time",
+          "type": "label",
+          "kind": "widget",
+          "x": 10,
+          "y": 32,
+          "w": 140,
+          "h": 18,
+          "text": "时长 24 分钟",
+          "style": {
+            "textColor": "#9db29a",
+            "fontSize": 12
+          },
+          "children": []
+        },
+        {
+          "id": "trip_speed",
+          "name": "trip_speed",
+          "type": "label",
+          "kind": "widget",
+          "x": 180,
+          "y": 8,
+          "w": 114,
+          "h": 18,
+          "text": "建议 22 km/h",
+          "style": {
+            "textColor": "#fbbf24",
+            "fontSize": 13,
+            "textAlign": "right"
+          },
+          "children": []
+        },
+        {
+          "id": "trip_eta",
+          "name": "trip_eta",
+          "type": "label",
+          "kind": "widget",
+          "x": 180,
+          "y": 32,
+          "w": 114,
+          "h": 18,
+          "text": "到达 08:06",
+          "style": {
+            "textColor": "#4ade80",
+            "fontSize": 12,
+            "textAlign": "right"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "trip_chart",
+      "name": "trip_chart",
+      "type": "chart",
+      "kind": "widget",
+      "x": 8,
+      "y": 220,
+      "w": 304,
+      "h": 110,
+      "text": "海拔与坡度",
+      "style": {
+        "bgColor": "#1a241d",
+        "textColor": "#a3e635",
+        "fontSize": 12,
+        "radius": 10,
+        "borderColor": "#2c3a2f",
+        "borderWidth": 1
+      },
+      "children": []
+    },
+    {
+      "id": "trip_card",
+      "name": "trip_card",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 8,
+      "y": 340,
+      "w": 146,
+      "h": 60,
+      "text": "红绿灯 3 处",
+      "style": {
+        "bgColor": "#223026",
+        "textColor": "#fbbf24",
+        "fontSize": 13,
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "trip_card2",
+      "name": "trip_card2",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 166,
+      "y": 340,
+      "w": 146,
+      "h": 60,
+      "text": "爬坡 4%",
+      "style": {
+        "bgColor": "#223026",
+        "textColor": "#a3e635",
+        "fontSize": 13,
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "trip_nav_health",
+      "name": "trip_nav_health",
+      "type": "button",
+      "kind": "widget",
+      "x": 8,
+      "y": 418,
+      "w": 146,
+      "h": 46,
+      "text": "车辆状态 ▶",
+      "style": {
+        "bgColor": "#223026",
+        "textColor": "#fbbf24",
+        "fontSize": 14,
+        "radius": 12
+      },
+      "children": []
+    },
+    {
+      "id": "trip_nav_home",
+      "name": "trip_nav_home",
+      "type": "button",
+      "kind": "widget",
+      "x": 166,
+      "y": 418,
+      "w": 146,
+      "h": 46,
+      "text": "回到主表",
+      "style": {
+        "bgColor": "#223026",
+        "textColor": "#9db29a",
+        "fontSize": 14,
+        "radius": 12
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

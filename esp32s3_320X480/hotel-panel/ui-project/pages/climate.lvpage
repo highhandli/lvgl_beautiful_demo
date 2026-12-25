@@ -1,0 +1,298 @@
+{
+  "kind": "page",
+  "id": "Climate",
+  "name": "Climate",
+  "file": "pages/climate.lvpage",
+  "type": "screen",
+  "width": 320,
+  "height": 480,
+  "bgColor": "#000000",
+  "children": [
+    {
+      "id": "climate_title",
+      "name": "climate_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 8,
+      "w": 200,
+      "h": 24,
+      "text": "温度控制",
+      "style": {
+        "textColor": "#ffffff",
+        "fontSize": 18,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "ac_status",
+      "name": "ac_status",
+      "type": "label",
+      "kind": "widget",
+      "x": 210,
+      "y": 8,
+      "w": 100,
+      "h": 24,
+      "text": "● 运行中",
+      "style": {
+        "textColor": "#00c853",
+        "fontSize": 14,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "temp_set_label2",
+      "name": "temp_set_label2",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 40,
+      "w": 130,
+      "h": 26,
+      "text": "设定 24℃",
+      "style": {
+        "textColor": "#ffffff",
+        "fontSize": 22,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "temp_status",
+      "name": "temp_status",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 68,
+      "w": 130,
+      "h": 20,
+      "text": "● 舒适",
+      "style": {
+        "textColor": "#00c853",
+        "fontSize": 13,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "temp_arc2",
+      "name": "temp_arc2",
+      "type": "meter",
+      "kind": "widget",
+      "x": 10,
+      "y": 94,
+      "w": 130,
+      "h": 130,
+      "value": 24.0,
+      "style": {
+        "textColor": "#00c853",
+        "fontSize": 18
+      },
+      "children": []
+    },
+    {
+      "id": "ac_device",
+      "name": "ac_device",
+      "type": "device",
+      "kind": "widget",
+      "x": 152,
+      "y": 90,
+      "w": 96,
+      "h": 100,
+      "style": {
+        "backgroundColor": "#111111",
+        "borderColor": "#00c853",
+        "borderWidth": 1,
+        "radius": 10
+      },
+      "device": "ahu",
+      "state": "running",
+      "tips": "空调箱设备卡片，启动按钮调 ui.device_state(\"ac_device\",\"running\")",
+      "children": []
+    },
+    {
+      "id": "fan_label",
+      "name": "fan_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 152,
+      "y": 198,
+      "w": 158,
+      "h": 22,
+      "text": "风速 60%",
+      "style": {
+        "textColor": "#ffffff",
+        "fontSize": 14,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "fan_slider",
+      "name": "fan_slider",
+      "type": "slider",
+      "kind": "widget",
+      "x": 152,
+      "y": 222,
+      "w": 158,
+      "h": 20,
+      "value": 60.0,
+      "style": {
+        "backgroundColor": "#333333",
+        "textColor": "#00c853",
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "fan_bar",
+      "name": "fan_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 152,
+      "y": 248,
+      "w": 158,
+      "h": 12,
+      "value": 60.0,
+      "style": {
+        "backgroundColor": "#333333",
+        "textColor": "#00c853",
+        "radius": 6
+      },
+      "children": []
+    },
+    {
+      "id": "temp_slider",
+      "name": "temp_slider",
+      "type": "slider",
+      "kind": "widget",
+      "x": 10,
+      "y": 240,
+      "w": 130,
+      "h": 20,
+      "value": 24.0,
+      "style": {
+        "backgroundColor": "#333333",
+        "textColor": "#00c853",
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "climate_auto_switch",
+      "name": "climate_auto_switch",
+      "type": "switch",
+      "kind": "widget",
+      "x": 210,
+      "y": 278,
+      "w": 100,
+      "h": 30,
+      "checked": true,
+      "style": {
+        "backgroundColor": "#333333",
+        "textColor": "#ffffff",
+        "radius": 15
+      },
+      "children": []
+    },
+    {
+      "id": "climate_auto_hint",
+      "name": "climate_auto_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 280,
+      "w": 190,
+      "h": 26,
+      "text": "自动模式 · 按房态调节",
+      "style": {
+        "textColor": "#a0a0a0",
+        "fontSize": 13,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "ac_start_btn",
+      "name": "ac_start_btn",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 324,
+      "w": 96,
+      "h": 44,
+      "text": "启动",
+      "style": {
+        "backgroundColor": "#00c853",
+        "textColor": "#000000",
+        "radius": 10,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "ac_stop_btn",
+      "name": "ac_stop_btn",
+      "type": "button",
+      "kind": "widget",
+      "x": 112,
+      "y": 324,
+      "w": 96,
+      "h": 44,
+      "text": "停止",
+      "style": {
+        "backgroundColor": "#ff1744",
+        "textColor": "#ffffff",
+        "radius": 10,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "ac_reset_btn",
+      "name": "ac_reset_btn",
+      "type": "button",
+      "kind": "widget",
+      "x": 214,
+      "y": 324,
+      "w": 96,
+      "h": 44,
+      "text": "复位",
+      "style": {
+        "backgroundColor": "#1a1a1a",
+        "textColor": "#ff1744",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#ff1744",
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "nav_back_climate",
+      "name": "nav_back_climate",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 438,
+      "w": 300,
+      "h": 34,
+      "text": "← 返回总览",
+      "style": {
+        "backgroundColor": "#1a1a1a",
+        "textColor": "#a0a0a0",
+        "radius": 8,
+        "fontSize": 14
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

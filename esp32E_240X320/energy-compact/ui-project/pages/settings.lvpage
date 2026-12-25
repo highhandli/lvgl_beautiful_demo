@@ -1,0 +1,230 @@
+{
+  "kind": "page",
+  "id": "Settings",
+  "name": "Settings",
+  "file": "pages/settings.lvpage",
+  "type": "screen",
+  "width": 240,
+  "height": 320,
+  "bgColor": "#F4F5F5",
+  "children": [
+    {
+      "id": "settings_title",
+      "name": "settings_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 8,
+      "w": 150,
+      "h": 26,
+      "text": "告警与设置",
+      "style": {
+        "textColor": "#20282C",
+        "fontSize": 20,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_text",
+      "name": "alarm_text",
+      "type": "sensor_alarm",
+      "kind": "widget",
+      "x": 10,
+      "y": 40,
+      "w": 220,
+      "h": 52,
+      "text": "⚠ 用电超标 · 15:20",
+      "style": {
+        "backgroundColor": "#FCE8E8",
+        "textColor": "#C0392B",
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#C0392B",
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_row",
+      "name": "alarm_row",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 100,
+      "w": 220,
+      "h": 18,
+      "text": "超标告警 · 15:20 · 待处理",
+      "style": {
+        "textColor": "#737D82",
+        "fontSize": 12,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_ack",
+      "name": "alarm_ack",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 124,
+      "w": 104,
+      "h": 34,
+      "text": "确认处理",
+      "style": {
+        "backgroundColor": "#157E91",
+        "textColor": "#FFFFFF",
+        "fontSize": 14,
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_ignore",
+      "name": "alarm_ignore",
+      "type": "button",
+      "kind": "widget",
+      "x": 126,
+      "y": 124,
+      "w": 104,
+      "h": 34,
+      "text": "忽略",
+      "style": {
+        "backgroundColor": "#FFFFFF",
+        "textColor": "#737D82",
+        "borderWidth": 2,
+        "borderColor": "#BEC5C8",
+        "fontSize": 14,
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "sync_switch",
+      "name": "sync_switch",
+      "type": "switch",
+      "kind": "widget",
+      "x": 180,
+      "y": 174,
+      "w": 50,
+      "h": 28,
+      "checked": true,
+      "children": []
+    },
+    {
+      "id": "sync_label",
+      "name": "sync_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 178,
+      "w": 160,
+      "h": 20,
+      "text": "定时同步数据",
+      "style": {
+        "textColor": "#20282C",
+        "fontSize": 14,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "sync_state",
+      "name": "sync_state",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 200,
+      "w": 220,
+      "h": 18,
+      "text": "同步开启 · 每 30 分",
+      "style": {
+        "textColor": "#737D82",
+        "fontSize": 12,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "refresh_btn",
+      "name": "refresh_btn",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 228,
+      "w": 108,
+      "h": 34,
+      "text": "立即刷新",
+      "style": {
+        "backgroundColor": "#FFFFFF",
+        "textColor": "#157E91",
+        "borderWidth": 2,
+        "borderColor": "#157E91",
+        "fontSize": 14,
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "back_settings",
+      "name": "back_settings",
+      "type": "button",
+      "kind": "widget",
+      "x": 126,
+      "y": 228,
+      "w": 104,
+      "h": 34,
+      "text": "◀ 返回",
+      "style": {
+        "backgroundColor": "#FFFFFF",
+        "textColor": "#737D82",
+        "borderWidth": 2,
+        "borderColor": "#BEC5C8",
+        "fontSize": 14,
+        "radius": 8
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    },
+    {
+      "id": "quota_bar",
+      "name": "quota_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 10,
+      "y": 274,
+      "w": 220,
+      "h": 14,
+      "value": 78.0,
+      "style": {
+        "backgroundColor": "#BEC5C8",
+        "radius": 7
+      },
+      "children": []
+    },
+    {
+      "id": "quota_label",
+      "name": "quota_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 292,
+      "w": 220,
+      "h": 18,
+      "text": "本月配额已用 78%",
+      "style": {
+        "textColor": "#737D82",
+        "fontSize": 12,
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

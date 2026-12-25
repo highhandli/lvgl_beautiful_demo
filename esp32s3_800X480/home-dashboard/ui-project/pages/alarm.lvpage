@@ -1,0 +1,384 @@
+{
+  "kind": "page",
+  "id": "Alarm",
+  "name": "Alarm",
+  "file": "pages/alarm.lvpage",
+  "type": "screen",
+  "width": 800,
+  "height": 480,
+  "bgColor": "#20272A",
+  "children": [
+    {
+      "id": "alarm_title",
+      "name": "alarm_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 12,
+      "w": 360,
+      "h": 36,
+      "text": "⚠ 告警与安防",
+      "style": {
+        "textColor": "#EF3E50",
+        "fontSize": 24,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_summary",
+      "name": "alarm_summary",
+      "type": "sensor_alarm",
+      "kind": "widget",
+      "x": 476,
+      "y": 12,
+      "w": 308,
+      "h": 40,
+      "text": "未处理 2 · 今日新增 3",
+      "style": {
+        "bgColor": "#2A1518",
+        "textColor": "#EF3E50",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#EF3E50",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "led_alarm_a",
+      "name": "led_alarm_a",
+      "type": "led",
+      "kind": "widget",
+      "x": 20,
+      "y": 70,
+      "w": 24,
+      "h": 24,
+      "checked": true,
+      "style": {},
+      "children": []
+    },
+    {
+      "id": "alarm_a_label",
+      "name": "alarm_a_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 56,
+      "y": 64,
+      "w": 480,
+      "h": 32,
+      "text": "阳台窗磁异常 · 客厅 · 09:12",
+      "style": {
+        "textColor": "#F8FAF9",
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_a_state",
+      "name": "alarm_a_state",
+      "type": "label",
+      "kind": "widget",
+      "x": 548,
+      "y": 64,
+      "w": 100,
+      "h": 32,
+      "text": "待处理",
+      "style": {
+        "textColor": "#EF3E50",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "btn_alarm_ack",
+      "name": "btn_alarm_ack",
+      "type": "button",
+      "kind": "widget",
+      "x": 652,
+      "y": 56,
+      "w": 132,
+      "h": 44,
+      "text": "✓ 处理",
+      "style": {
+        "bgColor": "#7BE38C",
+        "textColor": "#141A1C",
+        "radius": 4,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "led_alarm_b",
+      "name": "led_alarm_b",
+      "type": "led",
+      "kind": "widget",
+      "x": 20,
+      "y": 126,
+      "w": 24,
+      "h": 24,
+      "checked": true,
+      "style": {},
+      "children": []
+    },
+    {
+      "id": "alarm_b_label",
+      "name": "alarm_b_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 56,
+      "y": 120,
+      "w": 480,
+      "h": 32,
+      "text": "卧室湿度超阈值 68% · 卧室 · 08:40",
+      "style": {
+        "textColor": "#F8FAF9",
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_b_state",
+      "name": "alarm_b_state",
+      "type": "label",
+      "kind": "widget",
+      "x": 548,
+      "y": 120,
+      "w": 100,
+      "h": 32,
+      "text": "待处理",
+      "style": {
+        "textColor": "#EF3E50",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "btn_alarm_b_ack",
+      "name": "btn_alarm_b_ack",
+      "type": "button",
+      "kind": "widget",
+      "x": 652,
+      "y": 112,
+      "w": 132,
+      "h": 44,
+      "text": "✓ 处理",
+      "style": {
+        "bgColor": "#7BE38C",
+        "textColor": "#141A1C",
+        "radius": 4,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "bar_alarm_rate",
+      "name": "bar_alarm_rate",
+      "type": "bar",
+      "kind": "widget",
+      "x": 16,
+      "y": 184,
+      "w": 392,
+      "h": 18,
+      "value": 35.0,
+      "style": {
+        "bgColor": "#3B4448",
+        "textColor": "#EF3E50"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_rate_label",
+      "name": "alarm_rate_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 208,
+      "w": 392,
+      "h": 24,
+      "text": "本周报警处理率 35%",
+      "style": {
+        "textColor": "#AAB4B7",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "switch_alert_push",
+      "name": "switch_alert_push",
+      "type": "switch",
+      "kind": "widget",
+      "x": 460,
+      "y": 184,
+      "w": 56,
+      "h": 30,
+      "text": "告警推送",
+      "checked": true,
+      "style": {
+        "textColor": "#F8FAF9",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "push_label",
+      "name": "push_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 532,
+      "y": 184,
+      "w": 252,
+      "h": 30,
+      "text": "告警推送 · 已开启",
+      "style": {
+        "textColor": "#AAB4B7",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "btn_alarm_mute",
+      "name": "btn_alarm_mute",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 252,
+      "w": 190,
+      "h": 52,
+      "text": "静音告警",
+      "style": {
+        "bgColor": "#3B4448",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 17
+      },
+      "children": []
+    },
+    {
+      "id": "btn_alarm_clear",
+      "name": "btn_alarm_clear",
+      "type": "button",
+      "kind": "widget",
+      "x": 218,
+      "y": 252,
+      "w": 190,
+      "h": 52,
+      "text": "长按清除记录",
+      "style": {
+        "bgColor": "#EF3E50",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 17
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_note",
+      "name": "alarm_note",
+      "type": "label",
+      "kind": "widget",
+      "x": 420,
+      "y": 252,
+      "w": 364,
+      "h": 52,
+      "text": "⚠ 高危操作：清除后不可恢复",
+      "style": {
+        "bgColor": "#141A1C",
+        "textColor": "#EF3E50",
+        "fontSize": 14,
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#EF3E50",
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_home",
+      "name": "alarm_home",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 414,
+      "w": 146,
+      "h": 52,
+      "text": "总览",
+      "style": {
+        "bgColor": "#FFCA3A",
+        "textColor": "#141A1C",
+        "radius": 4,
+        "fontSize": 17
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_rooms",
+      "name": "alarm_rooms",
+      "type": "button",
+      "kind": "widget",
+      "x": 170,
+      "y": 414,
+      "w": 146,
+      "h": 52,
+      "text": "房间控制",
+      "style": {
+        "bgColor": "#3B4448",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 17
+      },
+      "anim": {
+        "target": "Rooms"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_scene",
+      "name": "alarm_scene",
+      "type": "button",
+      "kind": "widget",
+      "x": 324,
+      "y": 414,
+      "w": 146,
+      "h": 52,
+      "text": "情景",
+      "style": {
+        "bgColor": "#3B4448",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 17
+      },
+      "anim": {
+        "target": "Scene"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_settings",
+      "name": "alarm_settings",
+      "type": "button",
+      "kind": "widget",
+      "x": 478,
+      "y": 414,
+      "w": 146,
+      "h": 52,
+      "text": "设置",
+      "style": {
+        "bgColor": "#3B4448",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 17
+      },
+      "anim": {
+        "target": "Settings"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

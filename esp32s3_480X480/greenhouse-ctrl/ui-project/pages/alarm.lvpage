@@ -1,0 +1,286 @@
+{
+  "kind": "page",
+  "id": "Alarm",
+  "name": "Alarm",
+  "file": "pages/alarm.lvpage",
+  "type": "screen",
+  "width": 480,
+  "height": 480,
+  "bgColor": "#10171D",
+  "children": [
+    {
+      "id": "alarm_header",
+      "name": "alarm_header",
+      "type": "label",
+      "kind": "widget",
+      "x": 12,
+      "y": 10,
+      "w": 240,
+      "h": 30,
+      "text": "◀ 告警中心",
+      "style": {
+        "textColor": "#FFB548",
+        "fontSize": 18
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_back",
+      "name": "alarm_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 396,
+      "y": 8,
+      "w": 72,
+      "h": 32,
+      "text": "返回",
+      "style": {
+        "backgroundColor": "#1f3340",
+        "textColor": "#F5FAFC",
+        "radius": 6,
+        "fontSize": 14
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_kpi_handle",
+      "name": "alarm_kpi_handle",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 12,
+      "y": 48,
+      "w": 140,
+      "h": 36,
+      "text": "未处理 2 项",
+      "style": {
+        "backgroundColor": "#3a2a24",
+        "textColor": "#FFB548",
+        "radius": 6,
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_kpi_today",
+      "name": "alarm_kpi_today",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 164,
+      "y": 48,
+      "w": 140,
+      "h": 36,
+      "text": "今日新增 5 条",
+      "style": {
+        "backgroundColor": "#1C2C36",
+        "textColor": "#92A1AA",
+        "radius": 6,
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_kpi_done",
+      "name": "alarm_kpi_done",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 316,
+      "y": 48,
+      "w": 152,
+      "h": 36,
+      "text": "已恢复 3 条",
+      "style": {
+        "backgroundColor": "#1c3a2e",
+        "textColor": "#22d38a",
+        "radius": 6,
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_led_1",
+      "name": "alarm_led_1",
+      "type": "led",
+      "kind": "widget",
+      "x": 20,
+      "y": 104,
+      "w": 20,
+      "h": 20,
+      "checked": true,
+      "style": {
+        "backgroundColor": "#FF5964"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_row_1",
+      "name": "alarm_row_1",
+      "type": "label",
+      "kind": "widget",
+      "x": 48,
+      "y": 100,
+      "w": 420,
+      "h": 28,
+      "text": "⚠ 高温告警 · 3 号棚 12:40",
+      "style": {
+        "textColor": "#FF5964",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_led_2",
+      "name": "alarm_led_2",
+      "type": "led",
+      "kind": "widget",
+      "x": 20,
+      "y": 146,
+      "w": 20,
+      "h": 20,
+      "checked": true,
+      "style": {
+        "backgroundColor": "#FFB548"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_row_2",
+      "name": "alarm_row_2",
+      "type": "label",
+      "kind": "widget",
+      "x": 48,
+      "y": 142,
+      "w": 420,
+      "h": 28,
+      "text": "⚠ 湿度偏低 · 2 号棚 11:15",
+      "style": {
+        "textColor": "#FFB548",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_led_3",
+      "name": "alarm_led_3",
+      "type": "led",
+      "kind": "widget",
+      "x": 20,
+      "y": 188,
+      "w": 20,
+      "h": 20,
+      "style": {
+        "backgroundColor": "#3F4E59"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_row_3",
+      "name": "alarm_row_3",
+      "type": "label",
+      "kind": "widget",
+      "x": 48,
+      "y": 184,
+      "w": 420,
+      "h": 28,
+      "text": "✓ 风机过载 已恢复 · 10:02",
+      "style": {
+        "textColor": "#92A1AA",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "btn_alarm_confirm",
+      "name": "btn_alarm_confirm",
+      "type": "button",
+      "kind": "widget",
+      "x": 12,
+      "y": 230,
+      "w": 180,
+      "h": 46,
+      "text": "确认处理",
+      "style": {
+        "backgroundColor": "#22d38a",
+        "textColor": "#071b15",
+        "radius": 8,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "btn_alarm_mute",
+      "name": "btn_alarm_mute",
+      "type": "button",
+      "kind": "widget",
+      "x": 208,
+      "y": 230,
+      "w": 120,
+      "h": 46,
+      "text": "静音警报",
+      "style": {
+        "backgroundColor": "#1f3340",
+        "textColor": "#F5FAFC",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_mute_label",
+      "name": "alarm_mute_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 340,
+      "y": 238,
+      "w": 130,
+      "h": 28,
+      "style": {
+        "textColor": "#92A1AA",
+        "fontSize": 13
+      },
+      "children": []
+    },
+    {
+      "id": "btn_clear_alarm",
+      "name": "btn_clear_alarm",
+      "type": "button",
+      "kind": "widget",
+      "x": 12,
+      "y": 292,
+      "w": 456,
+      "h": 46,
+      "text": "长按清除全部告警",
+      "style": {
+        "backgroundColor": "#5a2530",
+        "textColor": "#FF5964",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_footer",
+      "name": "alarm_footer",
+      "type": "label",
+      "kind": "widget",
+      "x": 12,
+      "y": 350,
+      "w": 456,
+      "h": 22,
+      "text": "告警阈值可在参数设置中调整",
+      "style": {
+        "textColor": "#92A1AA",
+        "fontSize": 13
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

@@ -1,0 +1,600 @@
+{
+  "kind": "page",
+  "id": "Rooms",
+  "name": "Rooms",
+  "file": "pages/rooms.lvpage",
+  "type": "screen",
+  "width": 800,
+  "height": 480,
+  "bgColor": "#20272A",
+  "children": [
+    {
+      "id": "rooms_title",
+      "name": "rooms_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 12,
+      "w": 360,
+      "h": 36,
+      "text": "◀ 房间设备控制",
+      "style": {
+        "textColor": "#F8FAF9",
+        "fontSize": 24,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "rooms_pill",
+      "name": "rooms_pill",
+      "type": "label",
+      "kind": "widget",
+      "x": 560,
+      "y": 14,
+      "w": 224,
+      "h": 32,
+      "text": "客厅 · 6 台设备",
+      "style": {
+        "bgColor": "#141A1C",
+        "textColor": "#FFCA3A",
+        "fontSize": 15,
+        "radius": 3,
+        "borderWidth": 1,
+        "borderColor": "#576166",
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "card_living_light",
+      "name": "card_living_light",
+      "type": "container",
+      "kind": "widget",
+      "x": 16,
+      "y": 60,
+      "w": 250,
+      "h": 180,
+      "style": {
+        "bgColor": "#141A1C",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166"
+      },
+      "children": [
+        {
+          "id": "living_light_icon",
+          "name": "living_light_icon",
+          "type": "image",
+          "kind": "widget",
+          "x": 16,
+          "y": 16,
+          "w": 48,
+          "h": 48,
+          "src": "assets/images/icon_device_light.png",
+          "children": []
+        },
+        {
+          "id": "living_light_label",
+          "name": "living_light_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 76,
+          "y": 24,
+          "w": 164,
+          "h": 32,
+          "text": "● 客厅主灯 · 开",
+          "style": {
+            "textColor": "#FFCA3A",
+            "fontSize": 17
+          },
+          "children": []
+        },
+        {
+          "id": "btn_living_light",
+          "name": "btn_living_light",
+          "type": "button",
+          "kind": "widget",
+          "x": 16,
+          "y": 70,
+          "w": 164,
+          "h": 32,
+          "text": "切换客厅主灯",
+          "style": {
+            "bgColor": "#3B4448",
+            "textColor": "#F8FAF9",
+            "radius": 4,
+            "fontSize": 14,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "slider_living_dim",
+          "name": "slider_living_dim",
+          "type": "bar",
+          "kind": "widget",
+          "x": 16,
+          "y": 120,
+          "w": 218,
+          "h": 20,
+          "value": 70.0,
+          "style": {
+            "bgColor": "#3B4448",
+            "textColor": "#FFCA3A"
+          },
+          "children": []
+        },
+        {
+          "id": "living_dim_label",
+          "name": "living_dim_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 146,
+          "w": 130,
+          "h": 24,
+          "text": "客厅亮度 70 %",
+          "style": {
+            "textColor": "#AAB4B7",
+            "fontSize": 14
+          },
+          "children": []
+        },
+        {
+          "id": "bar_living_dim",
+          "name": "bar_living_dim",
+          "type": "bar",
+          "kind": "widget",
+          "x": 16,
+          "y": 166,
+          "w": 218,
+          "h": 10,
+          "value": 70.0,
+          "style": {
+            "bgColor": "#3B4448",
+            "textColor": "#FFCA3A"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "card_bed_light",
+      "name": "card_bed_light",
+      "type": "container",
+      "kind": "widget",
+      "x": 278,
+      "y": 60,
+      "w": 250,
+      "h": 180,
+      "style": {
+        "bgColor": "#141A1C",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166"
+      },
+      "children": [
+        {
+          "id": "bed_light_icon",
+          "name": "bed_light_icon",
+          "type": "image",
+          "kind": "widget",
+          "x": 16,
+          "y": 16,
+          "w": 48,
+          "h": 48,
+          "src": "assets/images/icon_device_light.png",
+          "children": []
+        },
+        {
+          "id": "bed_light_label",
+          "name": "bed_light_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 76,
+          "y": 24,
+          "w": 164,
+          "h": 32,
+          "text": "○ 卧室灯带 · 关",
+          "style": {
+            "textColor": "#AAB4B7",
+            "fontSize": 17
+          },
+          "children": []
+        },
+        {
+          "id": "btn_bed_light",
+          "name": "btn_bed_light",
+          "type": "button",
+          "kind": "widget",
+          "x": 16,
+          "y": 96,
+          "w": 218,
+          "h": 52,
+          "text": "切换卧室灯带",
+          "style": {
+            "bgColor": "#3B4448",
+            "textColor": "#F8FAF9",
+            "radius": 4,
+            "fontSize": 17,
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "card_curtain",
+      "name": "card_curtain",
+      "type": "container",
+      "kind": "widget",
+      "x": 540,
+      "y": 60,
+      "w": 244,
+      "h": 180,
+      "style": {
+        "bgColor": "#141A1C",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166"
+      },
+      "children": [
+        {
+          "id": "curtain_dev",
+          "name": "curtain_dev",
+          "type": "device",
+          "kind": "widget",
+          "x": 16,
+          "y": 12,
+          "w": 96,
+          "h": 100,
+          "style": {},
+          "device": "shade_curtain",
+          "state": "stopped",
+          "tips": "窗帘开合由下方按钮发命令：open/close/reset",
+          "children": []
+        },
+        {
+          "id": "curtain_label",
+          "name": "curtain_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 120,
+          "y": 24,
+          "w": 112,
+          "h": 60,
+          "text": "窗帘状态 · 待机",
+          "style": {
+            "textColor": "#AAB4B7",
+            "fontSize": 14
+          },
+          "children": []
+        },
+        {
+          "id": "btn_curtain_open",
+          "name": "btn_curtain_open",
+          "type": "button",
+          "kind": "widget",
+          "x": 16,
+          "y": 124,
+          "w": 68,
+          "h": 44,
+          "text": "开启",
+          "style": {
+            "bgColor": "#FFCA3A",
+            "textColor": "#141A1C",
+            "radius": 4,
+            "fontSize": 16,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_curtain_close",
+          "name": "btn_curtain_close",
+          "type": "button",
+          "kind": "widget",
+          "x": 90,
+          "y": 124,
+          "w": 68,
+          "h": 44,
+          "text": "闭合",
+          "style": {
+            "bgColor": "#3B4448",
+            "textColor": "#F8FAF9",
+            "radius": 4,
+            "fontSize": 16,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_curtain_reset",
+          "name": "btn_curtain_reset",
+          "type": "button",
+          "kind": "widget",
+          "x": 164,
+          "y": 124,
+          "w": 68,
+          "h": 44,
+          "text": "复位",
+          "style": {
+            "bgColor": "#EF3E50",
+            "textColor": "#F8FAF9",
+            "radius": 4,
+            "fontSize": 16,
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "card_ac",
+      "name": "card_ac",
+      "type": "container",
+      "kind": "widget",
+      "x": 16,
+      "y": 254,
+      "w": 512,
+      "h": 148,
+      "style": {
+        "bgColor": "#141A1C",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166"
+      },
+      "children": [
+        {
+          "id": "ac_dev",
+          "name": "ac_dev",
+          "type": "device",
+          "kind": "widget",
+          "x": 16,
+          "y": 20,
+          "w": 96,
+          "h": 100,
+          "style": {},
+          "device": "hvac",
+          "state": "stopped",
+          "tips": "空调启停由右侧启动/停止/复位按钮发命令 start/stop/reset",
+          "children": []
+        },
+        {
+          "id": "ac_label",
+          "name": "ac_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 124,
+          "y": 18,
+          "w": 200,
+          "h": 32,
+          "text": "客厅空调 · 待机",
+          "style": {
+            "textColor": "#FFCA3A",
+            "fontSize": 17
+          },
+          "children": []
+        },
+        {
+          "id": "slider_ac_temp",
+          "name": "slider_ac_temp",
+          "type": "bar",
+          "kind": "widget",
+          "x": 124,
+          "y": 58,
+          "w": 200,
+          "h": 20,
+          "value": 24.0,
+          "style": {
+            "bgColor": "#3B4448",
+            "textColor": "#FFCA3A"
+          },
+          "children": []
+        },
+        {
+          "id": "ac_temp_label",
+          "name": "ac_temp_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 124,
+          "y": 86,
+          "w": 200,
+          "h": 24,
+          "text": "设定温度 24 ℃",
+          "style": {
+            "textColor": "#AAB4B7",
+            "fontSize": 14
+          },
+          "children": []
+        },
+        {
+          "id": "btn_ac_start",
+          "name": "btn_ac_start",
+          "type": "button",
+          "kind": "widget",
+          "x": 340,
+          "y": 16,
+          "w": 72,
+          "h": 44,
+          "text": "启动",
+          "style": {
+            "bgColor": "#7BE38C",
+            "textColor": "#141A1C",
+            "radius": 4,
+            "fontSize": 16,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_ac_stop",
+          "name": "btn_ac_stop",
+          "type": "button",
+          "kind": "widget",
+          "x": 420,
+          "y": 16,
+          "w": 72,
+          "h": 44,
+          "text": "停止",
+          "style": {
+            "bgColor": "#3B4448",
+            "textColor": "#F8FAF9",
+            "radius": 4,
+            "fontSize": 16,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_ac_reset",
+          "name": "btn_ac_reset",
+          "type": "button",
+          "kind": "widget",
+          "x": 340,
+          "y": 72,
+          "w": 72,
+          "h": 44,
+          "text": "复位",
+          "style": {
+            "bgColor": "#EF3E50",
+            "textColor": "#F8FAF9",
+            "radius": 4,
+            "fontSize": 16,
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "card_gauge",
+      "name": "card_gauge",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 540,
+      "y": 254,
+      "w": 244,
+      "h": 148,
+      "text": "卧室湿度 52 %",
+      "style": {
+        "bgColor": "#141A1C",
+        "textColor": "#7BE38C",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166",
+        "fontSize": 17
+      },
+      "children": []
+    },
+    {
+      "id": "rooms_back",
+      "name": "rooms_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 414,
+      "w": 146,
+      "h": 52,
+      "text": "◀ 返回总览",
+      "style": {
+        "bgColor": "#3B4448",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 17
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    },
+    {
+      "id": "rooms_home",
+      "name": "rooms_home",
+      "type": "button",
+      "kind": "widget",
+      "x": 170,
+      "y": 414,
+      "w": 146,
+      "h": 52,
+      "text": "总览",
+      "style": {
+        "bgColor": "#FFCA3A",
+        "textColor": "#141A1C",
+        "radius": 4,
+        "fontSize": 17
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    },
+    {
+      "id": "rooms_scene",
+      "name": "rooms_scene",
+      "type": "button",
+      "kind": "widget",
+      "x": 324,
+      "y": 414,
+      "w": 146,
+      "h": 52,
+      "text": "情景",
+      "style": {
+        "bgColor": "#3B4448",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 17
+      },
+      "anim": {
+        "target": "Scene"
+      },
+      "children": []
+    },
+    {
+      "id": "rooms_alarm",
+      "name": "rooms_alarm",
+      "type": "button",
+      "kind": "widget",
+      "x": 478,
+      "y": 414,
+      "w": 146,
+      "h": 52,
+      "text": "告警",
+      "style": {
+        "bgColor": "#3B4448",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 17
+      },
+      "anim": {
+        "target": "Alarm"
+      },
+      "children": []
+    },
+    {
+      "id": "rooms_settings",
+      "name": "rooms_settings",
+      "type": "button",
+      "kind": "widget",
+      "x": 632,
+      "y": 414,
+      "w": 152,
+      "h": 52,
+      "text": "设置",
+      "style": {
+        "bgColor": "#3B4448",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 17
+      },
+      "anim": {
+        "target": "Settings"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

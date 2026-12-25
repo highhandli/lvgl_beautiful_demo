@@ -1,0 +1,378 @@
+{
+  "kind": "page",
+  "id": "Dispatch",
+  "name": "Dispatch",
+  "file": "pages/dispatch.lvpage",
+  "type": "screen",
+  "width": 320,
+  "height": 480,
+  "bgColor": "#f7f7f5",
+  "children": [
+    {
+      "id": "disp_title",
+      "name": "disp_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 12,
+      "w": 220,
+      "h": 24,
+      "text": "功率调度 · 峰值控制",
+      "style": {
+        "textColor": "#18181b",
+        "fontSize": 17,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_back_home2",
+      "name": "btn_back_home2",
+      "type": "button",
+      "kind": "widget",
+      "x": 248,
+      "y": 10,
+      "w": 62,
+      "h": 28,
+      "text": "◀ 返回",
+      "style": {
+        "bgColor": "#ffffff",
+        "textColor": "#71717a",
+        "fontSize": 13,
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#e4e4e7"
+      },
+      "children": []
+    },
+    {
+      "id": "disp_card",
+      "name": "disp_card",
+      "type": "container",
+      "kind": "widget",
+      "x": 10,
+      "y": 48,
+      "w": 300,
+      "h": 148,
+      "style": {
+        "bgColor": "#ffffff",
+        "radius": 12,
+        "borderWidth": 1,
+        "borderColor": "#e4e4e7"
+      },
+      "children": [
+        {
+          "id": "dispatch_arc",
+          "name": "dispatch_arc",
+          "type": "meter",
+          "kind": "widget",
+          "x": 14,
+          "y": 14,
+          "w": 104,
+          "h": 104,
+          "value": 60.0,
+          "style": {
+            "textColor": "#2563eb",
+            "fontSize": 13
+          },
+          "children": []
+        },
+        {
+          "id": "dispatch_val",
+          "name": "dispatch_val",
+          "type": "label",
+          "kind": "widget",
+          "x": 130,
+          "y": 18,
+          "w": 156,
+          "h": 22,
+          "text": "峰值限值 60 kW",
+          "style": {
+            "textColor": "#18181b",
+            "fontSize": 16,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "dispatch_slider",
+          "name": "dispatch_slider",
+          "type": "bar",
+          "kind": "widget",
+          "x": 130,
+          "y": 52,
+          "w": 156,
+          "h": 20,
+          "value": 60.0,
+          "style": {
+            "bgColor": "#e4e4e7",
+            "textColor": "#2563eb"
+          },
+          "children": []
+        },
+        {
+          "id": "dispatch_state",
+          "name": "dispatch_state",
+          "type": "label",
+          "kind": "widget",
+          "x": 130,
+          "y": 82,
+          "w": 156,
+          "h": 16,
+          "text": "○ 策略待下发",
+          "style": {
+            "textColor": "#71717a",
+            "fontSize": 12,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_apply_dispatch",
+          "name": "btn_apply_dispatch",
+          "type": "button",
+          "kind": "widget",
+          "x": 130,
+          "y": 106,
+          "w": 156,
+          "h": 34,
+          "text": "下发调度策略",
+          "style": {
+            "bgColor": "#2563eb",
+            "textColor": "#ffffff",
+            "fontSize": 14,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "boost_card",
+      "name": "boost_card",
+      "type": "container",
+      "kind": "widget",
+      "x": 10,
+      "y": 206,
+      "w": 300,
+      "h": 72,
+      "style": {
+        "bgColor": "#ffffff",
+        "radius": 12,
+        "borderWidth": 1,
+        "borderColor": "#e4e4e7"
+      },
+      "children": [
+        {
+          "id": "boost_label",
+          "name": "boost_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 10,
+          "w": 140,
+          "h": 18,
+          "text": "储能补偿投入",
+          "style": {
+            "textColor": "#18181b",
+            "fontSize": 14,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "boost_state",
+          "name": "boost_state",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 38,
+          "w": 160,
+          "h": 16,
+          "text": "○ 储能补偿待机",
+          "style": {
+            "textColor": "#71717a",
+            "fontSize": 12,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "storage_boost",
+          "name": "storage_boost",
+          "type": "led",
+          "kind": "widget",
+          "x": 222,
+          "y": 20,
+          "w": 56,
+          "h": 30,
+          "text": "储能补偿",
+          "style": {
+            "bgColor": "#e4e4e7",
+            "textColor": "#2563eb"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "zone_card",
+      "name": "zone_card",
+      "type": "container",
+      "kind": "widget",
+      "x": 10,
+      "y": 288,
+      "w": 300,
+      "h": 128,
+      "style": {
+        "bgColor": "#ffffff",
+        "radius": 12,
+        "borderWidth": 1,
+        "borderColor": "#e4e4e7"
+      },
+      "children": [
+        {
+          "id": "zone_title",
+          "name": "zone_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 8,
+          "w": 200,
+          "h": 16,
+          "text": "区域功率分配",
+          "style": {
+            "textColor": "#71717a",
+            "fontSize": 12,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "zone_a_label",
+          "name": "zone_a_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 34,
+          "w": 70,
+          "h": 16,
+          "text": "超充区",
+          "style": {
+            "textColor": "#18181b",
+            "fontSize": 13,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "zone_a_bar",
+          "name": "zone_a_bar",
+          "type": "bar",
+          "kind": "widget",
+          "x": 88,
+          "y": 36,
+          "w": 196,
+          "h": 16,
+          "value": 78.0,
+          "style": {
+            "bgColor": "#e4e4e7",
+            "textColor": "#2563eb"
+          },
+          "children": []
+        },
+        {
+          "id": "zone_b_label",
+          "name": "zone_b_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 62,
+          "w": 70,
+          "h": 16,
+          "text": "快充区",
+          "style": {
+            "textColor": "#18181b",
+            "fontSize": 13,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "zone_b_bar",
+          "name": "zone_b_bar",
+          "type": "bar",
+          "kind": "widget",
+          "x": 88,
+          "y": 64,
+          "w": 196,
+          "h": 16,
+          "value": 46.0,
+          "style": {
+            "bgColor": "#e4e4e7",
+            "textColor": "#18181b"
+          },
+          "children": []
+        },
+        {
+          "id": "zone_c_label",
+          "name": "zone_c_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 90,
+          "w": 70,
+          "h": 16,
+          "text": "储能区",
+          "style": {
+            "textColor": "#18181b",
+            "fontSize": 13,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "zone_c_bar",
+          "name": "zone_c_bar",
+          "type": "bar",
+          "kind": "widget",
+          "x": 88,
+          "y": 92,
+          "w": 196,
+          "h": 16,
+          "value": 30.0,
+          "style": {
+            "bgColor": "#e4e4e7",
+            "textColor": "#f59e0b"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "btn_back_disp",
+      "name": "btn_back_disp",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 432,
+      "w": 300,
+      "h": 38,
+      "text": "◀ 返回总览",
+      "style": {
+        "bgColor": "#18181b",
+        "textColor": "#ffffff",
+        "fontSize": 15,
+        "radius": 8
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

@@ -1,0 +1,289 @@
+{
+  "kind": "page",
+  "id": "Alarm",
+  "name": "Alarm",
+  "file": "pages/alarm.lvpage",
+  "type": "screen",
+  "width": 800,
+  "height": 480,
+  "bgColor": "#20272A",
+  "children": [
+    {
+      "id": "alm_header",
+      "name": "alm_header",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 12,
+      "w": 300,
+      "h": 36,
+      "text": "告警中心 · 病区事件",
+      "style": {
+        "textColor": "#F8FAF9",
+        "fontSize": 22
+      },
+      "children": []
+    },
+    {
+      "id": "alm_btn_back",
+      "name": "alm_btn_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 600,
+      "y": 12,
+      "w": 180,
+      "h": 36,
+      "text": "← 返回总览",
+      "style": {
+        "backgroundColor": "#2A3438",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 15
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    },
+    {
+      "id": "alm_kpi",
+      "name": "alm_kpi",
+      "type": "sensor_alarm",
+      "kind": "widget",
+      "x": 20,
+      "y": 58,
+      "w": 360,
+      "h": 60,
+      "text": "未处理 2 条 · 今日新增 6",
+      "style": {
+        "backgroundColor": "#3A1A20",
+        "textColor": "#EF3E50",
+        "radius": 4,
+        "borderWidth": 2,
+        "borderColor": "#EF3E50",
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "alm_level",
+      "name": "alm_level",
+      "type": "dropdown",
+      "kind": "widget",
+      "x": 400,
+      "y": 58,
+      "w": 180,
+      "h": 44,
+      "text": "级别筛选",
+      "options": [
+        "全部级别",
+        "危急",
+        "警告",
+        "提示"
+      ],
+      "style": {
+        "backgroundColor": "#141A1C",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "alm_summary",
+      "name": "alm_summary",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 126,
+      "w": 760,
+      "h": 28,
+      "text": "筛选级别：全部级别",
+      "style": {
+        "textColor": "#AAB4B7",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "alm_item1",
+      "name": "alm_item1",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 20,
+      "y": 160,
+      "w": 760,
+      "h": 46,
+      "text": "● 危急 · BED-12 SpO 91% · 06:38",
+      "style": {
+        "backgroundColor": "#3A1A20",
+        "textColor": "#EF3E50",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#EF3E50",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "alm_item2",
+      "name": "alm_item2",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 20,
+      "y": 212,
+      "w": 760,
+      "h": 46,
+      "text": "● 警告 · BED-12 输液泵阻塞 · 06:35",
+      "style": {
+        "backgroundColor": "#3A3020",
+        "textColor": "#FFCA3A",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#B8860B",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "alm_item3",
+      "name": "alm_item3",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 20,
+      "y": 264,
+      "w": 760,
+      "h": 46,
+      "text": "● 提示 · BED-07 校准到期 · 06:20",
+      "style": {
+        "backgroundColor": "#1C2A30",
+        "textColor": "#6FB6E8",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#3A5A7A",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "alm_btn_handle",
+      "name": "alm_btn_handle",
+      "type": "button",
+      "kind": "widget",
+      "x": 20,
+      "y": 322,
+      "w": 250,
+      "h": 56,
+      "text": "✓ 处理危急告警",
+      "style": {
+        "backgroundColor": "#FFCA3A",
+        "textColor": "#20272A",
+        "radius": 4,
+        "fontSize": 17
+      },
+      "children": []
+    },
+    {
+      "id": "alm_btn_ack",
+      "name": "alm_btn_ack",
+      "type": "button",
+      "kind": "widget",
+      "x": 290,
+      "y": 322,
+      "w": 250,
+      "h": 56,
+      "text": "确认警告告警",
+      "style": {
+        "backgroundColor": "#2A3438",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "alm_btn_goto_patients",
+      "name": "alm_btn_goto_patients",
+      "type": "button",
+      "kind": "widget",
+      "x": 560,
+      "y": 322,
+      "w": 220,
+      "h": 56,
+      "text": "返回患者监护",
+      "style": {
+        "backgroundColor": "#2F6F5A",
+        "textColor": "#FFFFFF",
+        "radius": 4,
+        "fontSize": 16
+      },
+      "anim": {
+        "target": "Patients"
+      },
+      "children": []
+    },
+    {
+      "id": "alm_note",
+      "name": "alm_note",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 388,
+      "w": 760,
+      "h": 24,
+      "text": "危险操作：确认处理前请至床旁复核",
+      "style": {
+        "textColor": "#AAB4B7",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "alm_btn_goto_devices",
+      "name": "alm_btn_goto_devices",
+      "type": "button",
+      "kind": "widget",
+      "x": 20,
+      "y": 418,
+      "w": 380,
+      "h": 48,
+      "text": "查看设备详情 ▶",
+      "style": {
+        "backgroundColor": "#5A4A22",
+        "textColor": "#FFFFFF",
+        "radius": 4,
+        "fontSize": 16
+      },
+      "anim": {
+        "target": "Devices"
+      },
+      "children": []
+    },
+    {
+      "id": "alm_nav_main",
+      "name": "alm_nav_main",
+      "type": "button",
+      "kind": "widget",
+      "x": 404,
+      "y": 418,
+      "w": 376,
+      "h": 48,
+      "text": "总览",
+      "style": {
+        "backgroundColor": "#2A3438",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 16
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

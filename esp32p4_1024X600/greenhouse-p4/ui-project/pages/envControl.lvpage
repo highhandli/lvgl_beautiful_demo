@@ -1,0 +1,772 @@
+{
+  "kind": "page",
+  "id": "EnvControl",
+  "name": "EnvControl",
+  "file": "pages/envControl.lvpage",
+  "type": "screen",
+  "width": 1024,
+  "height": 600,
+  "bgColor": "#20272A",
+  "children": [
+    {
+      "id": "env_title",
+      "name": "env_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 14,
+      "w": 420,
+      "h": 34,
+      "text": "◆ 环控设备 · 三号温室",
+      "style": {
+        "textColor": "#FFCA3A",
+        "fontSize": 22,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_back_main",
+      "name": "btn_back_main",
+      "type": "button",
+      "kind": "widget",
+      "x": 856,
+      "y": 12,
+      "w": 148,
+      "h": 40,
+      "text": "◀ 返回总览",
+      "style": {
+        "backgroundColor": "#2A3236",
+        "textColor": "#F8FAF9",
+        "radius": 3,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "winch_state",
+      "name": "winch_state",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 20,
+      "y": 64,
+      "w": 236,
+      "h": 36,
+      "text": "● 卷膜已开启 100%",
+      "style": {
+        "backgroundColor": "#2A3A2E",
+        "textColor": "#6FE38A",
+        "radius": 3,
+        "fontSize": 15,
+        "textAlign": "center",
+        "borderWidth": 1,
+        "borderColor": "#3E7A50"
+      },
+      "children": []
+    },
+    {
+      "id": "fan_state",
+      "name": "fan_state",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 272,
+      "y": 64,
+      "w": 236,
+      "h": 36,
+      "text": "● 风机运行 980 RPM",
+      "style": {
+        "backgroundColor": "#2A3A2E",
+        "textColor": "#6FE38A",
+        "radius": 3,
+        "fontSize": 15,
+        "textAlign": "center",
+        "borderWidth": 1,
+        "borderColor": "#3E7A50"
+      },
+      "children": []
+    },
+    {
+      "id": "valve_state",
+      "name": "valve_state",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 524,
+      "y": 64,
+      "w": 236,
+      "h": 36,
+      "text": "○ 滴灌阀关闭 0%",
+      "style": {
+        "backgroundColor": "#2A3236",
+        "textColor": "#AAB4B7",
+        "radius": 3,
+        "fontSize": 15,
+        "textAlign": "center",
+        "borderWidth": 1,
+        "borderColor": "#576166"
+      },
+      "children": []
+    },
+    {
+      "id": "light_state",
+      "name": "light_state",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 776,
+      "y": 64,
+      "w": 228,
+      "h": 36,
+      "text": "○ 补光灯关闭",
+      "style": {
+        "backgroundColor": "#2A3236",
+        "textColor": "#AAB4B7",
+        "radius": 3,
+        "fontSize": 15,
+        "textAlign": "center",
+        "borderWidth": 1,
+        "borderColor": "#576166"
+      },
+      "children": []
+    },
+    {
+      "id": "card_winch",
+      "name": "card_winch",
+      "type": "panel",
+      "kind": "widget",
+      "x": 20,
+      "y": 112,
+      "w": 236,
+      "h": 212,
+      "style": {
+        "bgColor": "#141A1C",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166"
+      },
+      "children": [
+        {
+          "id": "winch_name",
+          "name": "winch_name",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 12,
+          "w": 204,
+          "h": 26,
+          "text": "卷膜机 A",
+          "style": {
+            "textColor": "#F8FAF9",
+            "fontSize": 18,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "winch_dev",
+          "name": "winch_dev",
+          "type": "device",
+          "kind": "widget",
+          "x": 16,
+          "y": 44,
+          "w": 100,
+          "h": 104,
+          "style": {
+            "bgColor": "#141A1C",
+            "borderColor": "#576166",
+            "borderWidth": 1,
+            "radius": 4
+          },
+          "device": "greenhouse_winch",
+          "state": "running",
+          "tips": "卷膜机：open/close/reset 命令按钮驱动",
+          "children": []
+        },
+        {
+          "id": "winch_pos",
+          "name": "winch_pos",
+          "type": "bar",
+          "kind": "widget",
+          "x": 126,
+          "y": 60,
+          "w": 96,
+          "h": 18,
+          "text": "开度",
+          "value": 100.0,
+          "style": {
+            "textColor": "#7DD3FC",
+            "radius": 3,
+            "fontSize": 12
+          },
+          "children": []
+        },
+        {
+          "id": "btn_winch_open",
+          "name": "btn_winch_open",
+          "type": "button",
+          "kind": "widget",
+          "x": 16,
+          "y": 156,
+          "w": 64,
+          "h": 44,
+          "text": "开启",
+          "style": {
+            "backgroundColor": "#FFCA3A",
+            "textColor": "#20272A",
+            "radius": 3,
+            "fontSize": 16
+          },
+          "children": []
+        },
+        {
+          "id": "btn_winch_close",
+          "name": "btn_winch_close",
+          "type": "button",
+          "kind": "widget",
+          "x": 88,
+          "y": 156,
+          "w": 64,
+          "h": 44,
+          "text": "闭合",
+          "style": {
+            "backgroundColor": "#2A3236",
+            "textColor": "#F8FAF9",
+            "radius": 3,
+            "fontSize": 16
+          },
+          "children": []
+        },
+        {
+          "id": "btn_winch_reset",
+          "name": "btn_winch_reset",
+          "type": "button",
+          "kind": "widget",
+          "x": 160,
+          "y": 156,
+          "w": 62,
+          "h": 44,
+          "text": "复位",
+          "style": {
+            "backgroundColor": "#EF3E50",
+            "textColor": "#F8FAF9",
+            "radius": 3,
+            "fontSize": 16
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "card_fan",
+      "name": "card_fan",
+      "type": "panel",
+      "kind": "widget",
+      "x": 272,
+      "y": 112,
+      "w": 236,
+      "h": 212,
+      "style": {
+        "bgColor": "#141A1C",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#3E7A50"
+      },
+      "children": [
+        {
+          "id": "fan_name",
+          "name": "fan_name",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 12,
+          "w": 204,
+          "h": 26,
+          "text": "通风风机 B",
+          "style": {
+            "textColor": "#F8FAF9",
+            "fontSize": 18,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "fan_dev",
+          "name": "fan_dev",
+          "type": "device",
+          "kind": "widget",
+          "x": 16,
+          "y": 44,
+          "w": 100,
+          "h": 104,
+          "style": {
+            "bgColor": "#141A1C",
+            "borderColor": "#3E7A50",
+            "borderWidth": 1,
+            "radius": 4
+          },
+          "device": "fan",
+          "state": "running",
+          "tips": "风机：start/stop/reset 命令按钮驱动",
+          "children": []
+        },
+        {
+          "id": "fan_bar",
+          "name": "fan_bar",
+          "type": "bar",
+          "kind": "widget",
+          "x": 126,
+          "y": 60,
+          "w": 96,
+          "h": 18,
+          "text": "风量",
+          "value": 72.0,
+          "style": {
+            "textColor": "#6FE38A",
+            "radius": 3,
+            "fontSize": 12
+          },
+          "children": []
+        },
+        {
+          "id": "btn_fan_start",
+          "name": "btn_fan_start",
+          "type": "button",
+          "kind": "widget",
+          "x": 16,
+          "y": 156,
+          "w": 64,
+          "h": 44,
+          "text": "启动",
+          "style": {
+            "backgroundColor": "#FFCA3A",
+            "textColor": "#20272A",
+            "radius": 3,
+            "fontSize": 16
+          },
+          "children": []
+        },
+        {
+          "id": "btn_fan_stop",
+          "name": "btn_fan_stop",
+          "type": "button",
+          "kind": "widget",
+          "x": 88,
+          "y": 156,
+          "w": 64,
+          "h": 44,
+          "text": "停止",
+          "style": {
+            "backgroundColor": "#2A3236",
+            "textColor": "#F8FAF9",
+            "radius": 3,
+            "fontSize": 16
+          },
+          "children": []
+        },
+        {
+          "id": "btn_fan_reset",
+          "name": "btn_fan_reset",
+          "type": "button",
+          "kind": "widget",
+          "x": 160,
+          "y": 156,
+          "w": 62,
+          "h": 44,
+          "text": "复位",
+          "style": {
+            "backgroundColor": "#EF3E50",
+            "textColor": "#F8FAF9",
+            "radius": 3,
+            "fontSize": 16
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "card_valve",
+      "name": "card_valve",
+      "type": "panel",
+      "kind": "widget",
+      "x": 524,
+      "y": 112,
+      "w": 236,
+      "h": 212,
+      "style": {
+        "bgColor": "#141A1C",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166"
+      },
+      "children": [
+        {
+          "id": "valve_name",
+          "name": "valve_name",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 12,
+          "w": 204,
+          "h": 26,
+          "text": "滴灌阀 C",
+          "style": {
+            "textColor": "#F8FAF9",
+            "fontSize": 18,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "valve_dev",
+          "name": "valve_dev",
+          "type": "device",
+          "kind": "widget",
+          "x": 16,
+          "y": 44,
+          "w": 100,
+          "h": 104,
+          "style": {
+            "bgColor": "#141A1C",
+            "borderColor": "#576166",
+            "borderWidth": 1,
+            "radius": 4
+          },
+          "device": "irrigation_valve",
+          "state": "stopped",
+          "tips": "滴灌阀：open/close/reset 命令按钮与开度滑块驱动",
+          "children": []
+        },
+        {
+          "id": "bar_valve",
+          "name": "bar_valve",
+          "type": "bar",
+          "kind": "widget",
+          "x": 126,
+          "y": 56,
+          "w": 96,
+          "h": 18,
+          "text": "开度 0%",
+          "value": 0.0,
+          "style": {
+            "textColor": "#7DD3FC",
+            "radius": 3,
+            "fontSize": 12
+          },
+          "children": []
+        },
+        {
+          "id": "valve_level",
+          "name": "valve_level",
+          "type": "slider",
+          "kind": "widget",
+          "x": 126,
+          "y": 84,
+          "w": 96,
+          "h": 22,
+          "text": "开度调节",
+          "value": 0.0,
+          "style": {
+            "textColor": "#FFCA3A",
+            "radius": 3
+          },
+          "children": []
+        },
+        {
+          "id": "btn_valve_open",
+          "name": "btn_valve_open",
+          "type": "button",
+          "kind": "widget",
+          "x": 16,
+          "y": 156,
+          "w": 64,
+          "h": 44,
+          "text": "开启",
+          "style": {
+            "backgroundColor": "#FFCA3A",
+            "textColor": "#20272A",
+            "radius": 3,
+            "fontSize": 16
+          },
+          "children": []
+        },
+        {
+          "id": "btn_valve_close",
+          "name": "btn_valve_close",
+          "type": "button",
+          "kind": "widget",
+          "x": 88,
+          "y": 156,
+          "w": 64,
+          "h": 44,
+          "text": "关闭",
+          "style": {
+            "backgroundColor": "#2A3236",
+            "textColor": "#F8FAF9",
+            "radius": 3,
+            "fontSize": 16
+          },
+          "children": []
+        },
+        {
+          "id": "btn_valve_reset",
+          "name": "btn_valve_reset",
+          "type": "button",
+          "kind": "widget",
+          "x": 160,
+          "y": 156,
+          "w": 62,
+          "h": 44,
+          "text": "复位",
+          "style": {
+            "backgroundColor": "#EF3E50",
+            "textColor": "#F8FAF9",
+            "radius": 3,
+            "fontSize": 16
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "card_light",
+      "name": "card_light",
+      "type": "panel",
+      "kind": "widget",
+      "x": 776,
+      "y": 112,
+      "w": 228,
+      "h": 212,
+      "style": {
+        "bgColor": "#141A1C",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166"
+      },
+      "children": [
+        {
+          "id": "light_name",
+          "name": "light_name",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 12,
+          "w": 196,
+          "h": 26,
+          "text": "补光灯 D",
+          "style": {
+            "textColor": "#F8FAF9",
+            "fontSize": 18,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "light_dev",
+          "name": "light_dev",
+          "type": "device",
+          "kind": "widget",
+          "x": 16,
+          "y": 44,
+          "w": 100,
+          "h": 104,
+          "style": {
+            "bgColor": "#141A1C",
+            "borderColor": "#576166",
+            "borderWidth": 1,
+            "radius": 4
+          },
+          "device": "light_dimmer",
+          "state": "stopped",
+          "tips": "补光灯：on/off 由开关与补光按钮驱动",
+          "children": []
+        },
+        {
+          "id": "sw_light",
+          "name": "sw_light",
+          "type": "switch",
+          "kind": "widget",
+          "x": 128,
+          "y": 60,
+          "w": 60,
+          "h": 34,
+          "text": "补光",
+          "style": {
+            "textColor": "#F8FAF9",
+            "fontSize": 15
+          },
+          "children": []
+        },
+        {
+          "id": "btn_light_toggle",
+          "name": "btn_light_toggle",
+          "type": "button",
+          "kind": "widget",
+          "x": 16,
+          "y": 156,
+          "w": 204,
+          "h": 44,
+          "text": "切换补光状态",
+          "style": {
+            "backgroundColor": "#FFCA3A",
+            "textColor": "#20272A",
+            "radius": 3,
+            "fontSize": 16
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "estop_bar",
+      "name": "estop_bar",
+      "type": "container",
+      "kind": "widget",
+      "x": 20,
+      "y": 340,
+      "w": 984,
+      "h": 96,
+      "style": {
+        "bgColor": "#141A1C",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#EF3E50"
+      },
+      "children": [
+        {
+          "id": "estop_tip",
+          "name": "estop_tip",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 12,
+          "w": 500,
+          "h": 30,
+          "text": "⚠ 急停将切断风机/卷膜/滴灌阀动力",
+          "style": {
+            "textColor": "#EF3E50",
+            "fontSize": 17,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "estop_hint",
+          "name": "estop_hint",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 48,
+          "w": 500,
+          "h": 30,
+          "text": "恢复运行需先逐台复位设备",
+          "style": {
+            "textColor": "#AAB4B7",
+            "fontSize": 15,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_estop2",
+          "name": "btn_estop2",
+          "type": "button",
+          "kind": "widget",
+          "x": 560,
+          "y": 20,
+          "w": 180,
+          "h": 56,
+          "text": "■ 紧急停止",
+          "style": {
+            "backgroundColor": "#EF3E50",
+            "textColor": "#F8FAF9",
+            "radius": 4,
+            "fontSize": 20
+          },
+          "children": []
+        },
+        {
+          "id": "btn_go_alarm",
+          "name": "btn_go_alarm",
+          "type": "button",
+          "kind": "widget",
+          "x": 756,
+          "y": 20,
+          "w": 208,
+          "h": 56,
+          "text": "查看告警记录 ▶",
+          "style": {
+            "backgroundColor": "#2A3236",
+            "textColor": "#F8FAF9",
+            "radius": 3,
+            "fontSize": 17
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "env_nav_trend",
+      "name": "env_nav_trend",
+      "type": "button",
+      "kind": "widget",
+      "x": 20,
+      "y": 532,
+      "w": 310,
+      "h": 52,
+      "text": "▶ 昼夜曲线",
+      "style": {
+        "backgroundColor": "#2E3F4A",
+        "textColor": "#F8FAF9",
+        "radius": 3,
+        "fontSize": 18
+      },
+      "anim": {
+        "target": "Trend"
+      },
+      "children": []
+    },
+    {
+      "id": "env_nav_alarm",
+      "name": "env_nav_alarm",
+      "type": "button",
+      "kind": "widget",
+      "x": 346,
+      "y": 532,
+      "w": 310,
+      "h": 52,
+      "text": "⚠ 告警中心",
+      "style": {
+        "backgroundColor": "#4A2E32",
+        "textColor": "#F8FAF9",
+        "radius": 3,
+        "fontSize": 18
+      },
+      "anim": {
+        "target": "Alarm"
+      },
+      "children": []
+    },
+    {
+      "id": "env_nav_main",
+      "name": "env_nav_main",
+      "type": "button",
+      "kind": "widget",
+      "x": 672,
+      "y": 532,
+      "w": 332,
+      "h": 52,
+      "text": "◀ 返回棚区总览",
+      "style": {
+        "backgroundColor": "#23402E",
+        "textColor": "#F8FAF9",
+        "radius": 3,
+        "fontSize": 18
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

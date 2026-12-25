@@ -1,0 +1,395 @@
+{
+  "kind": "page",
+  "id": "Wash",
+  "name": "Wash",
+  "file": "pages/wash.lvpage",
+  "type": "screen",
+  "width": 320,
+  "height": 480,
+  "bgColor": "#111a14",
+  "children": [
+    {
+      "id": "wash_title",
+      "name": "wash_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 10,
+      "w": 180,
+      "h": 30,
+      "text": "智能洗衣机",
+      "style": {
+        "textColor": "#e8f0e4",
+        "fontSize": 20
+      },
+      "children": []
+    },
+    {
+      "id": "wash_state",
+      "name": "wash_state",
+      "type": "label",
+      "kind": "widget",
+      "x": 190,
+      "y": 12,
+      "w": 120,
+      "h": 26,
+      "text": "○ 待机",
+      "style": {
+        "textColor": "#a3e635",
+        "fontSize": 13,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "wash_hero",
+      "name": "wash_hero",
+      "type": "container",
+      "kind": "widget",
+      "x": 10,
+      "y": 46,
+      "w": 300,
+      "h": 130,
+      "style": {
+        "bgColor": "#1a241d",
+        "radius": 12,
+        "borderWidth": 1,
+        "borderColor": "#2c3a2f"
+      },
+      "children": [
+        {
+          "id": "washing_machine_2",
+          "name": "washing_machine_2",
+          "type": "device",
+          "kind": "widget",
+          "x": 8,
+          "y": 8,
+          "w": 96,
+          "h": 100,
+          "text": "洗衣机",
+          "style": {
+            "radius": 10,
+            "borderWidth": 1,
+            "borderColor": "#a3e635"
+          },
+          "device": "washing_machine",
+          "state": "stopped",
+          "tips": "启动按钮调 ui.device_state(id,\"run\")",
+          "children": []
+        },
+        {
+          "id": "wash_bar",
+          "name": "wash_bar",
+          "type": "bar",
+          "kind": "widget",
+          "x": 116,
+          "y": 20,
+          "w": 170,
+          "h": 18,
+          "value": 0.0,
+          "style": {
+            "bgColor": "#2c3a2f",
+            "textColor": "#a3e635"
+          },
+          "children": []
+        },
+        {
+          "id": "wash_pct",
+          "name": "wash_pct",
+          "type": "label",
+          "kind": "widget",
+          "x": 116,
+          "y": 46,
+          "w": 170,
+          "h": 26,
+          "text": "已完成 0%",
+          "style": {
+            "textColor": "#e8f0e4",
+            "fontSize": 15
+          },
+          "children": []
+        },
+        {
+          "id": "program_read",
+          "name": "program_read",
+          "type": "label",
+          "kind": "widget",
+          "x": 116,
+          "y": 80,
+          "w": 170,
+          "h": 24,
+          "text": "已选程序 棉织物",
+          "style": {
+            "textColor": "#9db29a",
+            "fontSize": 13
+          },
+          "readOnly": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "prog_title",
+      "name": "prog_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 182,
+      "w": 140,
+      "h": 20,
+      "text": "02 / 洗涤程序",
+      "style": {
+        "textColor": "#4ade80",
+        "fontSize": 13
+      },
+      "children": []
+    },
+    {
+      "id": "program_roller",
+      "name": "program_roller",
+      "type": "roller",
+      "kind": "widget",
+      "x": 10,
+      "y": 206,
+      "w": 144,
+      "h": 74,
+      "options": [
+        "棉织物",
+        "快洗",
+        "羊毛",
+        "强力"
+      ],
+      "style": {
+        "bgColor": "#1a241d",
+        "textColor": "#a3e635",
+        "fontSize": 15,
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#2c3a2f"
+      },
+      "children": []
+    },
+    {
+      "id": "wash_stat",
+      "name": "wash_stat",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 166,
+      "y": 206,
+      "w": 144,
+      "h": 32,
+      "text": "● 滚筒 0 rpm",
+      "style": {
+        "bgColor": "#1a241d",
+        "textColor": "#9db29a",
+        "radius": 8,
+        "fontSize": 13,
+        "borderWidth": 1,
+        "borderColor": "#2c3a2f"
+      },
+      "children": []
+    },
+    {
+      "id": "wash_temp_lbl",
+      "name": "wash_temp_lbl",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 166,
+      "y": 248,
+      "w": 144,
+      "h": 32,
+      "text": "水温 25℃ · 剩余 0min",
+      "style": {
+        "bgColor": "#1a241d",
+        "textColor": "#9db29a",
+        "radius": 8,
+        "fontSize": 13,
+        "borderWidth": 1,
+        "borderColor": "#2c3a2f"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_washer_start",
+      "name": "btn_washer_start",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 292,
+      "w": 144,
+      "h": 42,
+      "text": "▶ 启动洗涤",
+      "style": {
+        "bgColor": "#4ade80",
+        "textColor": "#0f1a12",
+        "radius": 8,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "btn_washer_stop",
+      "name": "btn_washer_stop",
+      "type": "button",
+      "kind": "widget",
+      "x": 166,
+      "y": 292,
+      "w": 144,
+      "h": 42,
+      "text": "■ 暂停",
+      "style": {
+        "bgColor": "#8a6720",
+        "textColor": "#ffffff",
+        "radius": 8,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "btn_washer_reset",
+      "name": "btn_washer_reset",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 342,
+      "w": 144,
+      "h": 38,
+      "text": "◆ 复位",
+      "style": {
+        "bgColor": "#26333f",
+        "textColor": "#e8f0e4",
+        "radius": 8,
+        "fontSize": 15,
+        "borderWidth": 1,
+        "borderColor": "#a3e635"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_back_wash",
+      "name": "btn_back_wash",
+      "type": "button",
+      "kind": "widget",
+      "x": 166,
+      "y": 342,
+      "w": 144,
+      "h": 38,
+      "text": "← 返回",
+      "style": {
+        "bgColor": "#1a241d",
+        "textColor": "#9db29a",
+        "radius": 8,
+        "fontSize": 15,
+        "borderWidth": 1,
+        "borderColor": "#2c3a2f"
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_row_w",
+      "name": "nav_row_w",
+      "type": "container",
+      "kind": "widget",
+      "x": 10,
+      "y": 428,
+      "w": 300,
+      "h": 44,
+      "style": {
+        "bgColor": "#1a241d",
+        "radius": 10
+      },
+      "children": [
+        {
+          "id": "nav_w_main",
+          "name": "nav_w_main",
+          "type": "button",
+          "kind": "widget",
+          "x": 4,
+          "y": 4,
+          "w": 70,
+          "h": 36,
+          "text": "首页",
+          "style": {
+            "bgColor": "#3e6f50",
+            "textColor": "#ffffff",
+            "radius": 8,
+            "fontSize": 14
+          },
+          "anim": {
+            "target": "Main"
+          },
+          "children": []
+        },
+        {
+          "id": "nav_w_coffee",
+          "name": "nav_w_coffee",
+          "type": "button",
+          "kind": "widget",
+          "x": 80,
+          "y": 4,
+          "w": 70,
+          "h": 36,
+          "text": "咖啡",
+          "style": {
+            "bgColor": "#26333f",
+            "textColor": "#ffffff",
+            "radius": 8,
+            "fontSize": 14
+          },
+          "anim": {
+            "target": "Coffee"
+          },
+          "children": []
+        },
+        {
+          "id": "nav_w_air",
+          "name": "nav_w_air",
+          "type": "button",
+          "kind": "widget",
+          "x": 156,
+          "y": 4,
+          "w": 70,
+          "h": 36,
+          "text": "空气",
+          "style": {
+            "bgColor": "#176b87",
+            "textColor": "#ffffff",
+            "radius": 8,
+            "fontSize": 14
+          },
+          "anim": {
+            "target": "Air"
+          },
+          "children": []
+        },
+        {
+          "id": "nav_w_set",
+          "name": "nav_w_set",
+          "type": "button",
+          "kind": "widget",
+          "x": 232,
+          "y": 4,
+          "w": 64,
+          "h": 36,
+          "text": "设置",
+          "style": {
+            "bgColor": "#26333f",
+            "textColor": "#ffffff",
+            "radius": 8,
+            "fontSize": 14
+          },
+          "anim": {
+            "target": "Settings"
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

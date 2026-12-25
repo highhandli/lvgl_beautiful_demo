@@ -1,0 +1,737 @@
+{
+  "kind": "page",
+  "id": "Alarm",
+  "name": "Alarm",
+  "file": "pages/alarm.lvpage",
+  "type": "screen",
+  "width": 1024,
+  "height": 600,
+  "bgColor": "#20272A",
+  "children": [
+    {
+      "id": "alarm_title",
+      "name": "alarm_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 14,
+      "w": 420,
+      "h": 34,
+      "text": "⚠ 告警中心 · 三号温室",
+      "style": {
+        "textColor": "#EF3E50",
+        "fontSize": 22,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_summary",
+      "name": "alarm_summary",
+      "type": "panel",
+      "kind": "widget",
+      "x": 20,
+      "y": 58,
+      "w": 984,
+      "h": 40,
+      "style": {
+        "bgColor": "#141A1C",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166"
+      },
+      "children": [
+        {
+          "id": "alarm_sum_txt",
+          "name": "alarm_sum_txt",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 8,
+          "w": 700,
+          "h": 26,
+          "text": "未确认 2 条 · 故障 2 条 · 告警 2 条 · 提示 2 条（近 24 小时）",
+          "style": {
+            "textColor": "#F8FAF9",
+            "fontSize": 16,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_sum_dot",
+          "name": "alarm_sum_dot",
+          "type": "label",
+          "kind": "widget",
+          "x": 940,
+          "y": 8,
+          "w": 30,
+          "h": 26,
+          "text": "●",
+          "style": {
+            "textColor": "#EF3E50",
+            "fontSize": 16,
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "alarm_row_0",
+      "name": "alarm_row_0",
+      "type": "panel",
+      "kind": "widget",
+      "x": 20,
+      "y": 108,
+      "w": 984,
+      "h": 60,
+      "style": {
+        "bgColor": "#141A1C",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166"
+      },
+      "children": [
+        {
+          "id": "alarm_lv_0",
+          "name": "alarm_lv_0",
+          "type": "label",
+          "kind": "widget",
+          "x": 14,
+          "y": 17,
+          "w": 52,
+          "h": 26,
+          "text": "故障",
+          "style": {
+            "textColor": "#EF3E50",
+            "fontSize": 16,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_tm_0",
+          "name": "alarm_tm_0",
+          "type": "label",
+          "kind": "widget",
+          "x": 76,
+          "y": 17,
+          "w": 70,
+          "h": 26,
+          "text": "05:42",
+          "style": {
+            "textColor": "#8B949E",
+            "fontSize": 16,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_dv_0",
+          "name": "alarm_dv_0",
+          "type": "label",
+          "kind": "widget",
+          "x": 156,
+          "y": 17,
+          "w": 150,
+          "h": 26,
+          "text": "通风风机 B",
+          "style": {
+            "textColor": "#F8FAF9",
+            "fontSize": 16,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_msg_0",
+          "name": "alarm_msg_0",
+          "type": "label",
+          "kind": "widget",
+          "x": 316,
+          "y": 17,
+          "w": 520,
+          "h": 26,
+          "text": "转速异常低于阈值 320 RPM，已自动停机保护",
+          "style": {
+            "textColor": "#C9D1D9",
+            "fontSize": 15,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_st_0",
+          "name": "alarm_st_0",
+          "type": "label",
+          "kind": "widget",
+          "x": 860,
+          "y": 17,
+          "w": 106,
+          "h": 26,
+          "text": "未确认",
+          "style": {
+            "textColor": "#EF3E50",
+            "fontSize": 15,
+            "textAlign": "right"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "alarm_row_1",
+      "name": "alarm_row_1",
+      "type": "panel",
+      "kind": "widget",
+      "x": 20,
+      "y": 176,
+      "w": 984,
+      "h": 60,
+      "style": {
+        "bgColor": "#141A1C",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166"
+      },
+      "children": [
+        {
+          "id": "alarm_lv_1",
+          "name": "alarm_lv_1",
+          "type": "label",
+          "kind": "widget",
+          "x": 14,
+          "y": 17,
+          "w": 52,
+          "h": 26,
+          "text": "告警",
+          "style": {
+            "textColor": "#E8B93E",
+            "fontSize": 16,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_tm_1",
+          "name": "alarm_tm_1",
+          "type": "label",
+          "kind": "widget",
+          "x": 76,
+          "y": 17,
+          "w": 70,
+          "h": 26,
+          "text": "05:17",
+          "style": {
+            "textColor": "#8B949E",
+            "fontSize": 16,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_dv_1",
+          "name": "alarm_dv_1",
+          "type": "label",
+          "kind": "widget",
+          "x": 156,
+          "y": 17,
+          "w": 150,
+          "h": 26,
+          "text": "棚内气温",
+          "style": {
+            "textColor": "#F8FAF9",
+            "fontSize": 16,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_msg_1",
+          "name": "alarm_msg_1",
+          "type": "label",
+          "kind": "widget",
+          "x": 316,
+          "y": 17,
+          "w": 520,
+          "h": 26,
+          "text": "温度 31.6℃ 超过联动阈值 30℃，湿帘已开启",
+          "style": {
+            "textColor": "#C9D1D9",
+            "fontSize": 15,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_st_1",
+          "name": "alarm_st_1",
+          "type": "label",
+          "kind": "widget",
+          "x": 860,
+          "y": 17,
+          "w": 106,
+          "h": 26,
+          "text": "未确认",
+          "style": {
+            "textColor": "#E8B93E",
+            "fontSize": 15,
+            "textAlign": "right"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "alarm_row_2",
+      "name": "alarm_row_2",
+      "type": "panel",
+      "kind": "widget",
+      "x": 20,
+      "y": 244,
+      "w": 984,
+      "h": 60,
+      "style": {
+        "bgColor": "#141A1C",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166"
+      },
+      "children": [
+        {
+          "id": "alarm_lv_2",
+          "name": "alarm_lv_2",
+          "type": "label",
+          "kind": "widget",
+          "x": 14,
+          "y": 17,
+          "w": 52,
+          "h": 26,
+          "text": "告警",
+          "style": {
+            "textColor": "#E8B93E",
+            "fontSize": 16,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_tm_2",
+          "name": "alarm_tm_2",
+          "type": "label",
+          "kind": "widget",
+          "x": 76,
+          "y": 17,
+          "w": 70,
+          "h": 26,
+          "text": "04:58",
+          "style": {
+            "textColor": "#8B949E",
+            "fontSize": 16,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_dv_2",
+          "name": "alarm_dv_2",
+          "type": "label",
+          "kind": "widget",
+          "x": 156,
+          "y": 17,
+          "w": 150,
+          "h": 26,
+          "text": "滴灌阀 C",
+          "style": {
+            "textColor": "#F8FAF9",
+            "fontSize": 16,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_msg_2",
+          "name": "alarm_msg_2",
+          "type": "label",
+          "kind": "widget",
+          "x": 316,
+          "y": 17,
+          "w": 520,
+          "h": 26,
+          "text": "管路压力偏低 0.12 MPa，检查水泵与过滤器",
+          "style": {
+            "textColor": "#C9D1D9",
+            "fontSize": 15,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_st_2",
+          "name": "alarm_st_2",
+          "type": "label",
+          "kind": "widget",
+          "x": 860,
+          "y": 17,
+          "w": 106,
+          "h": 26,
+          "text": "已确认",
+          "style": {
+            "textColor": "#5A6670",
+            "fontSize": 15,
+            "textAlign": "right"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "alarm_row_3",
+      "name": "alarm_row_3",
+      "type": "panel",
+      "kind": "widget",
+      "x": 20,
+      "y": 312,
+      "w": 984,
+      "h": 60,
+      "style": {
+        "bgColor": "#141A1C",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166"
+      },
+      "children": [
+        {
+          "id": "alarm_lv_3",
+          "name": "alarm_lv_3",
+          "type": "label",
+          "kind": "widget",
+          "x": 14,
+          "y": 17,
+          "w": 52,
+          "h": 26,
+          "text": "提示",
+          "style": {
+            "textColor": "#4FA3E0",
+            "fontSize": 16,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_tm_3",
+          "name": "alarm_tm_3",
+          "type": "label",
+          "kind": "widget",
+          "x": 76,
+          "y": 17,
+          "w": 70,
+          "h": 26,
+          "text": "03:30",
+          "style": {
+            "textColor": "#8B949E",
+            "fontSize": 16,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_dv_3",
+          "name": "alarm_dv_3",
+          "type": "label",
+          "kind": "widget",
+          "x": 156,
+          "y": 17,
+          "w": 150,
+          "h": 26,
+          "text": "补光灯 D",
+          "style": {
+            "textColor": "#F8FAF9",
+            "fontSize": 16,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_msg_3",
+          "name": "alarm_msg_3",
+          "type": "label",
+          "kind": "widget",
+          "x": 316,
+          "y": 17,
+          "w": 520,
+          "h": 26,
+          "text": "光照强度低于 20 klx，补光计划已启动",
+          "style": {
+            "textColor": "#C9D1D9",
+            "fontSize": 15,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_st_3",
+          "name": "alarm_st_3",
+          "type": "label",
+          "kind": "widget",
+          "x": 860,
+          "y": 17,
+          "w": 106,
+          "h": 26,
+          "text": "已确认",
+          "style": {
+            "textColor": "#5A6670",
+            "fontSize": 15,
+            "textAlign": "right"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "alarm_row_4",
+      "name": "alarm_row_4",
+      "type": "panel",
+      "kind": "widget",
+      "x": 20,
+      "y": 380,
+      "w": 984,
+      "h": 60,
+      "style": {
+        "bgColor": "#141A1C",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166"
+      },
+      "children": [
+        {
+          "id": "alarm_lv_4",
+          "name": "alarm_lv_4",
+          "type": "label",
+          "kind": "widget",
+          "x": 14,
+          "y": 17,
+          "w": 52,
+          "h": 26,
+          "text": "故障",
+          "style": {
+            "textColor": "#EF3E50",
+            "fontSize": 16,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_tm_4",
+          "name": "alarm_tm_4",
+          "type": "label",
+          "kind": "widget",
+          "x": 76,
+          "y": 17,
+          "w": 70,
+          "h": 26,
+          "text": "02:12",
+          "style": {
+            "textColor": "#8B949E",
+            "fontSize": 16,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_dv_4",
+          "name": "alarm_dv_4",
+          "type": "label",
+          "kind": "widget",
+          "x": 156,
+          "y": 17,
+          "w": 150,
+          "h": 26,
+          "text": "卷膜机 A",
+          "style": {
+            "textColor": "#F8FAF9",
+            "fontSize": 16,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_msg_4",
+          "name": "alarm_msg_4",
+          "type": "label",
+          "kind": "widget",
+          "x": 316,
+          "y": 17,
+          "w": 520,
+          "h": 26,
+          "text": "展开限位开关未触发，行程超时 45s",
+          "style": {
+            "textColor": "#C9D1D9",
+            "fontSize": 15,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_st_4",
+          "name": "alarm_st_4",
+          "type": "label",
+          "kind": "widget",
+          "x": 860,
+          "y": 17,
+          "w": 106,
+          "h": 26,
+          "text": "已确认",
+          "style": {
+            "textColor": "#5A6670",
+            "fontSize": 15,
+            "textAlign": "right"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "alarm_row_5",
+      "name": "alarm_row_5",
+      "type": "panel",
+      "kind": "widget",
+      "x": 20,
+      "y": 448,
+      "w": 984,
+      "h": 60,
+      "style": {
+        "bgColor": "#141A1C",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166"
+      },
+      "children": [
+        {
+          "id": "alarm_lv_5",
+          "name": "alarm_lv_5",
+          "type": "label",
+          "kind": "widget",
+          "x": 14,
+          "y": 17,
+          "w": 52,
+          "h": 26,
+          "text": "提示",
+          "style": {
+            "textColor": "#4FA3E0",
+            "fontSize": 16,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_tm_5",
+          "name": "alarm_tm_5",
+          "type": "label",
+          "kind": "widget",
+          "x": 76,
+          "y": 17,
+          "w": 70,
+          "h": 26,
+          "text": "01:05",
+          "style": {
+            "textColor": "#8B949E",
+            "fontSize": 16,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_dv_5",
+          "name": "alarm_dv_5",
+          "type": "label",
+          "kind": "widget",
+          "x": 156,
+          "y": 17,
+          "w": 150,
+          "h": 26,
+          "text": "土壤墒情",
+          "style": {
+            "textColor": "#F8FAF9",
+            "fontSize": 16,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_msg_5",
+          "name": "alarm_msg_5",
+          "type": "label",
+          "kind": "widget",
+          "x": 316,
+          "y": 17,
+          "w": 520,
+          "h": 26,
+          "text": "1 号区墒情 18% 低于下限，滴灌已排队",
+          "style": {
+            "textColor": "#C9D1D9",
+            "fontSize": 15,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_st_5",
+          "name": "alarm_st_5",
+          "type": "label",
+          "kind": "widget",
+          "x": 860,
+          "y": 17,
+          "w": 106,
+          "h": 26,
+          "text": "已确认",
+          "style": {
+            "textColor": "#5A6670",
+            "fontSize": 15,
+            "textAlign": "right"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "btn_ack_all",
+      "name": "btn_ack_all",
+      "type": "button",
+      "kind": "widget",
+      "x": 20,
+      "y": 528,
+      "w": 200,
+      "h": 48,
+      "text": "全部确认",
+      "style": {
+        "bgColor": "#E8B93E",
+        "textColor": "#141A1C",
+        "fontSize": 16,
+        "radius": 4
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_hint",
+      "name": "alarm_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 240,
+      "y": 540,
+      "w": 500,
+      "h": 26,
+      "text": "确认后告警转入历史记录，故障需复位设备后清除",
+      "style": {
+        "textColor": "#8B949E",
+        "fontSize": 14,
+        "textAlign": "left"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

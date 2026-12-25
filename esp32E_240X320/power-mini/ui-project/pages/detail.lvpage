@@ -1,0 +1,326 @@
+{
+  "kind": "page",
+  "id": "Detail",
+  "name": "Detail",
+  "file": "pages/detail.lvpage",
+  "type": "screen",
+  "width": 240,
+  "height": 320,
+  "bgColor": "#f7f7f5",
+  "children": [
+    {
+      "id": "detail_title",
+      "name": "detail_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 8,
+      "w": 140,
+      "h": 22,
+      "text": "回路详情",
+      "style": {
+        "textColor": "#18181b",
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "ahu_dev",
+      "name": "ahu_dev",
+      "type": "device",
+      "kind": "widget",
+      "x": 10,
+      "y": 34,
+      "w": 90,
+      "h": 96,
+      "device": "wc_bb3ac692d0",
+      "state": "stopped",
+      "tips": "空调箱，启动调 ui.device_state(id,\"run\")，停止调 stop，复位调 reset",
+      "children": []
+    },
+    {
+      "id": "ahu_state",
+      "name": "ahu_state",
+      "type": "label",
+      "kind": "widget",
+      "x": 108,
+      "y": 38,
+      "w": 120,
+      "h": 18,
+      "text": "○ 已停止",
+      "style": {
+        "textColor": "#71717a",
+        "fontSize": 13
+      },
+      "children": []
+    },
+    {
+      "id": "ahu_led",
+      "name": "ahu_led",
+      "type": "led",
+      "kind": "widget",
+      "x": 108,
+      "y": 58,
+      "w": 14,
+      "h": 14,
+      "style": {
+        "bgColor": "#d4d4d8"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_ahu_start",
+      "name": "btn_ahu_start",
+      "type": "button",
+      "kind": "widget",
+      "x": 128,
+      "y": 56,
+      "w": 100,
+      "h": 32,
+      "text": "启动",
+      "style": {
+        "bgColor": "#2563eb",
+        "textColor": "#ffffff",
+        "fontSize": 13,
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "btn_ahu_stop",
+      "name": "btn_ahu_stop",
+      "type": "button",
+      "kind": "widget",
+      "x": 128,
+      "y": 92,
+      "w": 48,
+      "h": 30,
+      "text": "停止",
+      "style": {
+        "bgColor": "#fef2f2",
+        "textColor": "#b91c1c",
+        "fontSize": 12,
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#fecaca"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_ahu_reset",
+      "name": "btn_ahu_reset",
+      "type": "button",
+      "kind": "widget",
+      "x": 182,
+      "y": 92,
+      "w": 46,
+      "h": 30,
+      "text": "复位",
+      "style": {
+        "bgColor": "#f4f4f5",
+        "textColor": "#18181b",
+        "fontSize": 12,
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "hvac_power_label",
+      "name": "hvac_power_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 140,
+      "w": 140,
+      "h": 18,
+      "text": "空调回路 60 %",
+      "style": {
+        "textColor": "#18181b",
+        "fontSize": 13
+      },
+      "children": []
+    },
+    {
+      "id": "hvac_power_value",
+      "name": "hvac_power_value",
+      "type": "slider",
+      "kind": "widget",
+      "x": 10,
+      "y": 160,
+      "w": 160,
+      "h": 20,
+      "value": 60.0,
+      "style": {
+        "bgColor": "#e4e4e7",
+        "textColor": "#2563eb"
+      },
+      "children": []
+    },
+    {
+      "id": "hvac_power_bar",
+      "name": "hvac_power_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 10,
+      "y": 186,
+      "w": 220,
+      "h": 8,
+      "value": 60.0,
+      "style": {
+        "bgColor": "#e4e4e7",
+        "textColor": "#2563eb",
+        "radius": 4
+      },
+      "children": []
+    },
+    {
+      "id": "lamp_state",
+      "name": "lamp_state",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 204,
+      "w": 140,
+      "h": 18,
+      "text": "照明 45 %",
+      "style": {
+        "textColor": "#71717a",
+        "fontSize": 13
+      },
+      "children": []
+    },
+    {
+      "id": "lamp_power_value",
+      "name": "lamp_power_value",
+      "type": "slider",
+      "kind": "widget",
+      "x": 10,
+      "y": 224,
+      "w": 160,
+      "h": 20,
+      "value": 45.0,
+      "style": {
+        "bgColor": "#e4e4e7",
+        "textColor": "#18181b"
+      },
+      "children": []
+    },
+    {
+      "id": "lamp_btn_row",
+      "name": "lamp_btn_row",
+      "type": "container",
+      "kind": "widget",
+      "x": 10,
+      "y": 250,
+      "w": 220,
+      "h": 30,
+      "style": {
+        "bgColor": "#f7f7f5",
+        "radius": 0
+      },
+      "children": [
+        {
+          "id": "btn_lamp_start",
+          "name": "btn_lamp_start",
+          "type": "button",
+          "kind": "widget",
+          "x": 0,
+          "y": 0,
+          "w": 68,
+          "h": 30,
+          "text": "照明启动",
+          "style": {
+            "bgColor": "#18181b",
+            "textColor": "#ffffff",
+            "fontSize": 12,
+            "radius": 8
+          },
+          "children": []
+        },
+        {
+          "id": "btn_lamp_stop",
+          "name": "btn_lamp_stop",
+          "type": "button",
+          "kind": "widget",
+          "x": 76,
+          "y": 0,
+          "w": 68,
+          "h": 30,
+          "text": "照明停止",
+          "style": {
+            "bgColor": "#f4f4f5",
+            "textColor": "#18181b",
+            "fontSize": 12,
+            "radius": 8
+          },
+          "children": []
+        },
+        {
+          "id": "btn_lamp_reset",
+          "name": "btn_lamp_reset",
+          "type": "button",
+          "kind": "widget",
+          "x": 152,
+          "y": 0,
+          "w": 68,
+          "h": 30,
+          "text": "照明复位",
+          "style": {
+            "bgColor": "#f4f4f5",
+            "textColor": "#71717a",
+            "fontSize": 12,
+            "radius": 8
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "btn_detail_back",
+      "name": "btn_detail_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 286,
+      "w": 100,
+      "h": 30,
+      "text": "◀ 返回",
+      "style": {
+        "bgColor": "#ffffff",
+        "textColor": "#18181b",
+        "fontSize": 13,
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#e4e4e7"
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_settings_d",
+      "name": "nav_settings_d",
+      "type": "button",
+      "kind": "widget",
+      "x": 120,
+      "y": 286,
+      "w": 110,
+      "h": 30,
+      "text": "设置 ▶",
+      "style": {
+        "bgColor": "#eef2ff",
+        "textColor": "#2563eb",
+        "fontSize": 13,
+        "radius": 8
+      },
+      "anim": {
+        "target": "Settings"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

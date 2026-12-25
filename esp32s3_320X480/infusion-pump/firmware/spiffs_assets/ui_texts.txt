@@ -1,0 +1,38 @@
+# ui_texts.txt - key<tab>value (value escapes \n \t \r)
+t_02d9c9ac	运行控制
+t_055a5457	⚠ 静音 02:00
+t_06c42fd9	✓ 保存设定
+t_13404288	阻塞保护
+t_1c1726ef	参数设定 ▶
+t_23e57aea	● 无阻塞 · 气泡监测正常
+t_316a75d5	● 无阻塞
+t_3f37a0fe	最近事件 08:12 气泡提示
+t_3f7b236e	▶ 运行控制
+t_3fa357e6	◀ 返回总览
+t_4248f406	▲ 暂停
+t_4916957f	运行阶段
+t_5312bd31	● 运行中 · 患者甲
+t_5de24def	上限 mL/h
+t_60449bad	◆ 复位
+t_643aa76c	管路未检测到气泡
+t_67290fd0	168 mL
+t_75b26949	运行
+t_80779d1f	总览 ▶
+t_92f777de	输液泵 DEV-001
+t_9634fb08	参数
+t_979d23de	▶ 启动
+t_ba2e93e7	恢复默认
+t_bdd9ade0	上限 120 mL/h
+t_be063a08	已输注 168 mL / 232 mL
+t_c09ebacd	剩余 168 mL · 02:48
+t_c422f8ba	■ 停止
+t_c44ac792	流速趋势
+t_c80f3e7e	参数设定
+t_cc9d024c	60 mL/h
+t_cca510d9	◇ 修改后点保存生效
+t_d1be1b84	气泡监测
+t_e774e26a	参数设定与保护开关 ▶
+t_efceeebf	● 运行中
+t_f224b8a9	◀ 返回运行
+t_f59e9a0c	流速 60 mL/h
+t_f7cd7485	流速调节 mL/h

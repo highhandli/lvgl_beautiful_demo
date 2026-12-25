@@ -1,0 +1,458 @@
+{
+  "kind": "page",
+  "id": "Main",
+  "name": "Main",
+  "file": "pages/main.lvpage",
+  "type": "screen",
+  "width": 480,
+  "height": 480,
+  "bgColor": "#f4f5f7",
+  "children": [
+    {
+      "id": "top_brand",
+      "name": "top_brand",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 14,
+      "w": 200,
+      "h": 28,
+      "text": "LIFT · 电梯轿厢",
+      "style": {
+        "textColor": "#111827",
+        "fontSize": 18,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "top_clock",
+      "name": "top_clock",
+      "type": "label",
+      "kind": "widget",
+      "x": 300,
+      "y": 14,
+      "w": 164,
+      "h": 28,
+      "text": "09:41 在线 1 台",
+      "style": {
+        "textColor": "#6b7280",
+        "fontSize": 13,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "floor_panel",
+      "name": "floor_panel",
+      "type": "container",
+      "kind": "widget",
+      "x": 16,
+      "y": 50,
+      "w": 284,
+      "h": 204,
+      "style": {
+        "bgColor": "#ffffff",
+        "radius": 12,
+        "borderWidth": 1,
+        "borderColor": "#e5e7eb",
+        "shadowWidth": 8,
+        "shadowColor": "#dfe3e8"
+      },
+      "children": [
+        {
+          "id": "floor_big",
+          "name": "floor_big",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 10,
+          "w": 160,
+          "h": 76,
+          "text": "07",
+          "style": {
+            "textColor": "#111827",
+            "fontSize": 64,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "floor_unit",
+          "name": "floor_unit",
+          "type": "label",
+          "kind": "widget",
+          "x": 180,
+          "y": 34,
+          "w": 60,
+          "h": 32,
+          "text": "F",
+          "style": {
+            "textColor": "#6b7280",
+            "fontSize": 22,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "dir_arrow",
+          "name": "dir_arrow",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 90,
+          "w": 120,
+          "h": 30,
+          "text": "▲ 上行",
+          "style": {
+            "textColor": "#10b981",
+            "fontSize": 20,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "door_badge",
+          "name": "door_badge",
+          "type": "sensor_status",
+          "kind": "widget",
+          "x": 150,
+          "y": 88,
+          "w": 114,
+          "h": 32,
+          "text": "门 · 关闭",
+          "style": {
+            "bgColor": "#e8f7f0",
+            "textColor": "#10b981",
+            "radius": 16,
+            "fontSize": 14,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "call_state",
+          "name": "call_state",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 130,
+          "w": 244,
+          "h": 24,
+          "text": "等待召梯指令",
+          "style": {
+            "textColor": "#6b7280",
+            "fontSize": 14,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "car_dev_state",
+          "name": "car_dev_state",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 158,
+          "w": 244,
+          "h": 34,
+          "text": "● 待命",
+          "style": {
+            "textColor": "#10b981",
+            "fontSize": 18,
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "load_ring",
+      "name": "load_ring",
+      "type": "container",
+      "kind": "widget",
+      "x": 312,
+      "y": 50,
+      "w": 152,
+      "h": 204,
+      "style": {
+        "bgColor": "#ffffff",
+        "radius": 12,
+        "borderWidth": 1,
+        "borderColor": "#e5e7eb"
+      },
+      "children": [
+        {
+          "id": "load_arc",
+          "name": "load_arc",
+          "type": "meter",
+          "kind": "widget",
+          "x": 16,
+          "y": 12,
+          "w": 120,
+          "h": 120,
+          "value": 42.0,
+          "style": {
+            "textColor": "#3b82f6",
+            "fontSize": 20
+          },
+          "children": []
+        },
+        {
+          "id": "load_text",
+          "name": "load_text",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 134,
+          "w": 120,
+          "h": 24,
+          "text": "载重 42 %",
+          "style": {
+            "textColor": "#111827",
+            "fontSize": 15,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "load_led_text",
+          "name": "load_led_text",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 162,
+          "w": 120,
+          "h": 22,
+          "text": "● 载重正常",
+          "style": {
+            "textColor": "#6b7280",
+            "fontSize": 13,
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "car_dev",
+      "name": "car_dev",
+      "type": "device",
+      "kind": "widget",
+      "x": 372,
+      "y": 262,
+      "w": 92,
+      "h": 96,
+      "device": "elevator",
+      "state": "stopped",
+      "tips": "轿厢主机：启动调 ui.device_state(\"car_dev\",\"run\")，上下行分别触发",
+      "children": []
+    },
+    {
+      "id": "call_row",
+      "name": "call_row",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 266,
+      "w": 180,
+      "h": 22,
+      "text": "厅外召梯",
+      "style": {
+        "textColor": "#6b7280",
+        "fontSize": 14,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_call_up",
+      "name": "btn_call_up",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 292,
+      "w": 132,
+      "h": 56,
+      "text": "↑ 上行召梯",
+      "style": {
+        "bgColor": "#3b82f6",
+        "textColor": "#ffffff",
+        "radius": 10,
+        "fontSize": 17
+      },
+      "children": []
+    },
+    {
+      "id": "btn_call_down",
+      "name": "btn_call_down",
+      "type": "button",
+      "kind": "widget",
+      "x": 164,
+      "y": 292,
+      "w": 132,
+      "h": 56,
+      "text": "↓ 下行召梯",
+      "style": {
+        "bgColor": "#ffffff",
+        "textColor": "#3b82f6",
+        "radius": 10,
+        "fontSize": 17,
+        "borderWidth": 2,
+        "borderColor": "#3b82f6"
+      },
+      "children": []
+    },
+    {
+      "id": "led_call",
+      "name": "led_call",
+      "type": "led",
+      "kind": "widget",
+      "x": 316,
+      "y": 308,
+      "w": 24,
+      "h": 24,
+      "children": []
+    },
+    {
+      "id": "safe_hint",
+      "name": "safe_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 348,
+      "y": 302,
+      "w": 116,
+      "h": 44,
+      "text": "召梯灯 · 未登记",
+      "style": {
+        "textColor": "#6b7280",
+        "fontSize": 13,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_trap_alarm",
+      "name": "btn_trap_alarm",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 364,
+      "w": 280,
+      "h": 52,
+      "text": "⚠ 困人报警（长按确认）",
+      "style": {
+        "bgColor": "#ef4444",
+        "textColor": "#ffffff",
+        "radius": 10,
+        "fontSize": 17
+      },
+      "children": []
+    },
+    {
+      "id": "btn_go_floor",
+      "name": "btn_go_floor",
+      "type": "button",
+      "kind": "widget",
+      "x": 312,
+      "y": 364,
+      "w": 152,
+      "h": 52,
+      "text": "轿厢操控 ▶",
+      "style": {
+        "bgColor": "#10b981",
+        "textColor": "#ffffff",
+        "radius": 10,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "nav_alarm",
+      "name": "nav_alarm",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 426,
+      "w": 106,
+      "h": 44,
+      "text": "告警",
+      "style": {
+        "bgColor": "#fdeaea",
+        "textColor": "#ef4444",
+        "radius": 10,
+        "fontSize": 15
+      },
+      "anim": {
+        "target": "AlarmCenter"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_maint",
+      "name": "nav_maint",
+      "type": "button",
+      "kind": "widget",
+      "x": 132,
+      "y": 426,
+      "w": 106,
+      "h": 44,
+      "text": "维保",
+      "style": {
+        "bgColor": "#fdf4e3",
+        "textColor": "#f59e0b",
+        "radius": 10,
+        "fontSize": 15
+      },
+      "anim": {
+        "target": "MaintMode"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_log",
+      "name": "nav_log",
+      "type": "button",
+      "kind": "widget",
+      "x": 248,
+      "y": 426,
+      "w": 106,
+      "h": 44,
+      "text": "记录",
+      "style": {
+        "bgColor": "#e9f7f1",
+        "textColor": "#10b981",
+        "radius": 10,
+        "fontSize": 15
+      },
+      "anim": {
+        "target": "RunLog"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_floor",
+      "name": "nav_floor",
+      "type": "button",
+      "kind": "widget",
+      "x": 364,
+      "y": 426,
+      "w": 100,
+      "h": 44,
+      "text": "轿厢",
+      "style": {
+        "bgColor": "#e8eef8",
+        "textColor": "#3b82f6",
+        "radius": 10,
+        "fontSize": 15
+      },
+      "anim": {
+        "target": "CarPanel"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": true,
+  "aiGenerated": true
+}

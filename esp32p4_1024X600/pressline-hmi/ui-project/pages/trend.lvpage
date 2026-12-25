@@ -1,0 +1,269 @@
+{
+  "kind": "page",
+  "id": "Trend",
+  "name": "Trend",
+  "file": "pages/trend.lvpage",
+  "type": "screen",
+  "width": 1024,
+  "height": 600,
+  "bgColor": "#0B1418",
+  "children": [
+    {
+      "id": "tr_top",
+      "name": "tr_top",
+      "type": "container",
+      "kind": "widget",
+      "x": 0,
+      "y": 0,
+      "w": 1024,
+      "h": 52,
+      "style": {
+        "bgColor": "#101E24",
+        "borderWidth": 1,
+        "borderColor": "#1E323B",
+        "radius": 0
+      },
+      "children": [
+        {
+          "id": "tr_title",
+          "name": "tr_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 14,
+          "w": 320,
+          "h": 26,
+          "text": "◆ 趋势分析",
+          "style": {
+            "textColor": "#E6F4F1",
+            "fontSize": 20
+          },
+          "children": []
+        },
+        {
+          "id": "period_txt",
+          "name": "period_txt",
+          "type": "label",
+          "kind": "widget",
+          "x": 380,
+          "y": 16,
+          "w": 260,
+          "h": 22,
+          "text": "统计周期：近 1 小时",
+          "style": {
+            "textColor": "#9CB6BD",
+            "fontSize": 15
+          },
+          "children": []
+        },
+        {
+          "id": "btn_back_overview_trend",
+          "name": "btn_back_overview_trend",
+          "type": "button",
+          "kind": "widget",
+          "x": 906,
+          "y": 8,
+          "w": 102,
+          "h": 36,
+          "text": "◀ 返回",
+          "style": {
+            "bgColor": "#1B3A44",
+            "textColor": "#BFE3DE",
+            "fontSize": 15,
+            "radius": 8
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "tr_filter",
+      "name": "tr_filter",
+      "type": "container",
+      "kind": "widget",
+      "x": 16,
+      "y": 64,
+      "w": 992,
+      "h": 72,
+      "style": {
+        "bgColor": "#0E1A20",
+        "borderWidth": 1,
+        "borderColor": "#1E323B",
+        "radius": 10
+      },
+      "children": [
+        {
+          "id": "period_roller",
+          "name": "period_roller",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 12,
+          "w": 220,
+          "h": 48,
+          "options": [
+            "近 1 小时",
+            "近 8 小时",
+            "近 24 小时",
+            "近 7 天"
+          ],
+          "style": {
+            "bgColor": "#132830",
+            "textColor": "#BFE3DE",
+            "fontSize": 15,
+            "radius": 8
+          },
+          "children": []
+        },
+        {
+          "id": "metric_dropdown",
+          "name": "metric_dropdown",
+          "type": "label",
+          "kind": "widget",
+          "x": 252,
+          "y": 18,
+          "w": 220,
+          "h": 36,
+          "options": [
+            "出口压力",
+            "线速度",
+            "绕组温度",
+            "流量"
+          ],
+          "style": {
+            "bgColor": "#132830",
+            "textColor": "#BFE3DE",
+            "fontSize": 15,
+            "radius": 8
+          },
+          "children": []
+        },
+        {
+          "id": "metric_txt",
+          "name": "metric_txt",
+          "type": "label",
+          "kind": "widget",
+          "x": 488,
+          "y": 24,
+          "w": 240,
+          "h": 24,
+          "text": "当前指标：出口压力",
+          "style": {
+            "textColor": "#9CB6BD",
+            "fontSize": 15
+          },
+          "children": []
+        },
+        {
+          "id": "btn_trend_export",
+          "name": "btn_trend_export",
+          "type": "button",
+          "kind": "widget",
+          "x": 840,
+          "y": 18,
+          "w": 136,
+          "h": 36,
+          "text": "⇩ 导出报表",
+          "style": {
+            "bgColor": "#18A6A3",
+            "textColor": "#FFFFFF",
+            "fontSize": 15,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "tr_chart_panel",
+      "name": "tr_chart_panel",
+      "type": "container",
+      "kind": "widget",
+      "x": 16,
+      "y": 148,
+      "w": 992,
+      "h": 300,
+      "style": {
+        "bgColor": "#0E1A20",
+        "borderWidth": 1,
+        "borderColor": "#1E323B",
+        "radius": 10
+      },
+      "children": [
+        {
+          "id": "tr_chart_title",
+          "name": "tr_chart_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 10,
+          "w": 400,
+          "h": 24,
+          "text": "◆ 出口压力趋势（bar）",
+          "style": {
+            "textColor": "#BFE3DE",
+            "fontSize": 17
+          },
+          "children": []
+        },
+        {
+          "id": "tr_chart",
+          "name": "tr_chart",
+          "type": "chart",
+          "kind": "widget",
+          "x": 16,
+          "y": 42,
+          "w": 960,
+          "h": 244,
+          "text": "出口压力趋势",
+          "style": {
+            "bgColor": "#0B171D",
+            "borderColor": "#1F3D47",
+            "borderWidth": 1,
+            "radius": 8,
+            "textColor": "#7DD3FC"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "tr_hint_panel",
+      "name": "tr_hint_panel",
+      "type": "container",
+      "kind": "widget",
+      "x": 16,
+      "y": 460,
+      "w": 992,
+      "h": 64,
+      "style": {
+        "bgColor": "#101E24",
+        "borderWidth": 1,
+        "borderColor": "#1E323B",
+        "radius": 10
+      },
+      "children": [
+        {
+          "id": "trend_hint",
+          "name": "trend_hint",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 20,
+          "w": 960,
+          "h": 24,
+          "text": "提示：选择周期与指标后图表自动刷新",
+          "style": {
+            "textColor": "#9CB6BD",
+            "fontSize": 15
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

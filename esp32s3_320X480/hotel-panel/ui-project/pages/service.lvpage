@@ -1,0 +1,261 @@
+{
+  "kind": "page",
+  "id": "Service",
+  "name": "Service",
+  "file": "pages/service.lvpage",
+  "type": "screen",
+  "width": 320,
+  "height": 480,
+  "bgColor": "#000000",
+  "children": [
+    {
+      "id": "service_title",
+      "name": "service_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 8,
+      "w": 200,
+      "h": 24,
+      "text": "客房服务",
+      "style": {
+        "textColor": "#ffffff",
+        "fontSize": 18,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "service_sub",
+      "name": "service_sub",
+      "type": "label",
+      "kind": "widget",
+      "x": 190,
+      "y": 8,
+      "w": 120,
+      "h": 24,
+      "text": "房态 · 入住",
+      "style": {
+        "textColor": "#00c853",
+        "fontSize": 14,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "dnd_hint",
+      "name": "dnd_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 40,
+      "w": 200,
+      "h": 26,
+      "text": "免打扰 · 已关闭",
+      "style": {
+        "textColor": "#a0a0a0",
+        "fontSize": 14,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "dnd_switch",
+      "name": "dnd_switch",
+      "type": "switch",
+      "kind": "widget",
+      "x": 220,
+      "y": 38,
+      "w": 90,
+      "h": 30,
+      "style": {
+        "backgroundColor": "#333333",
+        "textColor": "#ffffff",
+        "radius": 15
+      },
+      "children": []
+    },
+    {
+      "id": "clean_hint",
+      "name": "clean_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 78,
+      "w": 200,
+      "h": 26,
+      "text": "请即扫 · 未预约",
+      "style": {
+        "textColor": "#a0a0a0",
+        "fontSize": 14,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "clean_switch",
+      "name": "clean_switch",
+      "type": "switch",
+      "kind": "widget",
+      "x": 220,
+      "y": 76,
+      "w": 90,
+      "h": 30,
+      "style": {
+        "backgroundColor": "#333333",
+        "textColor": "#ffffff",
+        "radius": 15
+      },
+      "children": []
+    },
+    {
+      "id": "eco_hint",
+      "name": "eco_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 116,
+      "w": 200,
+      "h": 26,
+      "text": "节能 · 已关闭",
+      "style": {
+        "textColor": "#a0a0a0",
+        "fontSize": 14,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "eco_switch",
+      "name": "eco_switch",
+      "type": "switch",
+      "kind": "widget",
+      "x": 220,
+      "y": 114,
+      "w": 90,
+      "h": 30,
+      "style": {
+        "backgroundColor": "#333333",
+        "textColor": "#ffffff",
+        "radius": 15
+      },
+      "children": []
+    },
+    {
+      "id": "door_hint",
+      "name": "door_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 154,
+      "w": 200,
+      "h": 26,
+      "text": "门铃 · 待机",
+      "style": {
+        "textColor": "#a0a0a0",
+        "fontSize": 14,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "door_device",
+      "name": "door_device",
+      "type": "device",
+      "kind": "widget",
+      "x": 214,
+      "y": 148,
+      "w": 96,
+      "h": 100,
+      "style": {
+        "backgroundColor": "#111111",
+        "borderColor": "#333333",
+        "borderWidth": 1,
+        "radius": 10
+      },
+      "device": "door",
+      "state": "stopped",
+      "tips": "门设备卡片，门铃按钮调 ui.device_state(\"door_device\",\"running\")",
+      "children": []
+    },
+    {
+      "id": "doorbell_btn",
+      "name": "doorbell_btn",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 260,
+      "w": 148,
+      "h": 48,
+      "text": "☎ 呼叫门铃",
+      "style": {
+        "backgroundColor": "#1a1a1a",
+        "textColor": "#ffffff",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#333333",
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "sos_btn",
+      "name": "sos_btn",
+      "type": "button",
+      "kind": "widget",
+      "x": 162,
+      "y": 260,
+      "w": 148,
+      "h": 48,
+      "text": "⚠ 呼叫前台",
+      "style": {
+        "backgroundColor": "#ff1744",
+        "textColor": "#ffffff",
+        "radius": 10,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "sos_hint",
+      "name": "sos_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 316,
+      "w": 300,
+      "h": 22,
+      "text": "长按呼叫前台 · 请谨慎操作",
+      "style": {
+        "textColor": "#a0a0a0",
+        "fontSize": 12,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_back_service",
+      "name": "nav_back_service",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 438,
+      "w": 300,
+      "h": 34,
+      "text": "← 返回总览",
+      "style": {
+        "backgroundColor": "#1a1a1a",
+        "textColor": "#a0a0a0",
+        "radius": 8,
+        "fontSize": 14
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

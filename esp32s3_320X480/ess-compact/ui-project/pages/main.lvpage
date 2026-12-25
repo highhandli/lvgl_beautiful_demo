@@ -1,0 +1,427 @@
+{
+  "kind": "page",
+  "id": "Main",
+  "name": "Main",
+  "file": "pages/main.lvpage",
+  "type": "screen",
+  "width": 320,
+  "height": 480,
+  "bgColor": "#f7f7f5",
+  "children": [
+    {
+      "id": "brand_bar",
+      "name": "brand_bar",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 12,
+      "w": 300,
+      "h": 24,
+      "text": "储充运营台 · 站点总览",
+      "style": {
+        "textColor": "#18181b",
+        "fontSize": 17,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "site_line",
+      "name": "site_line",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 38,
+      "w": 300,
+      "h": 16,
+      "text": "城北枢纽站 · 8 枪口在线",
+      "style": {
+        "textColor": "#71717a",
+        "fontSize": 12,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "hero_card",
+      "name": "hero_card",
+      "type": "container",
+      "kind": "widget",
+      "x": 10,
+      "y": 62,
+      "w": 300,
+      "h": 108,
+      "style": {
+        "bgColor": "#ffffff",
+        "radius": 12,
+        "borderWidth": 1,
+        "borderColor": "#e4e4e7"
+      },
+      "children": [
+        {
+          "id": "hero_label",
+          "name": "hero_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 14,
+          "y": 12,
+          "w": 150,
+          "h": 16,
+          "text": "今日充电电量",
+          "style": {
+            "textColor": "#71717a",
+            "fontSize": 12,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "hero_value",
+          "name": "hero_value",
+          "type": "label",
+          "kind": "widget",
+          "x": 14,
+          "y": 34,
+          "w": 160,
+          "h": 38,
+          "text": "2,486 kWh",
+          "style": {
+            "textColor": "#18181b",
+            "fontSize": 26,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "hero_sub",
+          "name": "hero_sub",
+          "type": "label",
+          "kind": "widget",
+          "x": 14,
+          "y": 78,
+          "w": 170,
+          "h": 16,
+          "text": "订单 64 笔 · 服务费 ¥1,320",
+          "style": {
+            "textColor": "#71717a",
+            "fontSize": 12,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "hero_soc_arc",
+          "name": "hero_soc_arc",
+          "type": "meter",
+          "kind": "widget",
+          "x": 196,
+          "y": 16,
+          "w": 92,
+          "h": 92,
+          "value": 72.0,
+          "style": {
+            "textColor": "#2563eb",
+            "fontSize": 14
+          },
+          "children": []
+        },
+        {
+          "id": "arc_label",
+          "name": "arc_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 214,
+          "y": 44,
+          "w": 56,
+          "h": 20,
+          "text": "SOC 72%",
+          "style": {
+            "textColor": "#2563eb",
+            "fontSize": 13,
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "kpi_row",
+      "name": "kpi_row",
+      "type": "container",
+      "kind": "widget",
+      "x": 10,
+      "y": 180,
+      "w": 300,
+      "h": 68,
+      "style": {
+        "bgColor": "#ffffff",
+        "radius": 12,
+        "borderWidth": 1,
+        "borderColor": "#e4e4e7"
+      },
+      "children": [
+        {
+          "id": "kpi_gun",
+          "name": "kpi_gun",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 10,
+          "w": 130,
+          "h": 16,
+          "text": "可用枪口 6/8",
+          "style": {
+            "textColor": "#18181b",
+            "fontSize": 13,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_gun_bar",
+          "name": "kpi_gun_bar",
+          "type": "bar",
+          "kind": "widget",
+          "x": 12,
+          "y": 32,
+          "w": 130,
+          "h": 18,
+          "value": 75.0,
+          "style": {
+            "bgColor": "#e4e4e7",
+            "textColor": "#2563eb"
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_power",
+          "name": "kpi_power",
+          "type": "label",
+          "kind": "widget",
+          "x": 158,
+          "y": 10,
+          "w": 130,
+          "h": 16,
+          "text": "实时功率 186 kW",
+          "style": {
+            "textColor": "#18181b",
+            "fontSize": 13,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_power_bar",
+          "name": "kpi_power_bar",
+          "type": "bar",
+          "kind": "widget",
+          "x": 158,
+          "y": 32,
+          "w": 130,
+          "h": 18,
+          "value": 62.0,
+          "style": {
+            "bgColor": "#e4e4e7",
+            "textColor": "#18181b"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "entry_row",
+      "name": "entry_row",
+      "type": "container",
+      "kind": "widget",
+      "x": 10,
+      "y": 258,
+      "w": 300,
+      "h": 58,
+      "style": {
+        "bgColor": "#ffffff",
+        "radius": 12,
+        "borderWidth": 1,
+        "borderColor": "#e4e4e7"
+      },
+      "children": [
+        {
+          "id": "btn_quick_dispatch",
+          "name": "btn_quick_dispatch",
+          "type": "button",
+          "kind": "widget",
+          "x": 12,
+          "y": 12,
+          "w": 130,
+          "h": 34,
+          "text": "▶ 功率调度",
+          "style": {
+            "bgColor": "#2563eb",
+            "textColor": "#ffffff",
+            "fontSize": 14,
+            "radius": 8
+          },
+          "children": []
+        },
+        {
+          "id": "btn_quick_alarm",
+          "name": "btn_quick_alarm",
+          "type": "button",
+          "kind": "widget",
+          "x": 158,
+          "y": 12,
+          "w": 130,
+          "h": 34,
+          "text": "⚠ 告警处理",
+          "style": {
+            "bgColor": "#ffffff",
+            "textColor": "#b45309",
+            "fontSize": 14,
+            "radius": 8,
+            "borderWidth": 1,
+            "borderColor": "#f59e0b",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "trend_card",
+      "name": "trend_card",
+      "type": "container",
+      "kind": "widget",
+      "x": 10,
+      "y": 326,
+      "w": 300,
+      "h": 98,
+      "style": {
+        "bgColor": "#ffffff",
+        "radius": 12,
+        "borderWidth": 1,
+        "borderColor": "#e4e4e7"
+      },
+      "children": [
+        {
+          "id": "trend_title",
+          "name": "trend_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 8,
+          "w": 200,
+          "h": 16,
+          "text": "近 6 小时功率曲线",
+          "style": {
+            "textColor": "#71717a",
+            "fontSize": 12,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "power_chart",
+          "name": "power_chart",
+          "type": "chart",
+          "kind": "widget",
+          "x": 12,
+          "y": 28,
+          "w": 276,
+          "h": 62,
+          "text": "功率",
+          "style": {
+            "bgColor": "#ffffff",
+            "textColor": "#2563eb"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "nav_terminals",
+      "name": "nav_terminals",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 432,
+      "w": 68,
+      "h": 38,
+      "text": "枪口",
+      "style": {
+        "bgColor": "#eef2ff",
+        "textColor": "#2563eb",
+        "fontSize": 14,
+        "radius": 8
+      },
+      "anim": {
+        "target": "Terminals"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_dispatch",
+      "name": "nav_dispatch",
+      "type": "button",
+      "kind": "widget",
+      "x": 84,
+      "y": 432,
+      "w": 68,
+      "h": 38,
+      "text": "调度",
+      "style": {
+        "bgColor": "#eef2ff",
+        "textColor": "#2563eb",
+        "fontSize": 14,
+        "radius": 8
+      },
+      "anim": {
+        "target": "Dispatch"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_storage",
+      "name": "nav_storage",
+      "type": "button",
+      "kind": "widget",
+      "x": 158,
+      "y": 432,
+      "w": 68,
+      "h": 38,
+      "text": "储能",
+      "style": {
+        "bgColor": "#eef2ff",
+        "textColor": "#2563eb",
+        "fontSize": 14,
+        "radius": 8
+      },
+      "anim": {
+        "target": "Storage"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_billing",
+      "name": "nav_billing",
+      "type": "button",
+      "kind": "widget",
+      "x": 232,
+      "y": 432,
+      "w": 78,
+      "h": 38,
+      "text": "对账",
+      "style": {
+        "bgColor": "#18181b",
+        "textColor": "#ffffff",
+        "fontSize": 14,
+        "radius": 8
+      },
+      "anim": {
+        "target": "Billing"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": true,
+  "aiGenerated": true
+}

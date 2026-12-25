@@ -1,0 +1,353 @@
+{
+  "kind": "page",
+  "id": "Main",
+  "name": "Main",
+  "file": "pages/main.lvpage",
+  "type": "screen",
+  "width": 800,
+  "height": 480,
+  "bgColor": "#20272A",
+  "children": [
+    {
+      "id": "brand_title",
+      "name": "brand_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 12,
+      "w": 300,
+      "h": 36,
+      "text": "★ 全屋智能控制台",
+      "style": {
+        "textColor": "#F8FAF9",
+        "fontSize": 24,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "online_pill",
+      "name": "online_pill",
+      "type": "label",
+      "kind": "widget",
+      "x": 560,
+      "y": 14,
+      "w": 224,
+      "h": 32,
+      "text": "● 在线 6 设备 · 09:41",
+      "style": {
+        "bgColor": "#141A1C",
+        "textColor": "#FFCA3A",
+        "fontSize": 15,
+        "radius": 3,
+        "borderWidth": 1,
+        "borderColor": "#576166",
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "kpi_temp",
+      "name": "kpi_temp",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 16,
+      "y": 60,
+      "w": 184,
+      "h": 100,
+      "text": "客厅温度 24 ℃",
+      "style": {
+        "bgColor": "#141A1C",
+        "textColor": "#FFCA3A",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166",
+        "fontSize": 17
+      },
+      "children": []
+    },
+    {
+      "id": "kpi_air",
+      "name": "kpi_air",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 212,
+      "y": 60,
+      "w": 184,
+      "h": 100,
+      "text": "空气质量优 · PM2.5 12",
+      "style": {
+        "bgColor": "#141A1C",
+        "textColor": "#7BE38C",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166",
+        "fontSize": 17
+      },
+      "children": []
+    },
+    {
+      "id": "kpi_power",
+      "name": "kpi_power",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 408,
+      "y": 60,
+      "w": 184,
+      "h": 100,
+      "text": "实时功率 1.6 kW",
+      "style": {
+        "bgColor": "#141A1C",
+        "textColor": "#EF3E50",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166",
+        "fontSize": 17
+      },
+      "children": []
+    },
+    {
+      "id": "kpi_guard",
+      "name": "kpi_guard",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 604,
+      "y": 60,
+      "w": 180,
+      "h": 100,
+      "text": "安防状态已布防",
+      "style": {
+        "bgColor": "#141A1C",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166",
+        "fontSize": 17
+      },
+      "children": []
+    },
+    {
+      "id": "arc_power",
+      "name": "arc_power",
+      "type": "meter",
+      "kind": "widget",
+      "x": 16,
+      "y": 176,
+      "w": 130,
+      "h": 130,
+      "value": 68.0,
+      "style": {
+        "textColor": "#FFCA3A",
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "arc_caption",
+      "name": "arc_caption",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 310,
+      "w": 130,
+      "h": 24,
+      "text": "负载 68%",
+      "style": {
+        "textColor": "#AAB4B7",
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "panel_quick",
+      "name": "panel_quick",
+      "type": "container",
+      "kind": "widget",
+      "x": 160,
+      "y": 176,
+      "w": 300,
+      "h": 158,
+      "style": {
+        "bgColor": "#141A1C",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166"
+      },
+      "children": [
+        {
+          "id": "switch_master_all",
+          "name": "switch_master_all",
+          "type": "led",
+          "kind": "widget",
+          "x": 16,
+          "y": 20,
+          "w": 56,
+          "h": 30,
+          "text": "全屋总开关",
+          "checked": true,
+          "style": {
+            "textColor": "#F8FAF9",
+            "fontSize": 15
+          },
+          "children": []
+        },
+        {
+          "id": "switch_night_guard",
+          "name": "switch_night_guard",
+          "type": "led",
+          "kind": "widget",
+          "x": 16,
+          "y": 70,
+          "w": 56,
+          "h": 30,
+          "text": "夜间守卫",
+          "style": {
+            "textColor": "#F8FAF9",
+            "fontSize": 15
+          },
+          "children": []
+        },
+        {
+          "id": "guard_label",
+          "name": "guard_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 90,
+          "y": 70,
+          "w": 196,
+          "h": 30,
+          "text": "夜间守卫 · 未布防",
+          "style": {
+            "textColor": "#AAB4B7",
+            "fontSize": 14
+          },
+          "children": []
+        },
+        {
+          "id": "hint_line",
+          "name": "hint_line",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 112,
+          "w": 270,
+          "h": 28,
+          "text": "● 全屋总开关 · 已开启",
+          "style": {
+            "textColor": "#FFCA3A",
+            "fontSize": 14
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "chart_power",
+      "name": "chart_power",
+      "type": "chart",
+      "kind": "widget",
+      "x": 476,
+      "y": 176,
+      "w": 308,
+      "h": 158,
+      "text": "24 小时功率趋势",
+      "style": {
+        "bgColor": "#141A1C",
+        "textColor": "#FFCA3A",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "nav_rooms",
+      "name": "nav_rooms",
+      "type": "button",
+      "kind": "widget",
+      "x": 170,
+      "y": 414,
+      "w": 146,
+      "h": 52,
+      "text": "房间控制",
+      "style": {
+        "bgColor": "#3B4448",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 17
+      },
+      "anim": {
+        "target": "Rooms"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_scene",
+      "name": "nav_scene",
+      "type": "button",
+      "kind": "widget",
+      "x": 324,
+      "y": 414,
+      "w": 146,
+      "h": 52,
+      "text": "情景",
+      "style": {
+        "bgColor": "#3B4448",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 17
+      },
+      "anim": {
+        "target": "Scene"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_alarm",
+      "name": "nav_alarm",
+      "type": "button",
+      "kind": "widget",
+      "x": 478,
+      "y": 414,
+      "w": 146,
+      "h": 52,
+      "text": "告警",
+      "style": {
+        "bgColor": "#3B4448",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 17
+      },
+      "anim": {
+        "target": "Alarm"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_settings",
+      "name": "nav_settings",
+      "type": "button",
+      "kind": "widget",
+      "x": 632,
+      "y": 414,
+      "w": 152,
+      "h": 52,
+      "text": "设置",
+      "style": {
+        "bgColor": "#3B4448",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 17
+      },
+      "anim": {
+        "target": "Settings"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": true,
+  "aiGenerated": true
+}

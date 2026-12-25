@@ -1,0 +1,237 @@
+{
+  "kind": "page",
+  "id": "Plan",
+  "name": "Plan",
+  "file": "pages/plan.lvpage",
+  "type": "screen",
+  "width": 240,
+  "height": 320,
+  "bgColor": "#111a14",
+  "children": [
+    {
+      "id": "plan_title",
+      "name": "plan_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 8,
+      "w": 120,
+      "h": 26,
+      "text": "灌溉计划",
+      "style": {
+        "textColor": "#e8f0e4",
+        "fontSize": 18,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_back_plan",
+      "name": "btn_back_plan",
+      "type": "button",
+      "kind": "widget",
+      "x": 186,
+      "y": 8,
+      "w": 44,
+      "h": 24,
+      "text": "←返回",
+      "style": {
+        "backgroundColor": "#1a241d",
+        "textColor": "#9db29a",
+        "radius": 6,
+        "fontSize": 11
+      },
+      "children": []
+    },
+    {
+      "id": "auto_state",
+      "name": "auto_state",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 40,
+      "w": 140,
+      "h": 20,
+      "text": "自动灌溉 · 开",
+      "style": {
+        "textColor": "#a3e635",
+        "fontSize": 13,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "auto_switch",
+      "name": "auto_switch",
+      "type": "switch",
+      "kind": "widget",
+      "x": 176,
+      "y": 40,
+      "w": 50,
+      "h": 26,
+      "checked": true,
+      "style": {
+        "bgColor": "#2c3a2f",
+        "textColor": "#4ade80"
+      },
+      "children": []
+    },
+    {
+      "id": "plan_time",
+      "name": "plan_time",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 74,
+      "w": 104,
+      "h": 34,
+      "text": "06:30",
+      "options": [
+        "05:30",
+        "06:30",
+        "07:30",
+        "18:30"
+      ],
+      "style": {
+        "bgColor": "#1a241d",
+        "textColor": "#e8f0e4",
+        "fontSize": 12,
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#2c3a2f"
+      },
+      "children": []
+    },
+    {
+      "id": "plan_dur",
+      "name": "plan_dur",
+      "type": "spinbox",
+      "kind": "widget",
+      "x": 126,
+      "y": 74,
+      "w": 104,
+      "h": 34,
+      "value": 18.0,
+      "style": {
+        "bgColor": "#1a241d",
+        "textColor": "#e8f0e4",
+        "fontSize": 12,
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#2c3a2f"
+      },
+      "valueKey": "plan_dur_value",
+      "children": []
+    },
+    {
+      "id": "plan_dur_value",
+      "name": "plan_dur_value",
+      "type": "label",
+      "kind": "widget",
+      "x": 126,
+      "y": 112,
+      "w": 104,
+      "h": 16,
+      "text": "18 分钟",
+      "style": {
+        "textColor": "#a3e635",
+        "fontSize": 11,
+        "textAlign": "center"
+      },
+      "readOnly": true,
+      "children": []
+    },
+    {
+      "id": "plan_summary",
+      "name": "plan_summary",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 10,
+      "y": 132,
+      "w": 220,
+      "h": 30,
+      "text": "每日 2 次 · 共 36 分钟",
+      "style": {
+        "backgroundColor": "#1f2e22",
+        "textColor": "#9db29a",
+        "radius": 8,
+        "fontSize": 11,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "plan_tip",
+      "name": "plan_tip",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 166,
+      "w": 220,
+      "h": 16,
+      "style": {
+        "textColor": "#4ade80",
+        "fontSize": 11,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_auto_on",
+      "name": "btn_auto_on",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 188,
+      "w": 106,
+      "h": 34,
+      "text": "启用自动",
+      "style": {
+        "backgroundColor": "#2c4a33",
+        "textColor": "#e8f0e4",
+        "radius": 8,
+        "fontSize": 12
+      },
+      "children": []
+    },
+    {
+      "id": "btn_auto_off",
+      "name": "btn_auto_off",
+      "type": "button",
+      "kind": "widget",
+      "x": 124,
+      "y": 188,
+      "w": 106,
+      "h": 34,
+      "text": "关闭自动",
+      "style": {
+        "backgroundColor": "#2c4a33",
+        "textColor": "#e8f0e4",
+        "radius": 8,
+        "fontSize": 12
+      },
+      "children": []
+    },
+    {
+      "id": "btn_save_plan",
+      "name": "btn_save_plan",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 240,
+      "w": 220,
+      "h": 40,
+      "text": "✓ 保存计划",
+      "style": {
+        "backgroundColor": "#4ade80",
+        "textColor": "#111a14",
+        "radius": 10,
+        "fontSize": 15
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

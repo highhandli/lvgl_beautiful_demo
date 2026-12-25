@@ -1,0 +1,273 @@
+{
+  "kind": "page",
+  "id": "Zone",
+  "name": "Zone",
+  "file": "pages/zone.lvpage",
+  "type": "screen",
+  "width": 240,
+  "height": 320,
+  "bgColor": "#111a14",
+  "children": [
+    {
+      "id": "zone_title",
+      "name": "zone_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 8,
+      "w": 120,
+      "h": 26,
+      "text": "阀区控制",
+      "style": {
+        "textColor": "#e8f0e4",
+        "fontSize": 18,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_back_zone",
+      "name": "btn_back_zone",
+      "type": "button",
+      "kind": "widget",
+      "x": 186,
+      "y": 8,
+      "w": 44,
+      "h": 24,
+      "text": "←返回",
+      "style": {
+        "backgroundColor": "#1a241d",
+        "textColor": "#9db29a",
+        "radius": 6,
+        "fontSize": 11
+      },
+      "children": []
+    },
+    {
+      "id": "valve_a",
+      "name": "valve_a",
+      "type": "device",
+      "kind": "widget",
+      "x": 14,
+      "y": 42,
+      "w": 98,
+      "h": 104,
+      "text": "阀区A",
+      "device": "wc_336b539db2",
+      "state": "running",
+      "tips": "启动按钮调 ui.device_state(valve_a,run)；停止调 stop；复位调 reset",
+      "children": []
+    },
+    {
+      "id": "valve_b",
+      "name": "valve_b",
+      "type": "device",
+      "kind": "widget",
+      "x": 128,
+      "y": 42,
+      "w": 98,
+      "h": 104,
+      "text": "阀区B",
+      "device": "wc_336b539db2",
+      "state": "stopped",
+      "tips": "启动按钮调 ui.device_state(valve_b,run)；停止调 stop；复位调 reset",
+      "children": []
+    },
+    {
+      "id": "valve_a_state",
+      "name": "valve_a_state",
+      "type": "label",
+      "kind": "widget",
+      "x": 14,
+      "y": 150,
+      "w": 98,
+      "h": 16,
+      "text": "● 运行中",
+      "style": {
+        "textColor": "#4ade80",
+        "fontSize": 11,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "valve_b_state",
+      "name": "valve_b_state",
+      "type": "label",
+      "kind": "widget",
+      "x": 128,
+      "y": 150,
+      "w": 98,
+      "h": 16,
+      "text": "○ 已关闭",
+      "style": {
+        "textColor": "#9db29a",
+        "fontSize": 11,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "flow_value",
+      "name": "flow_value",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 170,
+      "w": 100,
+      "h": 18,
+      "text": "流量 60 %",
+      "style": {
+        "textColor": "#a3e635",
+        "fontSize": 12,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "flow_bar",
+      "name": "flow_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 10,
+      "y": 190,
+      "w": 220,
+      "h": 14,
+      "value": 60.0,
+      "style": {
+        "textColor": "#a3e635",
+        "bgColor": "#1a241d",
+        "radius": 6
+      },
+      "children": []
+    },
+    {
+      "id": "flow_slider",
+      "name": "flow_slider",
+      "type": "slider",
+      "kind": "widget",
+      "x": 10,
+      "y": 210,
+      "w": 220,
+      "h": 20,
+      "value": 60.0,
+      "style": {
+        "textColor": "#4ade80",
+        "bgColor": "#2c3a2f"
+      },
+      "valueKey": "flow_value",
+      "children": []
+    },
+    {
+      "id": "btn_zone_a_start",
+      "name": "btn_zone_a_start",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 240,
+      "w": 68,
+      "h": 34,
+      "text": "A启动",
+      "style": {
+        "backgroundColor": "#4ade80",
+        "textColor": "#111a14",
+        "radius": 8,
+        "fontSize": 12
+      },
+      "children": []
+    },
+    {
+      "id": "btn_zone_a_stop",
+      "name": "btn_zone_a_stop",
+      "type": "button",
+      "kind": "widget",
+      "x": 86,
+      "y": 240,
+      "w": 68,
+      "h": 34,
+      "text": "A停止",
+      "style": {
+        "backgroundColor": "#fbbf24",
+        "textColor": "#111a14",
+        "radius": 8,
+        "fontSize": 12
+      },
+      "children": []
+    },
+    {
+      "id": "btn_zone_a_reset",
+      "name": "btn_zone_a_reset",
+      "type": "button",
+      "kind": "widget",
+      "x": 162,
+      "y": 240,
+      "w": 68,
+      "h": 34,
+      "text": "A复位",
+      "style": {
+        "backgroundColor": "#2c4a33",
+        "textColor": "#e8f0e4",
+        "radius": 8,
+        "fontSize": 12
+      },
+      "children": []
+    },
+    {
+      "id": "btn_zone_b_start",
+      "name": "btn_zone_b_start",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 280,
+      "w": 68,
+      "h": 34,
+      "text": "B启动",
+      "style": {
+        "backgroundColor": "#4ade80",
+        "textColor": "#111a14",
+        "radius": 8,
+        "fontSize": 12
+      },
+      "children": []
+    },
+    {
+      "id": "btn_zone_b_stop",
+      "name": "btn_zone_b_stop",
+      "type": "button",
+      "kind": "widget",
+      "x": 86,
+      "y": 280,
+      "w": 68,
+      "h": 34,
+      "text": "B停止",
+      "style": {
+        "backgroundColor": "#fbbf24",
+        "textColor": "#111a14",
+        "radius": 8,
+        "fontSize": 12
+      },
+      "children": []
+    },
+    {
+      "id": "btn_zone_b_reset",
+      "name": "btn_zone_b_reset",
+      "type": "button",
+      "kind": "widget",
+      "x": 162,
+      "y": 280,
+      "w": 68,
+      "h": 34,
+      "text": "B复位",
+      "style": {
+        "backgroundColor": "#2c4a33",
+        "textColor": "#e8f0e4",
+        "radius": 8,
+        "fontSize": 12
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

@@ -1,0 +1,174 @@
+{
+  "kind": "page",
+  "id": "Trend",
+  "name": "Trend",
+  "file": "pages/trend.lvpage",
+  "type": "screen",
+  "width": 240,
+  "height": 320,
+  "bgColor": "#10171D",
+  "children": [
+    {
+      "id": "trend_title",
+      "name": "trend_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 10,
+      "w": 150,
+      "h": 20,
+      "text": "负荷趋势",
+      "style": {
+        "textColor": "#F5FAFC",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "btn_trend_back",
+      "name": "btn_trend_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 184,
+      "y": 8,
+      "w": 46,
+      "h": 24,
+      "text": "◀ 返回",
+      "style": {
+        "backgroundColor": "#263B48",
+        "textColor": "#92A1AA",
+        "radius": 6,
+        "fontSize": 11
+      },
+      "children": []
+    },
+    {
+      "id": "trend_chart",
+      "name": "trend_chart",
+      "type": "chart",
+      "kind": "widget",
+      "x": 10,
+      "y": 40,
+      "w": 220,
+      "h": 130,
+      "text": "近 24 小时负荷",
+      "style": {
+        "backgroundColor": "#263B48",
+        "textColor": "#42C7EA",
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#3F4E59"
+      },
+      "children": []
+    },
+    {
+      "id": "trend_note",
+      "name": "trend_note",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 178,
+      "w": 220,
+      "h": 20,
+      "text": "本周 6,420 kWh ↓4.6%",
+      "style": {
+        "textColor": "#92A1AA",
+        "fontSize": 12
+      },
+      "children": []
+    },
+    {
+      "id": "btn_day",
+      "name": "btn_day",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 204,
+      "w": 104,
+      "h": 32,
+      "text": "日视图",
+      "style": {
+        "backgroundColor": "#263B48",
+        "textColor": "#F5FAFC",
+        "radius": 6,
+        "fontSize": 12
+      },
+      "children": []
+    },
+    {
+      "id": "btn_week",
+      "name": "btn_week",
+      "type": "button",
+      "kind": "widget",
+      "x": 126,
+      "y": 204,
+      "w": 104,
+      "h": 32,
+      "text": "周视图",
+      "style": {
+        "backgroundColor": "#42C7EA",
+        "textColor": "#10171D",
+        "radius": 6,
+        "fontSize": 12
+      },
+      "children": []
+    },
+    {
+      "id": "peak_label",
+      "name": "peak_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 246,
+      "w": 150,
+      "h": 20,
+      "text": "● 错峰已启用",
+      "style": {
+        "textColor": "#5FD69A",
+        "fontSize": 12
+      },
+      "children": []
+    },
+    {
+      "id": "peak_switch",
+      "name": "peak_switch",
+      "type": "switch",
+      "kind": "widget",
+      "x": 168,
+      "y": 244,
+      "w": 50,
+      "h": 24,
+      "checked": true,
+      "style": {
+        "backgroundColor": "#263B48",
+        "textColor": "#42C7EA",
+        "radius": 12
+      },
+      "children": []
+    },
+    {
+      "id": "nav_main_from_trend",
+      "name": "nav_main_from_trend",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 274,
+      "w": 220,
+      "h": 24,
+      "text": "回总览 ▶",
+      "style": {
+        "backgroundColor": "#2C6B82",
+        "textColor": "#F5FAFC",
+        "radius": 4,
+        "fontSize": 10
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

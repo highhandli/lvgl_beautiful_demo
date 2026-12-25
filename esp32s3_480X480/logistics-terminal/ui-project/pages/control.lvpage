@@ -1,0 +1,289 @@
+{
+  "kind": "page",
+  "id": "Control",
+  "name": "Control",
+  "file": "pages/control.lvpage",
+  "type": "screen",
+  "width": 480,
+  "height": 480,
+  "bgColor": "#F4F5F5",
+  "children": [
+    {
+      "id": "ctrl_title",
+      "name": "ctrl_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 12,
+      "w": 448,
+      "h": 32,
+      "text": "设备控制台 · 分拣线 A",
+      "style": {
+        "fontSize": 18,
+        "textColor": "#20282C",
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "agv_c2",
+      "name": "agv_c2",
+      "type": "device",
+      "kind": "widget",
+      "x": 16,
+      "y": 52,
+      "w": 96,
+      "h": 100,
+      "device": "agv_cart",
+      "state": "stopped",
+      "tips": "AGV小车：启动/停止/复位按钮调 ui.device_state(id,\"running\"/\"stopped\"/\"reset\")",
+      "children": []
+    },
+    {
+      "id": "btn_agv_start",
+      "name": "btn_agv_start",
+      "type": "button",
+      "kind": "widget",
+      "x": 128,
+      "y": 52,
+      "w": 104,
+      "h": 44,
+      "text": "▶ 启动",
+      "style": {
+        "bgColor": "#2E8B57",
+        "textColor": "#FFFFFF",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "btn_agv_stop",
+      "name": "btn_agv_stop",
+      "type": "button",
+      "kind": "widget",
+      "x": 244,
+      "y": 52,
+      "w": 104,
+      "h": 44,
+      "text": "■ 停止",
+      "style": {
+        "bgColor": "#C0392B",
+        "textColor": "#FFFFFF",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "btn_agv_reset",
+      "name": "btn_agv_reset",
+      "type": "button",
+      "kind": "widget",
+      "x": 360,
+      "y": 52,
+      "w": 104,
+      "h": 44,
+      "text": " 复位",
+      "style": {
+        "bgColor": "#7A8489",
+        "textColor": "#FFFFFF",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "conveyor_c",
+      "name": "conveyor_c",
+      "type": "device",
+      "kind": "widget",
+      "x": 16,
+      "y": 164,
+      "w": 96,
+      "h": 100,
+      "device": "conveyor",
+      "state": "running",
+      "tips": "输送带：启动/停止/复位由右侧按钮驱动 ui.device_state",
+      "children": []
+    },
+    {
+      "id": "btn_conveyor_start",
+      "name": "btn_conveyor_start",
+      "type": "button",
+      "kind": "widget",
+      "x": 128,
+      "y": 164,
+      "w": 104,
+      "h": 44,
+      "text": "▶ 启动",
+      "style": {
+        "bgColor": "#2E8B57",
+        "textColor": "#FFFFFF",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "btn_conveyor_stop",
+      "name": "btn_conveyor_stop",
+      "type": "button",
+      "kind": "widget",
+      "x": 244,
+      "y": 164,
+      "w": 104,
+      "h": 44,
+      "text": "■ 停止",
+      "style": {
+        "bgColor": "#C0392B",
+        "textColor": "#FFFFFF",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "btn_conveyor_reset",
+      "name": "btn_conveyor_reset",
+      "type": "button",
+      "kind": "widget",
+      "x": 360,
+      "y": 164,
+      "w": 104,
+      "h": 44,
+      "text": " 复位",
+      "style": {
+        "bgColor": "#7A8489",
+        "textColor": "#FFFFFF",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "robot_arm_c",
+      "name": "robot_arm_c",
+      "type": "device",
+      "kind": "widget",
+      "x": 16,
+      "y": 276,
+      "w": 96,
+      "h": 100,
+      "device": "robot_arm",
+      "state": "running",
+      "tips": "机械臂：启动/停止/复位按钮驱动 ui.device_state(id,\"running\"/\"stopped\"/\"reset\")",
+      "children": []
+    },
+    {
+      "id": "btn_arm_start",
+      "name": "btn_arm_start",
+      "type": "button",
+      "kind": "widget",
+      "x": 128,
+      "y": 276,
+      "w": 104,
+      "h": 44,
+      "text": "▶ 启动",
+      "style": {
+        "bgColor": "#2E8B57",
+        "textColor": "#FFFFFF",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "btn_arm_stop",
+      "name": "btn_arm_stop",
+      "type": "button",
+      "kind": "widget",
+      "x": 244,
+      "y": 276,
+      "w": 104,
+      "h": 44,
+      "text": "■ 停止",
+      "style": {
+        "bgColor": "#C0392B",
+        "textColor": "#FFFFFF",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "btn_arm_reset",
+      "name": "btn_arm_reset",
+      "type": "button",
+      "kind": "widget",
+      "x": 360,
+      "y": 276,
+      "w": 104,
+      "h": 44,
+      "text": " 复位",
+      "style": {
+        "bgColor": "#7A8489",
+        "textColor": "#FFFFFF",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "speed_value",
+      "name": "speed_value",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 392,
+      "w": 80,
+      "h": 32,
+      "text": "65 %",
+      "style": {
+        "fontSize": 16,
+        "textColor": "#157E91",
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "speed_slider",
+      "name": "speed_slider",
+      "type": "slider",
+      "kind": "widget",
+      "x": 112,
+      "y": 394,
+      "w": 240,
+      "h": 28,
+      "value": 65.0,
+      "style": {
+        "bgColor": "#BEC5C8",
+        "borderColor": "#157E91",
+        "radius": 8
+      },
+      "valueKey": "speed",
+      "children": []
+    },
+    {
+      "id": "btn_control_back",
+      "name": "btn_control_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 360,
+      "y": 392,
+      "w": 104,
+      "h": 44,
+      "text": "← 返回",
+      "style": {
+        "bgColor": "#E4EEF0",
+        "textColor": "#20282C",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

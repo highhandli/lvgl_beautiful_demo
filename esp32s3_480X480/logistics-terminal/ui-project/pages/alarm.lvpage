@@ -1,0 +1,195 @@
+{
+  "kind": "page",
+  "id": "Alarm",
+  "name": "Alarm",
+  "file": "pages/alarm.lvpage",
+  "type": "screen",
+  "width": 480,
+  "height": 480,
+  "bgColor": "#F4F5F5",
+  "children": [
+    {
+      "id": "alarm_title",
+      "name": "alarm_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 12,
+      "w": 448,
+      "h": 32,
+      "text": "⚠ 异常上报中心",
+      "style": {
+        "fontSize": 18,
+        "textColor": "#C0392B",
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_list",
+      "name": "alarm_list",
+      "type": "container",
+      "kind": "widget",
+      "x": 16,
+      "y": 52,
+      "w": 448,
+      "h": 230,
+      "children": [
+        {
+          "id": "alarm_a",
+          "name": "alarm_a",
+          "type": "sensor_status",
+          "kind": "widget",
+          "x": 6,
+          "y": 6,
+          "w": 436,
+          "h": 46,
+          "text": "⚠ 卡料 · 输送线 B-02 · 08:12",
+          "style": {
+            "bgColor": "#F2E2E0",
+            "textColor": "#C0392B",
+            "fontSize": 14,
+            "radius": 6
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_b",
+          "name": "alarm_b",
+          "type": "sensor_status",
+          "kind": "widget",
+          "x": 6,
+          "y": 62,
+          "w": 436,
+          "h": 46,
+          "text": "⚠ 扫码枪离线 · 通道 A-01 · 08:30",
+          "style": {
+            "bgColor": "#FBF1DE",
+            "textColor": "#B8860B",
+            "fontSize": 14,
+            "radius": 6
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_c",
+          "name": "alarm_c",
+          "type": "sensor_status",
+          "kind": "widget",
+          "x": 6,
+          "y": 118,
+          "w": 436,
+          "h": 46,
+          "text": "⚠ 库位超容 · 区域 C-03 · 08:45",
+          "style": {
+            "bgColor": "#F2E2E0",
+            "textColor": "#C0392B",
+            "fontSize": 14,
+            "radius": 6
+          },
+          "children": []
+        },
+        {
+          "id": "alarm_status",
+          "name": "alarm_status",
+          "type": "label",
+          "kind": "widget",
+          "x": 6,
+          "y": 170,
+          "w": 436,
+          "h": 28,
+          "text": "共 3 条待处理异常",
+          "style": {
+            "fontSize": 14,
+            "textColor": "#737D82",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "style": {
+        "backgroundColor": "#ffffff",
+        "borderWidth": 1,
+        "borderColor": "#d5dbe3",
+        "radius": 8,
+        "textColor": "#1a5a7a"
+      }
+    },
+    {
+      "id": "alarm_bar",
+      "name": "alarm_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 16,
+      "y": 292,
+      "w": 448,
+      "h": 24,
+      "value": 75.0,
+      "style": {
+        "bgColor": "#E4EEF0",
+        "borderColor": "#C0392B",
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "btn_alarm_confirm",
+      "name": "btn_alarm_confirm",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 330,
+      "w": 216,
+      "h": 52,
+      "text": "✓ 确认处理",
+      "style": {
+        "bgColor": "#157E91",
+        "textColor": "#FFFFFF",
+        "radius": 10,
+        "fontSize": 17,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_alarm_ignore",
+      "name": "btn_alarm_ignore",
+      "type": "button",
+      "kind": "widget",
+      "x": 248,
+      "y": 330,
+      "w": 216,
+      "h": 52,
+      "text": "○ 忽略",
+      "style": {
+        "bgColor": "#E4EEF0",
+        "textColor": "#20282C",
+        "radius": 10,
+        "fontSize": 17,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_alarm_back",
+      "name": "btn_alarm_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 352,
+      "y": 404,
+      "w": 112,
+      "h": 48,
+      "text": "← 返回总览",
+      "style": {
+        "bgColor": "#E4EEF0",
+        "textColor": "#20282C",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

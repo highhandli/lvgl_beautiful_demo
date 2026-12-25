@@ -1,0 +1,479 @@
+{
+  "kind": "page",
+  "id": "Main",
+  "name": "Main",
+  "file": "pages/main.lvpage",
+  "type": "screen",
+  "width": 1024,
+  "height": 600,
+  "bgColor": "#20272A",
+  "children": [
+    {
+      "id": "brand",
+      "name": "brand",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 14,
+      "w": 380,
+      "h": 36,
+      "text": "绿芯环控 · 三号连栋温室",
+      "style": {
+        "textColor": "#F8FAF9",
+        "fontSize": 24,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "clock",
+      "name": "clock",
+      "type": "label",
+      "kind": "widget",
+      "x": 820,
+      "y": 16,
+      "w": 184,
+      "h": 32,
+      "text": "06:40  周四",
+      "style": {
+        "textColor": "#AAB4B7",
+        "fontSize": 16,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "online_pill",
+      "name": "online_pill",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 640,
+      "y": 14,
+      "w": 168,
+      "h": 34,
+      "text": "● 在线 6 台",
+      "style": {
+        "backgroundColor": "#2A3A2E",
+        "textColor": "#6FE38A",
+        "radius": 3,
+        "fontSize": 15,
+        "textAlign": "center",
+        "borderWidth": 1,
+        "borderColor": "#3E7A50"
+      },
+      "children": []
+    },
+    {
+      "id": "kpi_panel",
+      "name": "kpi_panel",
+      "type": "panel",
+      "kind": "widget",
+      "x": 20,
+      "y": 62,
+      "w": 984,
+      "h": 96,
+      "style": {
+        "bgColor": "#141A1C",
+        "radius": 4,
+        "borderWidth": 1,
+        "borderColor": "#576166"
+      },
+      "children": [
+        {
+          "id": "k1",
+          "name": "k1",
+          "type": "label",
+          "kind": "widget",
+          "x": 24,
+          "y": 12,
+          "w": 220,
+          "h": 26,
+          "text": "棚内气温",
+          "style": {
+            "textColor": "#AAB4B7",
+            "fontSize": 14,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "k1v",
+          "name": "k1v",
+          "type": "label",
+          "kind": "widget",
+          "x": 24,
+          "y": 40,
+          "w": 220,
+          "h": 44,
+          "text": "31.6 ℃",
+          "style": {
+            "textColor": "#FFCA3A",
+            "fontSize": 28,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "k2",
+          "name": "k2",
+          "type": "label",
+          "kind": "widget",
+          "x": 280,
+          "y": 12,
+          "w": 220,
+          "h": 26,
+          "text": "空气湿度",
+          "style": {
+            "textColor": "#AAB4B7",
+            "fontSize": 14,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "k2v",
+          "name": "k2v",
+          "type": "label",
+          "kind": "widget",
+          "x": 280,
+          "y": 40,
+          "w": 220,
+          "h": 44,
+          "text": "68 %RH",
+          "style": {
+            "textColor": "#7DD3FC",
+            "fontSize": 28,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "k3",
+          "name": "k3",
+          "type": "label",
+          "kind": "widget",
+          "x": 536,
+          "y": 12,
+          "w": 220,
+          "h": 26,
+          "text": "光照强度",
+          "style": {
+            "textColor": "#AAB4B7",
+            "fontSize": 14,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "k3v",
+          "name": "k3v",
+          "type": "label",
+          "kind": "widget",
+          "x": 536,
+          "y": 40,
+          "w": 220,
+          "h": 44,
+          "text": "42 klx",
+          "style": {
+            "textColor": "#F8FAF9",
+            "fontSize": 28,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "k4",
+          "name": "k4",
+          "type": "label",
+          "kind": "widget",
+          "x": 792,
+          "y": 12,
+          "w": 168,
+          "h": 26,
+          "text": "土壤墒情",
+          "style": {
+            "textColor": "#AAB4B7",
+            "fontSize": 14,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "k4v",
+          "name": "k4v",
+          "type": "label",
+          "kind": "widget",
+          "x": 792,
+          "y": 40,
+          "w": 168,
+          "h": 44,
+          "text": "23 %",
+          "style": {
+            "textColor": "#EF3E50",
+            "fontSize": 28,
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "zone_title",
+      "name": "zone_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 170,
+      "w": 300,
+      "h": 28,
+      "text": "◆ 棚区设备速览",
+      "style": {
+        "textColor": "#FFCA3A",
+        "fontSize": 17,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "dev_winch",
+      "name": "dev_winch",
+      "type": "device",
+      "kind": "widget",
+      "x": 20,
+      "y": 204,
+      "w": 150,
+      "h": 160,
+      "style": {
+        "bgColor": "#141A1C",
+        "borderColor": "#576166",
+        "borderWidth": 1,
+        "radius": 4
+      },
+      "device": "greenhouse_winch",
+      "state": "running",
+      "tips": "卷膜机：由环控页开/关/复位按钮驱动 ui.device_state(id,open/close/reset)",
+      "children": []
+    },
+    {
+      "id": "dev_fan",
+      "name": "dev_fan",
+      "type": "device",
+      "kind": "widget",
+      "x": 184,
+      "y": 204,
+      "w": 150,
+      "h": 160,
+      "style": {
+        "bgColor": "#141A1C",
+        "borderColor": "#3E7A50",
+        "borderWidth": 1,
+        "radius": 4
+      },
+      "device": "fan",
+      "state": "running",
+      "tips": "通风风机：由环控页启动/停止/复位按钮驱动",
+      "children": []
+    },
+    {
+      "id": "dev_valve",
+      "name": "dev_valve",
+      "type": "device",
+      "kind": "widget",
+      "x": 348,
+      "y": 204,
+      "w": 150,
+      "h": 160,
+      "style": {
+        "bgColor": "#141A1C",
+        "borderColor": "#576166",
+        "borderWidth": 1,
+        "radius": 4
+      },
+      "device": "irrigation_valve",
+      "state": "stopped",
+      "tips": "滴灌阀：由环控页开/关/复位按钮与开度滑块驱动",
+      "children": []
+    },
+    {
+      "id": "dev_light",
+      "name": "dev_light",
+      "type": "device",
+      "kind": "widget",
+      "x": 512,
+      "y": 204,
+      "w": 150,
+      "h": 160,
+      "style": {
+        "bgColor": "#141A1C",
+        "borderColor": "#576166",
+        "borderWidth": 1,
+        "radius": 4
+      },
+      "device": "light_dimmer",
+      "state": "stopped",
+      "tips": "补光灯：由环控页补光灯开关驱动 ui.device_state(id,on/off)",
+      "children": []
+    },
+    {
+      "id": "trend_small",
+      "name": "trend_small",
+      "type": "sensor_chart",
+      "kind": "widget",
+      "x": 676,
+      "y": 204,
+      "w": 328,
+      "h": 160,
+      "text": "24 小时气温曲线",
+      "style": {
+        "bgColor": "#141A1C",
+        "textColor": "#FFCA3A",
+        "borderWidth": 1,
+        "borderColor": "#576166",
+        "radius": 4,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "link_state",
+      "name": "link_state",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 20,
+      "y": 376,
+      "w": 500,
+      "h": 44,
+      "text": "● 联动自动 · 高温开湿帘",
+      "style": {
+        "backgroundColor": "#2A3A2E",
+        "textColor": "#6FE38A",
+        "radius": 3,
+        "fontSize": 16,
+        "textAlign": "center",
+        "borderWidth": 1,
+        "borderColor": "#3E7A50"
+      },
+      "children": []
+    },
+    {
+      "id": "sw_auto_link",
+      "name": "sw_auto_link",
+      "type": "switch",
+      "kind": "widget",
+      "x": 540,
+      "y": 380,
+      "w": 60,
+      "h": 34,
+      "text": "自动",
+      "checked": true,
+      "style": {
+        "textColor": "#F8FAF9",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "btn_estop",
+      "name": "btn_estop",
+      "type": "button",
+      "kind": "widget",
+      "x": 660,
+      "y": 376,
+      "w": 160,
+      "h": 48,
+      "text": "■ 紧急停止",
+      "style": {
+        "backgroundColor": "#EF3E50",
+        "textColor": "#F8FAF9",
+        "radius": 4,
+        "fontSize": 18,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_env",
+      "name": "nav_env",
+      "type": "button",
+      "kind": "widget",
+      "x": 20,
+      "y": 532,
+      "w": 238,
+      "h": 52,
+      "text": "▶ 环控设备",
+      "style": {
+        "backgroundColor": "#3A4A2E",
+        "textColor": "#F8FAF9",
+        "radius": 3,
+        "fontSize": 18
+      },
+      "anim": {
+        "target": "EnvControl"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_trend",
+      "name": "nav_trend",
+      "type": "button",
+      "kind": "widget",
+      "x": 270,
+      "y": 532,
+      "w": 238,
+      "h": 52,
+      "text": "▶ 昼夜曲线",
+      "style": {
+        "backgroundColor": "#2E3F4A",
+        "textColor": "#F8FAF9",
+        "radius": 3,
+        "fontSize": 18
+      },
+      "anim": {
+        "target": "Trend"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_alarm",
+      "name": "nav_alarm",
+      "type": "button",
+      "kind": "widget",
+      "x": 520,
+      "y": 532,
+      "w": 238,
+      "h": 52,
+      "text": "⚠ 告警中心",
+      "style": {
+        "backgroundColor": "#4A2E32",
+        "textColor": "#F8FAF9",
+        "radius": 3,
+        "fontSize": 18
+      },
+      "anim": {
+        "target": "Alarm"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_go_env",
+      "name": "btn_go_env",
+      "type": "button",
+      "kind": "widget",
+      "x": 770,
+      "y": 532,
+      "w": 234,
+      "h": 52,
+      "text": "进入设备控制",
+      "style": {
+        "backgroundColor": "#FFCA3A",
+        "textColor": "#20272A",
+        "radius": 3,
+        "fontSize": 18
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": true,
+  "aiGenerated": true
+}

@@ -1,0 +1,306 @@
+{
+  "kind": "page",
+  "id": "Orders",
+  "name": "Orders",
+  "file": "pages/orders.lvpage",
+  "type": "screen",
+  "width": 800,
+  "height": 480,
+  "bgColor": "#0d1117",
+  "children": [
+    {
+      "id": "ord_title",
+      "name": "ord_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 14,
+      "w": 300,
+      "h": 36,
+      "text": "订单结算",
+      "style": {
+        "textColor": "#e6edf3",
+        "fontSize": 24,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "ord_back",
+      "name": "ord_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 690,
+      "y": 14,
+      "w": 90,
+      "h": 36,
+      "text": "← 返回",
+      "style": {
+        "backgroundColor": "#21262d",
+        "textColor": "#8b949e",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "anim": {
+        "target": "Overview"
+      },
+      "children": []
+    },
+    {
+      "id": "site_label",
+      "name": "site_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 62,
+      "w": 200,
+      "h": 26,
+      "text": "站点 全部站点",
+      "style": {
+        "textColor": "#8b949e",
+        "fontSize": 15,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "site_dropdown",
+      "name": "site_dropdown",
+      "type": "dropdown",
+      "kind": "widget",
+      "x": 20,
+      "y": 92,
+      "w": 200,
+      "h": 40,
+      "options": [
+        "全部站点",
+        "中心站",
+        "东环站",
+        "北园站"
+      ],
+      "style": {
+        "backgroundColor": "#161b22",
+        "textColor": "#e6edf3",
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#30363d",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "filter_week",
+      "name": "filter_week",
+      "type": "button",
+      "kind": "widget",
+      "x": 240,
+      "y": 92,
+      "w": 120,
+      "h": 40,
+      "text": "近 7 天",
+      "style": {
+        "backgroundColor": "#1f6feb",
+        "textColor": "#ffffff",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "filter_month",
+      "name": "filter_month",
+      "type": "button",
+      "kind": "widget",
+      "x": 368,
+      "y": 92,
+      "w": 120,
+      "h": 40,
+      "text": "近 30 天",
+      "style": {
+        "backgroundColor": "#21262d",
+        "textColor": "#8b949e",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "filter_hint",
+      "name": "filter_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 508,
+      "y": 92,
+      "w": 272,
+      "h": 40,
+      "text": "统计周期 近 7 天",
+      "style": {
+        "textColor": "#8b949e",
+        "fontSize": 15,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "ord_kpi1",
+      "name": "ord_kpi1",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 20,
+      "y": 148,
+      "w": 240,
+      "h": 80,
+      "text": "充电收入¥ 5,420",
+      "style": {
+        "backgroundColor": "#161b22",
+        "textColor": "#3fb950",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#30363d",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "ord_kpi2",
+      "name": "ord_kpi2",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 272,
+      "y": 148,
+      "w": 240,
+      "h": 80,
+      "text": "服务费¥ 1,286",
+      "style": {
+        "backgroundColor": "#161b22",
+        "textColor": "#d29922",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#30363d",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "ord_kpi3",
+      "name": "ord_kpi3",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 524,
+      "y": 148,
+      "w": 256,
+      "h": 80,
+      "text": "结算单数 47 单",
+      "style": {
+        "backgroundColor": "#161b22",
+        "textColor": "#58a6ff",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#30363d",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "ord_chart",
+      "name": "ord_chart",
+      "type": "chart",
+      "kind": "widget",
+      "x": 20,
+      "y": 240,
+      "w": 480,
+      "h": 170,
+      "text": "本周收入趋势",
+      "style": {
+        "backgroundColor": "#161b22",
+        "textColor": "#58a6ff",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#30363d",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "share_bar",
+      "name": "share_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 516,
+      "y": 256,
+      "w": 264,
+      "h": 24,
+      "value": 80.0,
+      "style": {
+        "backgroundColor": "#161b22",
+        "textColor": "#3fb950",
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#30363d"
+      },
+      "children": []
+    },
+    {
+      "id": "share_card",
+      "name": "share_card",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 516,
+      "y": 292,
+      "w": 264,
+      "h": 84,
+      "text": "充电占 80% · 服务费 20%",
+      "style": {
+        "backgroundColor": "#161b22",
+        "textColor": "#d29922",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#30363d",
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "export_btn",
+      "name": "export_btn",
+      "type": "button",
+      "kind": "widget",
+      "x": 516,
+      "y": 386,
+      "w": 264,
+      "h": 48,
+      "text": "导出对账单",
+      "style": {
+        "backgroundColor": "#3fb950",
+        "textColor": "#0d1117",
+        "radius": 10,
+        "fontSize": 17
+      },
+      "children": []
+    },
+    {
+      "id": "export_hint",
+      "name": "export_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 416,
+      "w": 480,
+      "h": 48,
+      "text": "对账单包含每笔订单电量、电价与分时明细",
+      "style": {
+        "backgroundColor": "#161b22",
+        "textColor": "#8b949e",
+        "radius": 8,
+        "fontSize": 14,
+        "textAlign": "center",
+        "borderWidth": 1,
+        "borderColor": "#30363d"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

@@ -1,0 +1,180 @@
+{
+  "kind": "page",
+  "id": "Alarm",
+  "name": "Alarm",
+  "file": "pages/alarm.lvpage",
+  "type": "screen",
+  "width": 240,
+  "height": 320,
+  "bgColor": "#111a14",
+  "children": [
+    {
+      "id": "alarm_title",
+      "name": "alarm_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 8,
+      "w": 120,
+      "h": 26,
+      "text": "告警记录",
+      "style": {
+        "textColor": "#e8f0e4",
+        "fontSize": 18,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_alarm_back",
+      "name": "btn_alarm_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 186,
+      "y": 8,
+      "w": 44,
+      "h": 24,
+      "text": "←返回",
+      "style": {
+        "backgroundColor": "#1a241d",
+        "textColor": "#9db29a",
+        "radius": 6,
+        "fontSize": 11
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_count",
+      "name": "alarm_count",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 38,
+      "w": 120,
+      "h": 18,
+      "text": "未处理 2 项",
+      "style": {
+        "textColor": "#fbbf24",
+        "fontSize": 12,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_main",
+      "name": "alarm_main",
+      "type": "sensor_alarm",
+      "kind": "widget",
+      "x": 10,
+      "y": 62,
+      "w": 220,
+      "h": 56,
+      "text": "⚠ 阀区A 水压偏低",
+      "style": {
+        "backgroundColor": "#3a2020",
+        "textColor": "#ff718a",
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#7a3a3a",
+        "fontSize": 13
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_row1",
+      "name": "alarm_row1",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 10,
+      "y": 126,
+      "w": 220,
+      "h": 26,
+      "text": "● 阀区A · 低水压 · 10:12",
+      "style": {
+        "backgroundColor": "#1a241d",
+        "textColor": "#fbbf24",
+        "radius": 6,
+        "fontSize": 11,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_row2",
+      "name": "alarm_row2",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 10,
+      "y": 156,
+      "w": 220,
+      "h": 26,
+      "text": "● 土壤湿度偏低 · 09:40",
+      "style": {
+        "backgroundColor": "#1a241d",
+        "textColor": "#9db29a",
+        "radius": 6,
+        "fontSize": 11,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_row3",
+      "name": "alarm_row3",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 10,
+      "y": 186,
+      "w": 220,
+      "h": 26,
+      "text": "◆ 阀区B 复位完成 · 08:20",
+      "style": {
+        "backgroundColor": "#1a241d",
+        "textColor": "#4ade80",
+        "radius": 6,
+        "fontSize": 11,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_ack_alarm",
+      "name": "btn_ack_alarm",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 224,
+      "w": 106,
+      "h": 36,
+      "text": "✓ 确认告警",
+      "style": {
+        "backgroundColor": "#4ade80",
+        "textColor": "#111a14",
+        "radius": 10,
+        "fontSize": 13
+      },
+      "children": []
+    },
+    {
+      "id": "btn_clear_alarm",
+      "name": "btn_clear_alarm",
+      "type": "button",
+      "kind": "widget",
+      "x": 124,
+      "y": 224,
+      "w": 106,
+      "h": 36,
+      "text": " 清空列表",
+      "style": {
+        "backgroundColor": "#7a3a3a",
+        "textColor": "#ffffff",
+        "radius": 10,
+        "fontSize": 13
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

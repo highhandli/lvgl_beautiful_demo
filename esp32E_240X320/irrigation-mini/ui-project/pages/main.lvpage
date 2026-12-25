@@ -1,0 +1,242 @@
+{
+  "kind": "page",
+  "id": "Main",
+  "name": "Main",
+  "file": "pages/main.lvpage",
+  "type": "screen",
+  "width": 240,
+  "height": 320,
+  "bgColor": "#111a14",
+  "children": [
+    {
+      "id": "home_title",
+      "name": "home_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 8,
+      "w": 130,
+      "h": 26,
+      "text": "智慧灌溉",
+      "style": {
+        "textColor": "#e8f0e4",
+        "fontSize": 18,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "run_state",
+      "name": "run_state",
+      "type": "label",
+      "kind": "widget",
+      "x": 140,
+      "y": 10,
+      "w": 90,
+      "h": 22,
+      "text": "运行中 1 区",
+      "style": {
+        "textColor": "#4ade80",
+        "fontSize": 12,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "moist_arc",
+      "name": "moist_arc",
+      "type": "meter",
+      "kind": "widget",
+      "x": 10,
+      "y": 38,
+      "w": 104,
+      "h": 104,
+      "value": 42.0,
+      "style": {
+        "textColor": "#a3e635",
+        "borderWidth": 8,
+        "textAlign": "center",
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "moist_label",
+      "name": "moist_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 100,
+      "w": 104,
+      "h": 18,
+      "text": "土壤湿度 42%",
+      "style": {
+        "textColor": "#9db29a",
+        "fontSize": 11,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "kpi_card",
+      "name": "kpi_card",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 122,
+      "y": 38,
+      "w": 108,
+      "h": 50,
+      "text": "今日用水 18.6 L",
+      "style": {
+        "backgroundColor": "#1a241d",
+        "textColor": "#a3e635",
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#2c3a2f",
+        "fontSize": 12
+      },
+      "children": []
+    },
+    {
+      "id": "kpi_card2",
+      "name": "kpi_card2",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 122,
+      "y": 92,
+      "w": 108,
+      "h": 50,
+      "text": "阀区在线 2 / 2",
+      "style": {
+        "backgroundColor": "#1a241d",
+        "textColor": "#4ade80",
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#2c3a2f",
+        "fontSize": 12
+      },
+      "children": []
+    },
+    {
+      "id": "home_tip",
+      "name": "home_tip",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 10,
+      "y": 148,
+      "w": 220,
+      "h": 30,
+      "text": "● 阀区A灌溉中 · 阀区B待机",
+      "style": {
+        "backgroundColor": "#1f2e22",
+        "textColor": "#e8f0e4",
+        "radius": 8,
+        "fontSize": 11,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_start_all",
+      "name": "btn_start_all",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 184,
+      "w": 106,
+      "h": 38,
+      "text": "▶ 全部启动",
+      "style": {
+        "backgroundColor": "#4ade80",
+        "textColor": "#111a14",
+        "radius": 10,
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "btn_stop_all",
+      "name": "btn_stop_all",
+      "type": "button",
+      "kind": "widget",
+      "x": 124,
+      "y": 184,
+      "w": 106,
+      "h": 38,
+      "text": "■ 全部停止",
+      "style": {
+        "backgroundColor": "#fbbf24",
+        "textColor": "#111a14",
+        "radius": 10,
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "nav_zone",
+      "name": "nav_zone",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 272,
+      "w": 68,
+      "h": 40,
+      "text": "控制",
+      "style": {
+        "backgroundColor": "#2c4a33",
+        "textColor": "#e8f0e4",
+        "radius": 10,
+        "fontSize": 14
+      },
+      "anim": {
+        "target": "Zone"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_plan",
+      "name": "nav_plan",
+      "type": "button",
+      "kind": "widget",
+      "x": 86,
+      "y": 272,
+      "w": 68,
+      "h": 40,
+      "text": "计划",
+      "style": {
+        "backgroundColor": "#2c4a33",
+        "textColor": "#e8f0e4",
+        "radius": 10,
+        "fontSize": 14
+      },
+      "anim": {
+        "target": "Plan"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_alarm",
+      "name": "nav_alarm",
+      "type": "button",
+      "kind": "widget",
+      "x": 162,
+      "y": 272,
+      "w": 68,
+      "h": 40,
+      "text": "告警",
+      "style": {
+        "backgroundColor": "#2c4a33",
+        "textColor": "#e8f0e4",
+        "radius": 10,
+        "fontSize": 14
+      },
+      "anim": {
+        "target": "Alarm"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": true,
+  "aiGenerated": true
+}

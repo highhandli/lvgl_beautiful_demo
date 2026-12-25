@@ -1,0 +1,267 @@
+{
+  "kind": "page",
+  "id": "Strategy",
+  "name": "Strategy",
+  "file": "pages/strategy.lvpage",
+  "type": "screen",
+  "width": 240,
+  "height": 320,
+  "bgColor": "#F4F5F5",
+  "children": [
+    {
+      "id": "strategy_title",
+      "name": "strategy_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 8,
+      "w": 150,
+      "h": 26,
+      "text": "节能策略",
+      "style": {
+        "textColor": "#20282C",
+        "fontSize": 20,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "strategy_switch",
+      "name": "strategy_switch",
+      "type": "switch",
+      "kind": "widget",
+      "x": 180,
+      "y": 12,
+      "w": 50,
+      "h": 28,
+      "checked": true,
+      "children": []
+    },
+    {
+      "id": "ac_slider",
+      "name": "ac_slider",
+      "type": "slider",
+      "kind": "widget",
+      "x": 10,
+      "y": 48,
+      "w": 160,
+      "h": 20,
+      "value": 60.0,
+      "style": {
+        "backgroundColor": "#BEC5C8",
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "ac_value",
+      "name": "ac_value",
+      "type": "label",
+      "kind": "widget",
+      "x": 178,
+      "y": 48,
+      "w": 52,
+      "h": 20,
+      "text": "60 kW",
+      "style": {
+        "textColor": "#157E91",
+        "fontSize": 14,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "ac_caption",
+      "name": "ac_caption",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 70,
+      "w": 220,
+      "h": 16,
+      "text": "空调负荷上限",
+      "style": {
+        "textColor": "#737D82",
+        "fontSize": 12,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "light_slider",
+      "name": "light_slider",
+      "type": "slider",
+      "kind": "widget",
+      "x": 10,
+      "y": 100,
+      "w": 160,
+      "h": 20,
+      "value": 45.0,
+      "style": {
+        "backgroundColor": "#BEC5C8",
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "light_value",
+      "name": "light_value",
+      "type": "label",
+      "kind": "widget",
+      "x": 178,
+      "y": 100,
+      "w": 52,
+      "h": 20,
+      "text": "45 %",
+      "style": {
+        "textColor": "#157E91",
+        "fontSize": 14,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "light_caption",
+      "name": "light_caption",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 122,
+      "w": 220,
+      "h": 16,
+      "text": "照明亮度上限",
+      "style": {
+        "textColor": "#737D82",
+        "fontSize": 12,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "ac_bar",
+      "name": "ac_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 10,
+      "y": 146,
+      "w": 220,
+      "h": 14,
+      "value": 60.0,
+      "style": {
+        "backgroundColor": "#BEC5C8",
+        "radius": 7
+      },
+      "children": []
+    },
+    {
+      "id": "light_bar",
+      "name": "light_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 10,
+      "y": 166,
+      "w": 220,
+      "h": 14,
+      "value": 45.0,
+      "style": {
+        "backgroundColor": "#BEC5C8",
+        "radius": 7
+      },
+      "children": []
+    },
+    {
+      "id": "strategy_tip",
+      "name": "strategy_tip",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 188,
+      "w": 220,
+      "h": 20,
+      "text": "策略已启用 · 夜间降耗",
+      "style": {
+        "textColor": "#157E91",
+        "fontSize": 13,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "apply_strategy",
+      "name": "apply_strategy",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 216,
+      "w": 108,
+      "h": 34,
+      "text": "应用策略",
+      "style": {
+        "backgroundColor": "#157E91",
+        "textColor": "#FFFFFF",
+        "fontSize": 15,
+        "radius": 8
+      },
+      "children": []
+    },
+    {
+      "id": "back_strategy",
+      "name": "back_strategy",
+      "type": "button",
+      "kind": "widget",
+      "x": 126,
+      "y": 216,
+      "w": 104,
+      "h": 34,
+      "text": "◀ 返回",
+      "style": {
+        "backgroundColor": "#FFFFFF",
+        "textColor": "#157E91",
+        "borderWidth": 2,
+        "borderColor": "#157E91",
+        "fontSize": 14,
+        "radius": 8
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    },
+    {
+      "id": "strategy_bar",
+      "name": "strategy_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 10,
+      "y": 262,
+      "w": 220,
+      "h": 14,
+      "value": 32.0,
+      "style": {
+        "backgroundColor": "#BEC5C8",
+        "radius": 7
+      },
+      "children": []
+    },
+    {
+      "id": "strategy_bar_label",
+      "name": "strategy_bar_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 280,
+      "w": 220,
+      "h": 18,
+      "text": "预计日省 32%",
+      "style": {
+        "textColor": "#737D82",
+        "fontSize": 12,
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

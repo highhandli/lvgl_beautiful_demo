@@ -1,0 +1,478 @@
+{
+  "kind": "page",
+  "id": "Scene",
+  "name": "Scene",
+  "file": "pages/scene.lvpage",
+  "type": "screen",
+  "width": 800,
+  "height": 480,
+  "bgColor": "#F4F5F5",
+  "children": [
+    {
+      "id": "scene_header",
+      "name": "scene_header",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 14,
+      "w": 420,
+      "h": 28,
+      "text": "◆ 场景快捷 · 1208 房",
+      "style": {
+        "fontSize": 24,
+        "textColor": "#20282C"
+      },
+      "children": []
+    },
+    {
+      "id": "scene_current",
+      "name": "scene_current",
+      "type": "label",
+      "kind": "widget",
+      "x": 470,
+      "y": 18,
+      "w": 310,
+      "h": 24,
+      "text": "当前场景 · 明亮",
+      "style": {
+        "fontSize": 15,
+        "textColor": "#157E91",
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "scene_scene_panel",
+      "name": "scene_scene_panel",
+      "type": "container",
+      "kind": "widget",
+      "x": 20,
+      "y": 52,
+      "w": 760,
+      "h": 120,
+      "style": {
+        "bgColor": "#FFFFFF",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#BEC5C8"
+      },
+      "children": [
+        {
+          "id": "btn_scene_bright",
+          "name": "btn_scene_bright",
+          "type": "button",
+          "kind": "widget",
+          "x": 18,
+          "y": 18,
+          "w": 172,
+          "h": 84,
+          "text": "☀ 明亮",
+          "style": {
+            "bgColor": "#157E91",
+            "textColor": "#FFFFFF",
+            "fontSize": 18,
+            "radius": 8
+          },
+          "children": []
+        },
+        {
+          "id": "btn_scene_sleep",
+          "name": "btn_scene_sleep",
+          "type": "button",
+          "kind": "widget",
+          "x": 204,
+          "y": 18,
+          "w": 172,
+          "h": 84,
+          "text": "☁ 睡眠",
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#20282C",
+            "fontSize": 18,
+            "radius": 8
+          },
+          "children": []
+        },
+        {
+          "id": "btn_scene_reading",
+          "name": "btn_scene_reading",
+          "type": "button",
+          "kind": "widget",
+          "x": 390,
+          "y": 18,
+          "w": 172,
+          "h": 84,
+          "text": "★ 阅读",
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#20282C",
+            "fontSize": 18,
+            "radius": 8
+          },
+          "children": []
+        },
+        {
+          "id": "btn_scene_away",
+          "name": "btn_scene_away",
+          "type": "button",
+          "kind": "widget",
+          "x": 576,
+          "y": 18,
+          "w": 166,
+          "h": 84,
+          "text": "▶ 离开",
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#20282C",
+            "fontSize": 18,
+            "radius": 8
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "scene_light_panel",
+      "name": "scene_light_panel",
+      "type": "container",
+      "kind": "widget",
+      "x": 20,
+      "y": 184,
+      "w": 360,
+      "h": 196,
+      "style": {
+        "bgColor": "#FFFFFF",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#BEC5C8"
+      },
+      "children": [
+        {
+          "id": "scene_light_title",
+          "name": "scene_light_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 12,
+          "w": 200,
+          "h": 22,
+          "text": "主灯亮度",
+          "style": {
+            "fontSize": 17,
+            "textColor": "#20282C"
+          },
+          "children": []
+        },
+        {
+          "id": "scene_light_bar",
+          "name": "scene_light_bar",
+          "type": "bar",
+          "kind": "widget",
+          "x": 16,
+          "y": 44,
+          "w": 328,
+          "h": 18,
+          "value": 90.0,
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#157E91"
+          },
+          "children": []
+        },
+        {
+          "id": "scene_light_value",
+          "name": "scene_light_value",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 72,
+          "w": 160,
+          "h": 22,
+          "text": "亮度 90 %",
+          "style": {
+            "fontSize": 15,
+            "textColor": "#157E91"
+          },
+          "children": []
+        },
+        {
+          "id": "scene_bright_slider",
+          "name": "scene_bright_slider",
+          "type": "bar",
+          "kind": "widget",
+          "x": 16,
+          "y": 108,
+          "w": 328,
+          "h": 24,
+          "value": 90.0,
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#157E91"
+          },
+          "children": []
+        },
+        {
+          "id": "scene_light_hint",
+          "name": "scene_light_hint",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 146,
+          "w": 328,
+          "h": 20,
+          "text": "拖动滑块微调当前场景亮度",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#737D82"
+          },
+          "children": []
+        },
+        {
+          "id": "scene_light",
+          "name": "scene_light",
+          "type": "device",
+          "kind": "widget",
+          "x": 248,
+          "y": 70,
+          "w": 96,
+          "h": 100,
+          "device": "light_dimmer",
+          "state": "running",
+          "tips": "调光灯设备，场景按钮调 ui.device_state(id,\"on\")/off",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "scene_curtain_panel",
+      "name": "scene_curtain_panel",
+      "type": "container",
+      "kind": "widget",
+      "x": 396,
+      "y": 184,
+      "w": 384,
+      "h": 196,
+      "style": {
+        "bgColor": "#FFFFFF",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#BEC5C8"
+      },
+      "children": [
+        {
+          "id": "scene_curtain_title",
+          "name": "scene_curtain_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 12,
+          "w": 220,
+          "h": 22,
+          "text": "窗帘控制",
+          "style": {
+            "fontSize": 17,
+            "textColor": "#20282C"
+          },
+          "children": []
+        },
+        {
+          "id": "scene_curtain",
+          "name": "scene_curtain",
+          "type": "device",
+          "kind": "widget",
+          "x": 16,
+          "y": 44,
+          "w": 96,
+          "h": 100,
+          "device": "shade_curtain",
+          "state": "running",
+          "tips": "窗帘电机，打开调 ui.device_state(id,\"open\")，关闭调 close",
+          "children": []
+        },
+        {
+          "id": "scene_curtain_text",
+          "name": "scene_curtain_text",
+          "type": "label",
+          "kind": "widget",
+          "x": 126,
+          "y": 56,
+          "w": 240,
+          "h": 22,
+          "text": "窗帘 · 已打开",
+          "style": {
+            "fontSize": 15,
+            "textColor": "#157E91"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_scene_curtain",
+          "name": "btn_scene_curtain",
+          "type": "button",
+          "kind": "widget",
+          "x": 126,
+          "y": 88,
+          "w": 110,
+          "h": 44,
+          "text": "打开",
+          "style": {
+            "bgColor": "#157E91",
+            "textColor": "#FFFFFF",
+            "fontSize": 16,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_scene_curtain_close",
+          "name": "btn_scene_curtain_close",
+          "type": "button",
+          "kind": "widget",
+          "x": 246,
+          "y": 88,
+          "w": 110,
+          "h": 44,
+          "text": "关闭",
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#20282C",
+            "fontSize": 16,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "scene_nav_bar",
+      "name": "scene_nav_bar",
+      "type": "container",
+      "kind": "widget",
+      "x": 20,
+      "y": 392,
+      "w": 760,
+      "h": 56,
+      "style": {
+        "bgColor": "#FFFFFF",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#BEC5C8"
+      },
+      "children": [
+        {
+          "id": "sc_nav_main",
+          "name": "sc_nav_main",
+          "type": "button",
+          "kind": "widget",
+          "x": 10,
+          "y": 8,
+          "w": 140,
+          "h": 40,
+          "text": "总览",
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#20282C",
+            "fontSize": 16,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "anim": {
+            "target": "Main"
+          },
+          "children": []
+        },
+        {
+          "id": "sc_nav_climate",
+          "name": "sc_nav_climate",
+          "type": "button",
+          "kind": "widget",
+          "x": 162,
+          "y": 8,
+          "w": 140,
+          "h": 40,
+          "text": "温控",
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#20282C",
+            "fontSize": 16,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "anim": {
+            "target": "Climate"
+          },
+          "children": []
+        },
+        {
+          "id": "sc_nav_scene",
+          "name": "sc_nav_scene",
+          "type": "label",
+          "kind": "widget",
+          "x": 314,
+          "y": 8,
+          "w": 140,
+          "h": 40,
+          "text": "场景",
+          "style": {
+            "bgColor": "#157E91",
+            "textColor": "#FFFFFF",
+            "fontSize": 16,
+            "radius": 8,
+            "textAlign": "center",
+            "padTop": 10
+          },
+          "children": []
+        },
+        {
+          "id": "sc_nav_service",
+          "name": "sc_nav_service",
+          "type": "button",
+          "kind": "widget",
+          "x": 466,
+          "y": 8,
+          "w": 140,
+          "h": 40,
+          "text": "服务",
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#20282C",
+            "fontSize": 16,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "anim": {
+            "target": "Service"
+          },
+          "children": []
+        },
+        {
+          "id": "sc_nav_settings",
+          "name": "sc_nav_settings",
+          "type": "button",
+          "kind": "widget",
+          "x": 618,
+          "y": 8,
+          "w": 132,
+          "h": 40,
+          "text": "设置",
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#20282C",
+            "fontSize": 16,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "anim": {
+            "target": "Settings"
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

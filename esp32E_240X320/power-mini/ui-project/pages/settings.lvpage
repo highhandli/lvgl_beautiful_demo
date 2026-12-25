@@ -1,0 +1,256 @@
+{
+  "kind": "page",
+  "id": "Settings",
+  "name": "Settings",
+  "file": "pages/settings.lvpage",
+  "type": "screen",
+  "width": 240,
+  "height": 320,
+  "bgColor": "#f7f7f5",
+  "children": [
+    {
+      "id": "set_title",
+      "name": "set_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 8,
+      "w": 140,
+      "h": 22,
+      "text": "能耗设置",
+      "style": {
+        "textColor": "#18181b",
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "threshold_label",
+      "name": "threshold_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 40,
+      "w": 160,
+      "h": 16,
+      "text": "告警阈值 40 kW",
+      "style": {
+        "textColor": "#18181b",
+        "fontSize": 12
+      },
+      "children": []
+    },
+    {
+      "id": "threshold_value",
+      "name": "threshold_value",
+      "type": "slider",
+      "kind": "widget",
+      "x": 10,
+      "y": 60,
+      "w": 220,
+      "h": 20,
+      "value": 40.0,
+      "style": {
+        "bgColor": "#e4e4e7",
+        "textColor": "#2563eb"
+      },
+      "children": []
+    },
+    {
+      "id": "econ_row",
+      "name": "econ_row",
+      "type": "container",
+      "kind": "widget",
+      "x": 10,
+      "y": 90,
+      "w": 220,
+      "h": 44,
+      "style": {
+        "bgColor": "#ffffff",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#e4e4e7"
+      },
+      "children": [
+        {
+          "id": "econ_label",
+          "name": "econ_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 12,
+          "w": 110,
+          "h": 20,
+          "text": "节电策略",
+          "style": {
+            "textColor": "#18181b",
+            "fontSize": 13
+          },
+          "children": []
+        },
+        {
+          "id": "econ_switch",
+          "name": "econ_switch",
+          "type": "switch",
+          "kind": "widget",
+          "x": 158,
+          "y": 8,
+          "w": 50,
+          "h": 28,
+          "checked": true,
+          "style": {
+            "bgColor": "#2563eb"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "econ_hint",
+      "name": "econ_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 138,
+      "w": 220,
+      "h": 16,
+      "text": "节电策略已开启，峰值自动削峰",
+      "style": {
+        "textColor": "#71717a",
+        "fontSize": 11
+      },
+      "children": []
+    },
+    {
+      "id": "alert_row",
+      "name": "alert_row",
+      "type": "container",
+      "kind": "widget",
+      "x": 10,
+      "y": 160,
+      "w": 220,
+      "h": 44,
+      "style": {
+        "bgColor": "#ffffff",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#e4e4e7"
+      },
+      "children": [
+        {
+          "id": "alert_label",
+          "name": "alert_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 12,
+          "y": 12,
+          "w": 110,
+          "h": 20,
+          "text": "超限提醒",
+          "style": {
+            "textColor": "#18181b",
+            "fontSize": 13
+          },
+          "children": []
+        },
+        {
+          "id": "alert_switch",
+          "name": "alert_switch",
+          "type": "switch",
+          "kind": "widget",
+          "x": 158,
+          "y": 8,
+          "w": 50,
+          "h": 28,
+          "style": {
+            "bgColor": "#d4d4d8"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "alert_hint",
+      "name": "alert_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 208,
+      "w": 220,
+      "h": 16,
+      "text": "超限提醒已静默",
+      "style": {
+        "textColor": "#71717a",
+        "fontSize": 11
+      },
+      "children": []
+    },
+    {
+      "id": "btn_reset_default",
+      "name": "btn_reset_default",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 232,
+      "w": 220,
+      "h": 34,
+      "text": "恢复默认策略",
+      "style": {
+        "bgColor": "#fef2f2",
+        "textColor": "#b91c1c",
+        "fontSize": 13,
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#fecaca"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_back_s",
+      "name": "nav_back_s",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 276,
+      "w": 100,
+      "h": 34,
+      "text": "◀ 返回",
+      "style": {
+        "bgColor": "#ffffff",
+        "textColor": "#18181b",
+        "fontSize": 13,
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#e4e4e7"
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_main_s",
+      "name": "nav_main_s",
+      "type": "button",
+      "kind": "widget",
+      "x": 120,
+      "y": 276,
+      "w": 110,
+      "h": 34,
+      "text": "总览 ▶",
+      "style": {
+        "bgColor": "#18181b",
+        "textColor": "#ffffff",
+        "fontSize": 13,
+        "radius": 8
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

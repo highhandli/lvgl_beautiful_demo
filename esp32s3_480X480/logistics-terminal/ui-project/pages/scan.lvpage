@@ -1,0 +1,154 @@
+{
+  "kind": "page",
+  "id": "Scan",
+  "name": "Scan",
+  "file": "pages/scan.lvpage",
+  "type": "screen",
+  "width": 480,
+  "height": 480,
+  "bgColor": "#F4F5F5",
+  "children": [
+    {
+      "id": "scan_title",
+      "name": "scan_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 12,
+      "w": 448,
+      "h": 32,
+      "text": "扫码作业 · 任务单 #XXXXXX",
+      "style": {
+        "fontSize": 18,
+        "textColor": "#20282C",
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "scan_progress",
+      "name": "scan_progress",
+      "type": "meter",
+      "kind": "widget",
+      "x": 160,
+      "y": 52,
+      "w": 160,
+      "h": 160,
+      "text": "62 %",
+      "value": 62.0,
+      "style": {
+        "textColor": "#20282C",
+        "fontSize": 22
+      },
+      "children": []
+    },
+    {
+      "id": "scan_count",
+      "name": "scan_count",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 220,
+      "w": 448,
+      "h": 28,
+      "text": "已扫 8 件 · 待扫 5 件",
+      "style": {
+        "fontSize": 16,
+        "textColor": "#20282C",
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "scan_detail",
+      "name": "scan_detail",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 16,
+      "y": 254,
+      "w": 448,
+      "h": 44,
+      "text": "● 库位 A-12-03 · 目标 13 件 · 分拣线 A",
+      "style": {
+        "bgColor": "#FFFFFF",
+        "textColor": "#157E91",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "scan_hint",
+      "name": "scan_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 304,
+      "w": 448,
+      "h": 28,
+      "text": "请将货物条形码对准扫描窗口",
+      "style": {
+        "fontSize": 14,
+        "textColor": "#737D82",
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_scan_next",
+      "name": "btn_scan_next",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 340,
+      "w": 216,
+      "h": 52,
+      "text": "▶ 扫描下一件",
+      "style": {
+        "bgColor": "#157E91",
+        "textColor": "#FFFFFF",
+        "radius": 10,
+        "fontSize": 17
+      },
+      "children": []
+    },
+    {
+      "id": "btn_scan_submit",
+      "name": "btn_scan_submit",
+      "type": "button",
+      "kind": "widget",
+      "x": 248,
+      "y": 340,
+      "w": 216,
+      "h": 52,
+      "text": "✓ 提交任务",
+      "style": {
+        "bgColor": "#2E8B57",
+        "textColor": "#FFFFFF",
+        "radius": 10,
+        "fontSize": 17
+      },
+      "children": []
+    },
+    {
+      "id": "btn_scan_back",
+      "name": "btn_scan_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 352,
+      "y": 404,
+      "w": 112,
+      "h": 48,
+      "text": "← 返回总览",
+      "style": {
+        "bgColor": "#E4EEF0",
+        "textColor": "#20282C",
+        "radius": 8,
+        "fontSize": 15
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

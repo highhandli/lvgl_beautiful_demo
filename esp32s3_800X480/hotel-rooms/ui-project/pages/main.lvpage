@@ -1,0 +1,530 @@
+{
+  "kind": "page",
+  "id": "Main",
+  "name": "Main",
+  "file": "pages/main.lvpage",
+  "type": "screen",
+  "width": 800,
+  "height": 480,
+  "bgColor": "#F4F5F5",
+  "children": [
+    {
+      "id": "main_header",
+      "name": "main_header",
+      "type": "label",
+      "kind": "widget",
+      "x": 20,
+      "y": 14,
+      "w": 420,
+      "h": 28,
+      "text": "◆ 客房面板 · 1208 房",
+      "style": {
+        "fontSize": 24,
+        "textColor": "#20282C"
+      },
+      "children": []
+    },
+    {
+      "id": "main_status",
+      "name": "main_status",
+      "type": "label",
+      "kind": "widget",
+      "x": 470,
+      "y": 18,
+      "w": 310,
+      "h": 24,
+      "text": "● 在线 3 台 · 室温 23℃",
+      "style": {
+        "fontSize": 15,
+        "textColor": "#157E91",
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "main_kpi_panel",
+      "name": "main_kpi_panel",
+      "type": "container",
+      "kind": "widget",
+      "x": 20,
+      "y": 52,
+      "w": 760,
+      "h": 76,
+      "style": {
+        "bgColor": "#FFFFFF",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#BEC5C8"
+      },
+      "children": [
+        {
+          "id": "kpi_temp",
+          "name": "kpi_temp",
+          "type": "label",
+          "kind": "widget",
+          "x": 18,
+          "y": 10,
+          "w": 160,
+          "h": 24,
+          "text": "室温 23℃",
+          "style": {
+            "fontSize": 18,
+            "textColor": "#20282C"
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_temp_sub",
+          "name": "kpi_temp_sub",
+          "type": "label",
+          "kind": "widget",
+          "x": 18,
+          "y": 40,
+          "w": 160,
+          "h": 20,
+          "text": "设定 24℃ · 制冷",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#737D82"
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_light",
+          "name": "kpi_light",
+          "type": "label",
+          "kind": "widget",
+          "x": 210,
+          "y": 10,
+          "w": 160,
+          "h": 24,
+          "text": "灯光 3 路",
+          "style": {
+            "fontSize": 18,
+            "textColor": "#20282C"
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_light_sub",
+          "name": "kpi_light_sub",
+          "type": "label",
+          "kind": "widget",
+          "x": 210,
+          "y": 40,
+          "w": 160,
+          "h": 20,
+          "text": "主灯 已开启",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#737D82"
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_door",
+          "name": "kpi_door",
+          "type": "label",
+          "kind": "widget",
+          "x": 400,
+          "y": 10,
+          "w": 160,
+          "h": 24,
+          "text": "门锁 已闭锁",
+          "style": {
+            "fontSize": 18,
+            "textColor": "#20282C"
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_door_sub",
+          "name": "kpi_door_sub",
+          "type": "label",
+          "kind": "widget",
+          "x": 400,
+          "y": 40,
+          "w": 160,
+          "h": 20,
+          "text": "门铃 静音",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#737D82"
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_air",
+          "name": "kpi_air",
+          "type": "label",
+          "kind": "widget",
+          "x": 590,
+          "y": 10,
+          "w": 150,
+          "h": 24,
+          "text": "空气 优",
+          "style": {
+            "fontSize": 18,
+            "textColor": "#157E91"
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_air_sub",
+          "name": "kpi_air_sub",
+          "type": "label",
+          "kind": "widget",
+          "x": 590,
+          "y": 40,
+          "w": 150,
+          "h": 20,
+          "text": "PM2.5 12 g",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#737D82"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "main_room_panel",
+      "name": "main_room_panel",
+      "type": "container",
+      "kind": "widget",
+      "x": 20,
+      "y": 140,
+      "w": 360,
+      "h": 240,
+      "style": {
+        "bgColor": "#FFFFFF",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#BEC5C8"
+      },
+      "children": [
+        {
+          "id": "room_title",
+          "name": "room_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 12,
+          "w": 200,
+          "h": 22,
+          "text": "房态 · 入住中",
+          "style": {
+            "fontSize": 17,
+            "textColor": "#20282C"
+          },
+          "children": []
+        },
+        {
+          "id": "room_hvac",
+          "name": "room_hvac",
+          "type": "device",
+          "kind": "widget",
+          "x": 16,
+          "y": 44,
+          "w": 96,
+          "h": 100,
+          "device": "hvac",
+          "state": "running",
+          "tips": "空调箱设备，启动按钮调 ui.device_state(id,\"running\")，停止调 stopped",
+          "children": []
+        },
+        {
+          "id": "room_light",
+          "name": "room_light",
+          "type": "device",
+          "kind": "widget",
+          "x": 130,
+          "y": 44,
+          "w": 96,
+          "h": 100,
+          "device": "light_dimmer",
+          "state": "running",
+          "tips": "调光灯设备，场景按钮调 ui.device_state(id,\"on\")/off",
+          "children": []
+        },
+        {
+          "id": "room_curtain",
+          "name": "room_curtain",
+          "type": "device",
+          "kind": "widget",
+          "x": 244,
+          "y": 44,
+          "w": 96,
+          "h": 100,
+          "device": "shade_curtain",
+          "state": "stopped",
+          "tips": "窗帘电机，开合按钮调 ui.device_state(id,\"open\")/close",
+          "children": []
+        },
+        {
+          "id": "room_hint",
+          "name": "room_hint",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 158,
+          "w": 320,
+          "h": 20,
+          "text": "今日清扫已完成 · 布草更换",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#737D82"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_detail_room",
+          "name": "btn_detail_room",
+          "type": "button",
+          "kind": "widget",
+          "x": 16,
+          "y": 186,
+          "w": 150,
+          "h": 40,
+          "text": "进入温控调节",
+          "style": {
+            "bgColor": "#157E91",
+            "textColor": "#FFFFFF",
+            "fontSize": 16,
+            "radius": 8
+          },
+          "anim": {
+            "target": "Climate"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "main_trend_panel",
+      "name": "main_trend_panel",
+      "type": "container",
+      "kind": "widget",
+      "x": 396,
+      "y": 140,
+      "w": 384,
+      "h": 240,
+      "style": {
+        "bgColor": "#FFFFFF",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#BEC5C8"
+      },
+      "children": [
+        {
+          "id": "room_trend_chart",
+          "name": "room_trend_chart",
+          "type": "sensor_chart",
+          "kind": "widget",
+          "x": 14,
+          "y": 12,
+          "w": 356,
+          "h": 160,
+          "text": "近 6 小时室温曲线",
+          "style": {
+            "textColor": "#20282C",
+            "fontSize": 13
+          },
+          "children": []
+        },
+        {
+          "id": "trend_min",
+          "name": "trend_min",
+          "type": "label",
+          "kind": "widget",
+          "x": 14,
+          "y": 182,
+          "w": 110,
+          "h": 20,
+          "text": "最低 21℃",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#737D82"
+          },
+          "children": []
+        },
+        {
+          "id": "trend_max",
+          "name": "trend_max",
+          "type": "label",
+          "kind": "widget",
+          "x": 136,
+          "y": 182,
+          "w": 110,
+          "h": 20,
+          "text": "最高 25℃",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#737D82"
+          },
+          "children": []
+        },
+        {
+          "id": "trend_avg",
+          "name": "trend_avg",
+          "type": "label",
+          "kind": "widget",
+          "x": 258,
+          "y": 182,
+          "w": 112,
+          "h": 20,
+          "text": "均温 23℃",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#157E91"
+          },
+          "children": []
+        },
+        {
+          "id": "trend_note",
+          "name": "trend_note",
+          "type": "label",
+          "kind": "widget",
+          "x": 14,
+          "y": 206,
+          "w": 356,
+          "h": 20,
+          "text": "室温平稳，无需干预",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#737D82"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "main_nav_bar",
+      "name": "main_nav_bar",
+      "type": "container",
+      "kind": "widget",
+      "x": 20,
+      "y": 392,
+      "w": 760,
+      "h": 56,
+      "style": {
+        "bgColor": "#FFFFFF",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#BEC5C8"
+      },
+      "children": [
+        {
+          "id": "nav_main",
+          "name": "nav_main",
+          "type": "button",
+          "kind": "widget",
+          "x": 10,
+          "y": 8,
+          "w": 140,
+          "h": 40,
+          "text": "总览",
+          "style": {
+            "bgColor": "#157E91",
+            "textColor": "#FFFFFF",
+            "fontSize": 16,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "nav_climate",
+          "name": "nav_climate",
+          "type": "button",
+          "kind": "widget",
+          "x": 162,
+          "y": 8,
+          "w": 140,
+          "h": 40,
+          "text": "温控",
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#20282C",
+            "fontSize": 16,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "anim": {
+            "target": "Climate"
+          },
+          "children": []
+        },
+        {
+          "id": "nav_scene",
+          "name": "nav_scene",
+          "type": "button",
+          "kind": "widget",
+          "x": 314,
+          "y": 8,
+          "w": 140,
+          "h": 40,
+          "text": "场景",
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#20282C",
+            "fontSize": 16,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "anim": {
+            "target": "Scene"
+          },
+          "children": []
+        },
+        {
+          "id": "nav_service",
+          "name": "nav_service",
+          "type": "button",
+          "kind": "widget",
+          "x": 466,
+          "y": 8,
+          "w": 140,
+          "h": 40,
+          "text": "服务",
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#20282C",
+            "fontSize": 16,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "anim": {
+            "target": "Service"
+          },
+          "children": []
+        },
+        {
+          "id": "nav_settings",
+          "name": "nav_settings",
+          "type": "button",
+          "kind": "widget",
+          "x": 618,
+          "y": 8,
+          "w": 132,
+          "h": 40,
+          "text": "设置",
+          "style": {
+            "bgColor": "#E3E8EA",
+            "textColor": "#20282C",
+            "fontSize": 16,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "anim": {
+            "target": "Settings"
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "version": 1,
+  "home": true,
+  "aiGenerated": true
+}

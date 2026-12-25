@@ -1,0 +1,477 @@
+{
+  "kind": "page",
+  "id": "Control",
+  "name": "Control",
+  "file": "pages/control.lvpage",
+  "type": "screen",
+  "width": 480,
+  "height": 480,
+  "bgColor": "#10171D",
+  "children": [
+    {
+      "id": "ctrl_header",
+      "name": "ctrl_header",
+      "type": "label",
+      "kind": "widget",
+      "x": 12,
+      "y": 10,
+      "w": 300,
+      "h": 30,
+      "text": "◀ 执行机构控制",
+      "style": {
+        "textColor": "#F5FAFC",
+        "fontSize": 18,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "ctrl_back",
+      "name": "ctrl_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 396,
+      "y": 8,
+      "w": 72,
+      "h": 32,
+      "text": "返回",
+      "style": {
+        "backgroundColor": "#1f3340",
+        "textColor": "#F5FAFC",
+        "radius": 6,
+        "fontSize": 14
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    },
+    {
+      "id": "winch_card",
+      "name": "winch_card",
+      "type": "container",
+      "kind": "widget",
+      "x": 12,
+      "y": 52,
+      "w": 456,
+      "h": 96,
+      "style": {
+        "bgColor": "#1C2C36",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#3F4E59"
+      },
+      "children": [
+        {
+          "id": "winch_icon",
+          "name": "winch_icon",
+          "type": "image",
+          "kind": "widget",
+          "x": 10,
+          "y": 18,
+          "w": 32,
+          "h": 32,
+          "src": "assets/images/icon_device_valve.png",
+          "children": []
+        },
+        {
+          "id": "winch_name",
+          "name": "winch_name",
+          "type": "label",
+          "kind": "widget",
+          "x": 50,
+          "y": 12,
+          "w": 120,
+          "h": 22,
+          "text": "温室卷膜机",
+          "style": {
+            "textColor": "#F5FAFC",
+            "fontSize": 16
+          },
+          "children": []
+        },
+        {
+          "id": "winch_state",
+          "name": "winch_state",
+          "type": "label",
+          "kind": "widget",
+          "x": 50,
+          "y": 38,
+          "w": 150,
+          "h": 20,
+          "text": "● 卷帘展开中",
+          "style": {
+            "textColor": "#22d38a",
+            "fontSize": 13
+          },
+          "children": []
+        },
+        {
+          "id": "winch_open",
+          "name": "winch_open",
+          "type": "button",
+          "kind": "widget",
+          "x": 230,
+          "y": 14,
+          "w": 100,
+          "h": 40,
+          "text": "展开",
+          "style": {
+            "backgroundColor": "#42C7EA",
+            "textColor": "#06181f",
+            "radius": 8,
+            "fontSize": 15
+          },
+          "children": []
+        },
+        {
+          "id": "winch_close",
+          "name": "winch_close",
+          "type": "button",
+          "kind": "widget",
+          "x": 342,
+          "y": 14,
+          "w": 100,
+          "h": 40,
+          "text": "收拢",
+          "style": {
+            "backgroundColor": "#1f3340",
+            "textColor": "#F5FAFC",
+            "radius": 8,
+            "fontSize": 15
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "fan_card",
+      "name": "fan_card",
+      "type": "container",
+      "kind": "widget",
+      "x": 12,
+      "y": 156,
+      "w": 456,
+      "h": 96,
+      "style": {
+        "bgColor": "#1C2C36",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#3F4E59"
+      },
+      "children": [
+        {
+          "id": "fan_icon",
+          "name": "fan_icon",
+          "type": "image",
+          "kind": "widget",
+          "x": 10,
+          "y": 18,
+          "w": 32,
+          "h": 32,
+          "src": "assets/images/icon_device_fan.png",
+          "children": []
+        },
+        {
+          "id": "fan_name",
+          "name": "fan_name",
+          "type": "label",
+          "kind": "widget",
+          "x": 50,
+          "y": 12,
+          "w": 120,
+          "h": 22,
+          "text": "通风风机",
+          "style": {
+            "textColor": "#F5FAFC",
+            "fontSize": 16
+          },
+          "children": []
+        },
+        {
+          "id": "fan_state",
+          "name": "fan_state",
+          "type": "label",
+          "kind": "widget",
+          "x": 50,
+          "y": 38,
+          "w": 150,
+          "h": 20,
+          "text": "● 运行中 · 620 m3/h",
+          "style": {
+            "textColor": "#42C7EA",
+            "fontSize": 13
+          },
+          "children": []
+        },
+        {
+          "id": "fan_start",
+          "name": "fan_start",
+          "type": "button",
+          "kind": "widget",
+          "x": 230,
+          "y": 14,
+          "w": 72,
+          "h": 40,
+          "text": "启动",
+          "style": {
+            "backgroundColor": "#22d38a",
+            "textColor": "#071b15",
+            "radius": 8,
+            "fontSize": 15,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "fan_stop",
+          "name": "fan_stop",
+          "type": "button",
+          "kind": "widget",
+          "x": 308,
+          "y": 14,
+          "w": 72,
+          "h": 40,
+          "text": "停止",
+          "style": {
+            "backgroundColor": "#FFB548",
+            "textColor": "#241a05",
+            "radius": 8,
+            "fontSize": 15,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "fan_reset",
+          "name": "fan_reset",
+          "type": "button",
+          "kind": "widget",
+          "x": 386,
+          "y": 14,
+          "w": 56,
+          "h": 40,
+          "text": "复位",
+          "style": {
+            "backgroundColor": "#3a2a24",
+            "textColor": "#FFB548",
+            "radius": 8,
+            "fontSize": 14,
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "valve_card",
+      "name": "valve_card",
+      "type": "container",
+      "kind": "widget",
+      "x": 12,
+      "y": 260,
+      "w": 456,
+      "h": 96,
+      "style": {
+        "bgColor": "#1C2C36",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#2f4b48"
+      },
+      "children": [
+        {
+          "id": "valve_icon",
+          "name": "valve_icon",
+          "type": "image",
+          "kind": "widget",
+          "x": 10,
+          "y": 18,
+          "w": 32,
+          "h": 32,
+          "src": "assets/images/icon_device_pump.png",
+          "children": []
+        },
+        {
+          "id": "valve_name",
+          "name": "valve_name",
+          "type": "label",
+          "kind": "widget",
+          "x": 50,
+          "y": 12,
+          "w": 150,
+          "h": 22,
+          "text": "滴灌阀",
+          "style": {
+            "textColor": "#F5FAFC",
+            "fontSize": 16
+          },
+          "children": []
+        },
+        {
+          "id": "valve_state",
+          "name": "valve_state",
+          "type": "label",
+          "kind": "widget",
+          "x": 50,
+          "y": 38,
+          "w": 150,
+          "h": 20,
+          "text": "● 关闭 · 压力 0.2 bar",
+          "style": {
+            "textColor": "#92A1AA",
+            "fontSize": 13
+          },
+          "children": []
+        },
+        {
+          "id": "valve_open",
+          "name": "valve_open",
+          "type": "button",
+          "kind": "widget",
+          "x": 230,
+          "y": 14,
+          "w": 100,
+          "h": 40,
+          "text": "开启",
+          "style": {
+            "backgroundColor": "#42C7EA",
+            "textColor": "#06181f",
+            "radius": 8,
+            "fontSize": 15
+          },
+          "children": []
+        },
+        {
+          "id": "valve_close",
+          "name": "valve_close",
+          "type": "button",
+          "kind": "widget",
+          "x": 342,
+          "y": 14,
+          "w": 100,
+          "h": 40,
+          "text": "关闭",
+          "style": {
+            "backgroundColor": "#1f3340",
+            "textColor": "#F5FAFC",
+            "radius": 8,
+            "fontSize": 15,
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "light_row",
+      "name": "light_row",
+      "type": "label",
+      "kind": "widget",
+      "x": 12,
+      "y": 368,
+      "w": 100,
+      "h": 24,
+      "text": "补光灯 0-100%",
+      "style": {
+        "textColor": "#92A1AA",
+        "fontSize": 13
+      },
+      "children": []
+    },
+    {
+      "id": "light_bar",
+      "name": "light_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 120,
+      "y": 370,
+      "w": 220,
+      "h": 18,
+      "value": 40.0,
+      "style": {
+        "bgColor": "#1C2C36",
+        "radius": 6,
+        "borderColor": "#3F4E59",
+        "borderWidth": 1
+      },
+      "children": []
+    },
+    {
+      "id": "light_switch",
+      "name": "light_switch",
+      "type": "slider",
+      "kind": "widget",
+      "x": 12,
+      "y": 396,
+      "w": 220,
+      "h": 20,
+      "value": 40.0,
+      "children": []
+    },
+    {
+      "id": "light_state",
+      "name": "light_state",
+      "type": "label",
+      "kind": "widget",
+      "x": 250,
+      "y": 394,
+      "w": 110,
+      "h": 24,
+      "text": "补光灯 — 40%",
+      "style": {
+        "textColor": "#42C7EA",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "mist_state",
+      "name": "mist_state",
+      "type": "label",
+      "kind": "widget",
+      "x": 368,
+      "y": 394,
+      "w": 100,
+      "h": 24,
+      "text": "湿帘 — 0%",
+      "style": {
+        "textColor": "#92A1AA",
+        "fontSize": 14
+      },
+      "children": []
+    },
+    {
+      "id": "mist_switch",
+      "name": "mist_switch",
+      "type": "slider",
+      "kind": "widget",
+      "x": 12,
+      "y": 426,
+      "w": 220,
+      "h": 20,
+      "value": 0.0,
+      "children": []
+    },
+    {
+      "id": "mist_bar",
+      "name": "mist_bar",
+      "type": "bar",
+      "kind": "widget",
+      "x": 236,
+      "y": 430,
+      "w": 220,
+      "h": 14,
+      "value": 0.0,
+      "style": {
+        "bgColor": "#1C2C36",
+        "radius": 6,
+        "borderColor": "#3F4E59",
+        "borderWidth": 1
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

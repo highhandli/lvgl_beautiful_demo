@@ -1,0 +1,155 @@
+{
+  "kind": "page",
+  "id": "Trend",
+  "name": "Trend",
+  "file": "pages/trend.lvpage",
+  "type": "screen",
+  "width": 240,
+  "height": 320,
+  "bgColor": "#f7f7f5",
+  "children": [
+    {
+      "id": "trend_title",
+      "name": "trend_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 8,
+      "w": 140,
+      "h": 22,
+      "text": "能耗趋势",
+      "style": {
+        "textColor": "#18181b",
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "period_roller",
+      "name": "period_roller",
+      "type": "roller",
+      "kind": "widget",
+      "x": 160,
+      "y": 4,
+      "w": 70,
+      "h": 34,
+      "options": [
+        "日",
+        "周",
+        "月"
+      ],
+      "value": 0.0,
+      "style": {
+        "bgColor": "#ffffff",
+        "textColor": "#2563eb",
+        "fontSize": 12,
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#e4e4e7"
+      },
+      "children": []
+    },
+    {
+      "id": "trend_chart",
+      "name": "trend_chart",
+      "type": "chart",
+      "kind": "widget",
+      "x": 10,
+      "y": 44,
+      "w": 220,
+      "h": 104,
+      "text": "近 7 日用电 kWh",
+      "style": {
+        "bgColor": "#ffffff",
+        "textColor": "#2563eb",
+        "fontSize": 12,
+        "radius": 12,
+        "borderWidth": 1,
+        "borderColor": "#e4e4e7"
+      },
+      "children": []
+    },
+    {
+      "id": "peak_card",
+      "name": "peak_card",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 10,
+      "y": 156,
+      "w": 105,
+      "h": 64,
+      "text": "峰值 42.6 kW",
+      "style": {
+        "bgColor": "#ffffff",
+        "textColor": "#18181b",
+        "fontSize": 14,
+        "radius": 12,
+        "borderWidth": 1,
+        "borderColor": "#e4e4e7"
+      },
+      "children": []
+    },
+    {
+      "id": "avg_card",
+      "name": "avg_card",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 125,
+      "y": 156,
+      "w": 105,
+      "h": 64,
+      "text": "均值 18.4 kW",
+      "style": {
+        "bgColor": "#ffffff",
+        "textColor": "#71717a",
+        "fontSize": 14,
+        "radius": 12,
+        "borderWidth": 1,
+        "borderColor": "#e4e4e7"
+      },
+      "children": []
+    },
+    {
+      "id": "peak_label",
+      "name": "peak_label",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 10,
+      "y": 228,
+      "w": 220,
+      "h": 32,
+      "text": "今日峰值 42.6 kW",
+      "style": {
+        "bgColor": "#eef2ff",
+        "textColor": "#2563eb",
+        "fontSize": 12,
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "btn_trend_back",
+      "name": "btn_trend_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 268,
+      "w": 220,
+      "h": 38,
+      "text": "◀ 返回总览",
+      "style": {
+        "bgColor": "#18181b",
+        "textColor": "#ffffff",
+        "fontSize": 14,
+        "radius": 10
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

@@ -1,0 +1,55 @@
+# ui_texts.txt - key<tab>value (value escapes \n \t \r)
+t_01b3dc1f	● 车辆在线 · 3 项信号
+t_1027cafe	车辆状态
+t_110a7c47	下一站 行程 ▶
+t_19414022	车辆状态 ▶
+t_1ccd03bc	设置校准 ▶
+t_2306fcf3	EDGE 骑行仪
+t_2a4557e1	通勤路线 8 km
+t_3342bbb5	爬坡 4%
+t_348ffdae	76%
+t_3c9db5a7	km/h
+t_4188f74a	◀ 返回
+t_4802f3db	温度 31℃
+t_49dfc47c	里程单位
+t_4d1fa9e7	● 大灯已开
+t_5c932767	续航 76 km
+t_5f66a64c	续航 52km
+t_63e5af53	时长 24 分钟
+t_64493fac	温度 32 ℃
+t_736c7bba	○ 节能回收 已关闭
+t_754cd3e2	屏幕亮度
+t_7968a18a	电池能耗
+t_7d56ed8c	回到主表
+t_81e9e8d9	导航行程
+t_886865de	到达 08:06
+t_8f6beb90	▲ 平稳巡航
+t_90050a0b	能量回收
+t_98b88e4f	● 电量健康
+t_a21855da	68
+t_a241dca0	启动电机
+t_a2a54cdd	环湖路线 15 km
+t_a2ba9c4b	海拔与坡度
+t_a42fd21e	建议 22 km/h
+t_a65e92f7	⚠ 1 条提醒
+t_a7b91268	红绿灯 3 处
+t_a895db8e	里程 8 km
+t_b5080875	换挡 ▶
+t_b5e3ad6f	◇ 复位故障
+t_c718bc4b	○ 电机已停止
+t_ca4d973c	停止
+t_ccf0a8f8	待机中 · 请确认安全
+t_d0a32018	近 5 日耗电趋势
+t_d4735e3a	2
+t_d59376a7	里程 1842
+t_dd902027	转速 0rpm
+t_ddc747c6	固件 v2.4 · 信号正常
+t_e00c915e	山道挑战 24 km
+t_eb045398	● 刹车 正常
+t_ebce89ba	中挡·日常骑行
+t_ed875c73	07:42
+t_f249bfc3	整车自检 通过
+t_f275da5f	电池 76%
+t_f39dda09	80%
+t_fb370acc	设置校准
+t_fde60a3b	当前挡位

@@ -1,0 +1,23 @@
+# ui_texts.txt - key<tab>value (value escapes \n \t \r)
+t_06730068	告警
+t_24cb4c74	● 3 台能耗设备正常
+t_2b5f0b17	目标负荷 60 kW
+t_31727348	近 8 小时负荷
+t_36f33ada	确认
+t_4188f74a	◀ 返回
+t_46530d3d	▼ 较昨日 4.1%
+t_5f7515fc	分项用电
+t_71fc329c	09:41 在线
+t_758d05bf	节能
+t_7db2e189	静音
+t_7f007e65	⚠ 待确认 1 条告警
+t_87b89096	告警与策略
+t_8c2ad6b8	8.4 kW
+t_9c8eb75c	策略
+t_9f3f18be	今日 186.2 kWh
+t_a33db573	总览
+t_a78b4b0d	能耗看板
+t_b0659dec	策略 02 · 待启用
+t_b3fa621b	● 自动调度 已开启
+t_d4c8562d	分项
+t_d502dbab	未处理 1 条 · 今日新增 3 条

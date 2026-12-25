@@ -1,0 +1,689 @@
+{
+  "kind": "page",
+  "id": "Control",
+  "name": "Control",
+  "file": "pages/control.lvpage",
+  "type": "screen",
+  "width": 1024,
+  "height": 600,
+  "bgColor": "#0f172a",
+  "children": [
+    {
+      "id": "ctl_top",
+      "name": "ctl_top",
+      "type": "container",
+      "kind": "widget",
+      "x": 0,
+      "y": 0,
+      "w": 1024,
+      "h": 56,
+      "style": {
+        "bgColor": "#132033",
+        "radius": 0
+      },
+      "children": [
+        {
+          "id": "ctl_title",
+          "name": "ctl_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 14,
+          "w": 300,
+          "h": 28,
+          "text": "◆ 车辆控制",
+          "style": {
+            "fontSize": 20,
+            "textColor": "#e0f2fe"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_back_control",
+          "name": "btn_back_control",
+          "type": "button",
+          "kind": "widget",
+          "x": 900,
+          "y": 10,
+          "w": 104,
+          "h": 38,
+          "text": "◀ 返回",
+          "style": {
+            "bgColor": "#1e293b",
+            "textColor": "#94a3b8",
+            "fontSize": 15,
+            "radius": 8
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "temp_card",
+      "name": "temp_card",
+      "type": "container",
+      "kind": "widget",
+      "x": 20,
+      "y": 72,
+      "w": 320,
+      "h": 300,
+      "style": {
+        "bgColor": "#182338",
+        "borderColor": "#0ea5e9",
+        "borderWidth": 1,
+        "radius": 14
+      },
+      "children": [
+        {
+          "id": "temp_title",
+          "name": "temp_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 14,
+          "w": 200,
+          "h": 24,
+          "text": "座舱温度设定",
+          "style": {
+            "fontSize": 16,
+            "textColor": "#7dd3fc"
+          },
+          "children": []
+        },
+        {
+          "id": "temp_arc",
+          "name": "temp_arc",
+          "type": "meter",
+          "kind": "widget",
+          "x": 90,
+          "y": 44,
+          "w": 140,
+          "h": 140,
+          "value": 24.0,
+          "style": {
+            "textColor": "#38bdf8"
+          },
+          "children": []
+        },
+        {
+          "id": "temp_readout",
+          "name": "temp_readout",
+          "type": "label",
+          "kind": "widget",
+          "x": 70,
+          "y": 120,
+          "w": 180,
+          "h": 34,
+          "text": "24 ℃",
+          "style": {
+            "fontSize": 26,
+            "textColor": "#e0f2fe",
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "temp_slider",
+          "name": "temp_slider",
+          "type": "bar",
+          "kind": "widget",
+          "x": 30,
+          "y": 200,
+          "w": 260,
+          "h": 24,
+          "value": 24.0,
+          "style": {
+            "textColor": "#38bdf8"
+          },
+          "children": []
+        },
+        {
+          "id": "temp_tip",
+          "name": "temp_tip",
+          "type": "label",
+          "kind": "widget",
+          "x": 30,
+          "y": 240,
+          "w": 260,
+          "h": 44,
+          "text": "左右拖动调节目标温度 16~30 ℃",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#64748b",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "fan_card",
+      "name": "fan_card",
+      "type": "container",
+      "kind": "widget",
+      "x": 356,
+      "y": 72,
+      "w": 320,
+      "h": 300,
+      "style": {
+        "bgColor": "#182338",
+        "borderColor": "#2b3b55",
+        "borderWidth": 1,
+        "radius": 14
+      },
+      "children": [
+        {
+          "id": "fan_title",
+          "name": "fan_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 14,
+          "w": 200,
+          "h": 24,
+          "text": "送风机风量",
+          "style": {
+            "fontSize": 16,
+            "textColor": "#7dd3fc"
+          },
+          "children": []
+        },
+        {
+          "id": "fan_readout",
+          "name": "fan_readout",
+          "type": "label",
+          "kind": "widget",
+          "x": 70,
+          "y": 50,
+          "w": 180,
+          "h": 34,
+          "text": "风量 60 %",
+          "style": {
+            "fontSize": 24,
+            "textColor": "#e0f2fe",
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "fan_bar",
+          "name": "fan_bar",
+          "type": "bar",
+          "kind": "widget",
+          "x": 30,
+          "y": 100,
+          "w": 260,
+          "h": 24,
+          "value": 60.0,
+          "style": {
+            "textColor": "#38bdf8"
+          },
+          "children": []
+        },
+        {
+          "id": "fan_slider",
+          "name": "fan_slider",
+          "type": "bar",
+          "kind": "widget",
+          "x": 30,
+          "y": 150,
+          "w": 260,
+          "h": 24,
+          "value": 60.0,
+          "style": {
+            "textColor": "#38bdf8"
+          },
+          "children": []
+        },
+        {
+          "id": "fan_speed_label",
+          "name": "fan_speed_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 30,
+          "y": 192,
+          "w": 260,
+          "h": 24,
+          "text": "当前档位 · 中速",
+          "style": {
+            "fontSize": 14,
+            "textColor": "#94a3b8",
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "sw_fan_auto",
+          "name": "sw_fan_auto",
+          "type": "led",
+          "kind": "widget",
+          "x": 130,
+          "y": 236,
+          "w": 60,
+          "h": 32,
+          "text": "自动",
+          "checked": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "dev_ctrl",
+      "name": "dev_ctrl",
+      "type": "container",
+      "kind": "widget",
+      "x": 692,
+      "y": 72,
+      "w": 312,
+      "h": 300,
+      "style": {
+        "bgColor": "#16202f",
+        "borderColor": "#2b3b55",
+        "borderWidth": 1,
+        "radius": 14
+      },
+      "children": [
+        {
+          "id": "ctrl_ahu",
+          "name": "ctrl_ahu",
+          "type": "animimg",
+          "kind": "widget",
+          "x": 20,
+          "y": 20,
+          "w": 96,
+          "h": 100,
+          "device": "ahu",
+          "state": "running",
+          "tips": "空调箱：启动/停止/复位由右侧按钮 ui.device_state 下发",
+          "children": [],
+          "frames": [
+            "devstate_ahu_fault.png",
+            "devstate_ahu_run.png",
+            "devstate_ahu_stop.png"
+          ],
+          "src": "devstate_ahu_fault.png"
+        },
+        {
+          "id": "ctrl_fan",
+          "name": "ctrl_fan",
+          "type": "animimg",
+          "kind": "widget",
+          "x": 150,
+          "y": 20,
+          "w": 96,
+          "h": 100,
+          "device": "fan",
+          "state": "running",
+          "tips": "送风机：启停按钮调用 ui.device_state",
+          "children": [],
+          "frames": [
+            "devstate_fan_fault.png",
+            "devstate_fan_run.png",
+            "devstate_fan_stop.png"
+          ],
+          "src": "devstate_fan_fault.png"
+        },
+        {
+          "id": "btn_cabin_start",
+          "name": "btn_cabin_start",
+          "type": "button",
+          "kind": "widget",
+          "x": 20,
+          "y": 136,
+          "w": 82,
+          "h": 48,
+          "text": "启动",
+          "style": {
+            "bgColor": "#16a34a",
+            "textColor": "#ffffff",
+            "fontSize": 16,
+            "radius": 10,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_cabin_stop",
+          "name": "btn_cabin_stop",
+          "type": "button",
+          "kind": "widget",
+          "x": 112,
+          "y": 136,
+          "w": 82,
+          "h": 48,
+          "text": "停止",
+          "style": {
+            "bgColor": "#b91c1c",
+            "textColor": "#ffffff",
+            "fontSize": 16,
+            "radius": 10,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_cabin_reset",
+          "name": "btn_cabin_reset",
+          "type": "button",
+          "kind": "widget",
+          "x": 204,
+          "y": 136,
+          "w": 82,
+          "h": 48,
+          "text": "复位",
+          "style": {
+            "bgColor": "#334155",
+            "textColor": "#e2e8f0",
+            "fontSize": 16,
+            "radius": 10,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_fan_start",
+          "name": "btn_fan_start",
+          "type": "button",
+          "kind": "widget",
+          "x": 20,
+          "y": 196,
+          "w": 82,
+          "h": 48,
+          "text": "启动",
+          "style": {
+            "bgColor": "#16a34a",
+            "textColor": "#ffffff",
+            "fontSize": 16,
+            "radius": 10,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_fan_stop",
+          "name": "btn_fan_stop",
+          "type": "button",
+          "kind": "widget",
+          "x": 112,
+          "y": 196,
+          "w": 82,
+          "h": 48,
+          "text": "停止",
+          "style": {
+            "bgColor": "#b91c1c",
+            "textColor": "#ffffff",
+            "fontSize": 16,
+            "radius": 10,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_fan_reset",
+          "name": "btn_fan_reset",
+          "type": "button",
+          "kind": "widget",
+          "x": 204,
+          "y": 196,
+          "w": 82,
+          "h": 48,
+          "text": "复位",
+          "style": {
+            "bgColor": "#334155",
+            "textColor": "#e2e8f0",
+            "fontSize": 16,
+            "radius": 10,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "ctrl_hint",
+          "name": "ctrl_hint",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 254,
+          "w": 266,
+          "h": 32,
+          "text": "命令下发后进入过渡态再确认",
+          "style": {
+            "fontSize": 13,
+            "textColor": "#64748b",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "mode_card",
+      "name": "mode_card",
+      "type": "container",
+      "kind": "widget",
+      "x": 20,
+      "y": 388,
+      "w": 984,
+      "h": 104,
+      "style": {
+        "bgColor": "#182338",
+        "borderColor": "#2b3b55",
+        "borderWidth": 1,
+        "radius": 14
+      },
+      "children": [
+        {
+          "id": "mode_title",
+          "name": "mode_title",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 12,
+          "w": 200,
+          "h": 22,
+          "text": "驾驶模式",
+          "style": {
+            "fontSize": 16,
+            "textColor": "#7dd3fc"
+          },
+          "children": []
+        },
+        {
+          "id": "mode_roller",
+          "name": "mode_roller",
+          "type": "label",
+          "kind": "widget",
+          "x": 20,
+          "y": 40,
+          "w": 200,
+          "h": 48,
+          "options": [
+            "舒适",
+            "运动",
+            "雪地",
+            "经济"
+          ],
+          "style": {
+            "textColor": "#e0f2fe",
+            "fontSize": 16
+          },
+          "children": []
+        },
+        {
+          "id": "mode_state",
+          "name": "mode_state",
+          "type": "label",
+          "kind": "widget",
+          "x": 250,
+          "y": 42,
+          "w": 300,
+          "h": 40,
+          "text": "驾驶模式 · 舒适",
+          "style": {
+            "fontSize": 18,
+            "textColor": "#38bdf8"
+          },
+          "children": []
+        },
+        {
+          "id": "sw_recirc",
+          "name": "sw_recirc",
+          "type": "led",
+          "kind": "widget",
+          "x": 600,
+          "y": 24,
+          "w": 60,
+          "h": 32,
+          "children": []
+        },
+        {
+          "id": "recirc_state",
+          "name": "recirc_state",
+          "type": "label",
+          "kind": "widget",
+          "x": 676,
+          "y": 28,
+          "w": 200,
+          "h": 26,
+          "text": "○ 内循环 · 已关闭",
+          "style": {
+            "fontSize": 15,
+            "textColor": "#94a3b8"
+          },
+          "children": []
+        },
+        {
+          "id": "sw_defrost",
+          "name": "sw_defrost",
+          "type": "led",
+          "kind": "widget",
+          "x": 600,
+          "y": 62,
+          "w": 60,
+          "h": 32,
+          "checked": true,
+          "children": []
+        },
+        {
+          "id": "defrost_state",
+          "name": "defrost_state",
+          "type": "label",
+          "kind": "widget",
+          "x": 676,
+          "y": 66,
+          "w": 200,
+          "h": 26,
+          "text": "● 除霜 · 工作中",
+          "style": {
+            "fontSize": 15,
+            "textColor": "#4ade80"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "ctl_bottom",
+      "name": "ctl_bottom",
+      "type": "container",
+      "kind": "widget",
+      "x": 20,
+      "y": 508,
+      "w": 984,
+      "h": 68,
+      "style": {
+        "bgColor": "#132033",
+        "radius": 12
+      },
+      "children": [
+        {
+          "id": "btn_ctl_drive",
+          "name": "btn_ctl_drive",
+          "type": "button",
+          "kind": "widget",
+          "x": 16,
+          "y": 10,
+          "w": 220,
+          "h": 48,
+          "text": "驾驶",
+          "style": {
+            "bgColor": "#1e3a5f",
+            "textColor": "#e0f2fe",
+            "fontSize": 17,
+            "radius": 10
+          },
+          "anim": {
+            "target": "Drive"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_ctl_energy",
+          "name": "btn_ctl_energy",
+          "type": "button",
+          "kind": "widget",
+          "x": 252,
+          "y": 10,
+          "w": 220,
+          "h": 48,
+          "text": "能耗趋势",
+          "style": {
+            "bgColor": "#1e3a5f",
+            "textColor": "#e0f2fe",
+            "fontSize": 17,
+            "radius": 10
+          },
+          "anim": {
+            "target": "Energy"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_ctl_settings",
+          "name": "btn_ctl_settings",
+          "type": "button",
+          "kind": "widget",
+          "x": 488,
+          "y": 10,
+          "w": 220,
+          "h": 48,
+          "text": "座舱设置",
+          "style": {
+            "bgColor": "#1e3a5f",
+            "textColor": "#e0f2fe",
+            "fontSize": 17,
+            "radius": 10
+          },
+          "anim": {
+            "target": "Settings"
+          },
+          "children": []
+        },
+        {
+          "id": "btn_ctl_home",
+          "name": "btn_ctl_home",
+          "type": "button",
+          "kind": "widget",
+          "x": 724,
+          "y": 10,
+          "w": 244,
+          "h": 48,
+          "text": "返回总览",
+          "style": {
+            "bgColor": "#0ea5e9",
+            "textColor": "#ffffff",
+            "fontSize": 17,
+            "radius": 10
+          },
+          "anim": {
+            "target": "Drive"
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

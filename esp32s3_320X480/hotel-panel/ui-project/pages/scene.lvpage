@@ -1,0 +1,236 @@
+{
+  "kind": "page",
+  "id": "Scene",
+  "name": "Scene",
+  "file": "pages/scene.lvpage",
+  "type": "screen",
+  "width": 320,
+  "height": 480,
+  "bgColor": "#000000",
+  "children": [
+    {
+      "id": "scene_title",
+      "name": "scene_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 8,
+      "w": 200,
+      "h": 24,
+      "text": "场景模式",
+      "style": {
+        "textColor": "#ffffff",
+        "fontSize": 18,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "scene_now2",
+      "name": "scene_now2",
+      "type": "label",
+      "kind": "widget",
+      "x": 190,
+      "y": 8,
+      "w": 120,
+      "h": 24,
+      "text": "当前 · 明亮",
+      "style": {
+        "textColor": "#ffd600",
+        "fontSize": 14,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "bright_arc",
+      "name": "bright_arc",
+      "type": "meter",
+      "kind": "widget",
+      "x": 10,
+      "y": 40,
+      "w": 120,
+      "h": 120,
+      "value": 85.0,
+      "style": {
+        "textColor": "#ffd600",
+        "fontSize": 18
+      },
+      "children": []
+    },
+    {
+      "id": "light_label",
+      "name": "light_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 46,
+      "y": 80,
+      "w": 60,
+      "h": 22,
+      "text": "85%",
+      "style": {
+        "textColor": "#ffffff",
+        "fontSize": 20,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "scene_desc",
+      "name": "scene_desc",
+      "type": "label",
+      "kind": "widget",
+      "x": 142,
+      "y": 44,
+      "w": 168,
+      "h": 64,
+      "text": "全灯亮起 · 窗帘半开 · 空调 24℃",
+      "style": {
+        "backgroundColor": "#111111",
+        "textColor": "#a0a0a0",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#333333",
+        "fontSize": 13,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "light_slider",
+      "name": "light_slider",
+      "type": "slider",
+      "kind": "widget",
+      "x": 142,
+      "y": 120,
+      "w": 168,
+      "h": 20,
+      "value": 85.0,
+      "style": {
+        "backgroundColor": "#333333",
+        "textColor": "#ffd600",
+        "radius": 10
+      },
+      "children": []
+    },
+    {
+      "id": "scene_bright",
+      "name": "scene_bright",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 176,
+      "w": 148,
+      "h": 56,
+      "text": "☀ 明亮",
+      "style": {
+        "backgroundColor": "#ffd600",
+        "textColor": "#000000",
+        "radius": 10,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "scene_sleep",
+      "name": "scene_sleep",
+      "type": "button",
+      "kind": "widget",
+      "x": 162,
+      "y": 176,
+      "w": 148,
+      "h": 56,
+      "text": "☁ 睡眠",
+      "style": {
+        "backgroundColor": "#111111",
+        "textColor": "#ffffff",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#333333",
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "scene_read",
+      "name": "scene_read",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 240,
+      "w": 148,
+      "h": 56,
+      "text": "★ 阅读",
+      "style": {
+        "backgroundColor": "#111111",
+        "textColor": "#ffd600",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#ffd600",
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "scene_leave",
+      "name": "scene_leave",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 376,
+      "w": 148,
+      "h": 56,
+      "text": "◀ 离开",
+      "style": {
+        "backgroundColor": "#111111",
+        "textColor": "#a0a0a0",
+        "radius": 10,
+        "borderWidth": 1,
+        "borderColor": "#333333",
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "scene_hint",
+      "name": "scene_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 308,
+      "w": 300,
+      "h": 24,
+      "text": "● 场景已同步至空调与窗帘",
+      "style": {
+        "textColor": "#a0a0a0",
+        "fontSize": 12,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_back_scene",
+      "name": "nav_back_scene",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 438,
+      "w": 300,
+      "h": 34,
+      "text": "← 返回总览",
+      "style": {
+        "backgroundColor": "#1a1a1a",
+        "textColor": "#a0a0a0",
+        "radius": 8,
+        "fontSize": 14
+      },
+      "anim": {
+        "target": "Main"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

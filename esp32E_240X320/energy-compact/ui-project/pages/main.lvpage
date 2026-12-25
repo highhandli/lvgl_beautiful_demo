@@ -1,0 +1,231 @@
+{
+  "kind": "page",
+  "id": "Main",
+  "name": "Main",
+  "file": "pages/main.lvpage",
+  "type": "screen",
+  "width": 240,
+  "height": 320,
+  "bgColor": "#F4F5F5",
+  "children": [
+    {
+      "id": "title_label",
+      "name": "title_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 8,
+      "w": 150,
+      "h": 26,
+      "text": "能耗看板",
+      "style": {
+        "textColor": "#20282C",
+        "fontSize": 20,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "online_label",
+      "name": "online_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 158,
+      "y": 10,
+      "w": 72,
+      "h": 20,
+      "text": "● 在线 12",
+      "style": {
+        "textColor": "#157E91",
+        "fontSize": 13,
+        "textAlign": "right"
+      },
+      "children": []
+    },
+    {
+      "id": "today_arc",
+      "name": "today_arc",
+      "type": "meter",
+      "kind": "widget",
+      "x": 60,
+      "y": 36,
+      "w": 120,
+      "h": 110,
+      "text": "78%",
+      "value": 78.0,
+      "style": {
+        "textColor": "#157E91",
+        "fontSize": 22,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "today_label",
+      "name": "today_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 10,
+      "y": 148,
+      "w": 220,
+      "h": 20,
+      "text": "今日 86.2 kWh · 目标 110",
+      "style": {
+        "textColor": "#737D82",
+        "fontSize": 13,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "kpi_ac",
+      "name": "kpi_ac",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 10,
+      "y": 172,
+      "w": 68,
+      "h": 56,
+      "text": "空调 38.6",
+      "style": {
+        "backgroundColor": "#FFFFFF",
+        "textColor": "#157E91",
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#BEC5C8",
+        "fontSize": 12,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "kpi_light",
+      "name": "kpi_light",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 86,
+      "y": 172,
+      "w": 68,
+      "h": 56,
+      "text": "照明 21.4",
+      "style": {
+        "backgroundColor": "#FFFFFF",
+        "textColor": "#20282C",
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#BEC5C8",
+        "fontSize": 12,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "kpi_other",
+      "name": "kpi_other",
+      "type": "sensor_card",
+      "kind": "widget",
+      "x": 162,
+      "y": 172,
+      "w": 68,
+      "h": 56,
+      "text": "动力 26.2",
+      "style": {
+        "backgroundColor": "#FFFFFF",
+        "textColor": "#737D82",
+        "radius": 8,
+        "borderWidth": 1,
+        "borderColor": "#BEC5C8",
+        "fontSize": 12,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_detail",
+      "name": "nav_detail",
+      "type": "button",
+      "kind": "widget",
+      "x": 10,
+      "y": 240,
+      "w": 50,
+      "h": 32,
+      "text": "分时",
+      "style": {
+        "backgroundColor": "#157E91",
+        "textColor": "#FFFFFF",
+        "fontSize": 13,
+        "radius": 8
+      },
+      "anim": {
+        "target": "Detail"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_strategy",
+      "name": "nav_strategy",
+      "type": "button",
+      "kind": "widget",
+      "x": 68,
+      "y": 240,
+      "w": 50,
+      "h": 32,
+      "text": "策略",
+      "style": {
+        "backgroundColor": "#FFFFFF",
+        "textColor": "#157E91",
+        "borderWidth": 2,
+        "borderColor": "#157E91",
+        "fontSize": 13,
+        "radius": 8
+      },
+      "anim": {
+        "target": "Strategy"
+      },
+      "children": []
+    },
+    {
+      "id": "nav_settings",
+      "name": "nav_settings",
+      "type": "button",
+      "kind": "widget",
+      "x": 126,
+      "y": 240,
+      "w": 50,
+      "h": 32,
+      "text": "告警",
+      "style": {
+        "backgroundColor": "#FFFFFF",
+        "textColor": "#737D82",
+        "borderWidth": 2,
+        "borderColor": "#BEC5C8",
+        "fontSize": 13,
+        "radius": 8
+      },
+      "anim": {
+        "target": "Settings"
+      },
+      "children": []
+    },
+    {
+      "id": "clock_label",
+      "name": "clock_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 184,
+      "y": 244,
+      "w": 46,
+      "h": 22,
+      "text": "16:08",
+      "style": {
+        "textColor": "#737D82",
+        "fontSize": 12,
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": true,
+  "aiGenerated": true
+}

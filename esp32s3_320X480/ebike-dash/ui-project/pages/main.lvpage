@@ -1,0 +1,441 @@
+{
+  "kind": "page",
+  "id": "Main",
+  "name": "Main",
+  "file": "pages/main.lvpage",
+  "type": "screen",
+  "width": 320,
+  "height": 480,
+  "bgColor": "#111a14",
+  "children": [
+    {
+      "id": "main_head",
+      "name": "main_head",
+      "type": "container",
+      "kind": "widget",
+      "x": 8,
+      "y": 8,
+      "w": 304,
+      "h": 40,
+      "style": {
+        "bgColor": "#1a241d",
+        "radius": 10,
+        "borderColor": "#2c3a2f",
+        "borderWidth": 1
+      },
+      "children": [
+        {
+          "id": "brand_label",
+          "name": "brand_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 10,
+          "y": 4,
+          "w": 160,
+          "h": 16,
+          "text": "EDGE 骑行仪",
+          "style": {
+            "textColor": "#e8f0e4",
+            "fontSize": 15
+          },
+          "children": []
+        },
+        {
+          "id": "head_time",
+          "name": "head_time",
+          "type": "label",
+          "kind": "widget",
+          "x": 210,
+          "y": 4,
+          "w": 84,
+          "h": 16,
+          "text": "07:42",
+          "style": {
+            "textColor": "#9db29a",
+            "fontSize": 12,
+            "textAlign": "right"
+          },
+          "children": []
+        },
+        {
+          "id": "head_online",
+          "name": "head_online",
+          "type": "label",
+          "kind": "widget",
+          "x": 10,
+          "y": 21,
+          "w": 200,
+          "h": 14,
+          "text": "● 车辆在线 · 3 项信号",
+          "style": {
+            "textColor": "#4ade80",
+            "fontSize": 11
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "speed_panel",
+      "name": "speed_panel",
+      "type": "container",
+      "kind": "widget",
+      "x": 8,
+      "y": 54,
+      "w": 304,
+      "h": 168,
+      "style": {
+        "bgColor": "#1a241d",
+        "radius": 12,
+        "borderColor": "#2c3a2f",
+        "borderWidth": 1
+      },
+      "children": [
+        {
+          "id": "speed_arc",
+          "name": "speed_arc",
+          "type": "meter",
+          "kind": "widget",
+          "x": 92,
+          "y": 6,
+          "w": 120,
+          "h": 120,
+          "value": 68.0,
+          "style": {
+            "textColor": "#4ade80"
+          },
+          "children": []
+        },
+        {
+          "id": "speed_big",
+          "name": "speed_big",
+          "type": "label",
+          "kind": "widget",
+          "x": 92,
+          "y": 40,
+          "w": 120,
+          "h": 44,
+          "text": "68",
+          "style": {
+            "textColor": "#e8f0e4",
+            "fontSize": 42,
+            "textAlign": "center",
+            "textFont": "Montserrat"
+          },
+          "children": []
+        },
+        {
+          "id": "speed_unit",
+          "name": "speed_unit",
+          "type": "label",
+          "kind": "widget",
+          "x": 92,
+          "y": 86,
+          "w": 120,
+          "h": 16,
+          "text": "km/h",
+          "style": {
+            "textColor": "#9db29a",
+            "fontSize": 12,
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "speed_hint",
+          "name": "speed_hint",
+          "type": "label",
+          "kind": "widget",
+          "x": 10,
+          "y": 136,
+          "w": 130,
+          "h": 18,
+          "text": "▲ 平稳巡航",
+          "style": {
+            "textColor": "#a3e635",
+            "fontSize": 12
+          },
+          "children": []
+        },
+        {
+          "id": "gear_btn",
+          "name": "gear_btn",
+          "type": "button",
+          "kind": "widget",
+          "x": 200,
+          "y": 130,
+          "w": 92,
+          "h": 30,
+          "text": "换挡 ▶",
+          "style": {
+            "bgColor": "#2c3a2f",
+            "textColor": "#a3e635",
+            "fontSize": 13,
+            "radius": 8,
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "gear_row",
+      "name": "gear_row",
+      "type": "container",
+      "kind": "widget",
+      "x": 8,
+      "y": 230,
+      "w": 304,
+      "h": 70,
+      "style": {
+        "bgColor": "#1a241d",
+        "radius": 10,
+        "borderColor": "#2c3a2f",
+        "borderWidth": 1
+      },
+      "children": [
+        {
+          "id": "gear_label",
+          "name": "gear_label",
+          "type": "label",
+          "kind": "widget",
+          "x": 10,
+          "y": 6,
+          "w": 80,
+          "h": 16,
+          "text": "当前挡位",
+          "style": {
+            "textColor": "#9db29a",
+            "fontSize": 12
+          },
+          "children": []
+        },
+        {
+          "id": "gear_val",
+          "name": "gear_val",
+          "type": "label",
+          "kind": "widget",
+          "x": 10,
+          "y": 24,
+          "w": 60,
+          "h": 34,
+          "text": "2",
+          "style": {
+            "textColor": "#fbbf24",
+            "fontSize": 30,
+            "textFont": "Montserrat"
+          },
+          "children": []
+        },
+        {
+          "id": "gear_hint",
+          "name": "gear_hint",
+          "type": "label",
+          "kind": "widget",
+          "x": 80,
+          "y": 30,
+          "w": 120,
+          "h": 18,
+          "text": "中挡·日常骑行",
+          "style": {
+            "textColor": "#e8f0e4",
+            "fontSize": 12
+          },
+          "children": []
+        },
+        {
+          "id": "light_switch",
+          "name": "light_switch",
+          "type": "led",
+          "kind": "widget",
+          "x": 218,
+          "y": 8,
+          "w": 50,
+          "h": 28,
+          "checked": true,
+          "children": []
+        },
+        {
+          "id": "light_txt",
+          "name": "light_txt",
+          "type": "label",
+          "kind": "widget",
+          "x": 196,
+          "y": 44,
+          "w": 100,
+          "h": 16,
+          "text": "● 大灯已开",
+          "style": {
+            "textColor": "#a3e635",
+            "fontSize": 11,
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "main_kpi",
+      "name": "main_kpi",
+      "type": "container",
+      "kind": "widget",
+      "x": 8,
+      "y": 308,
+      "w": 304,
+      "h": 62,
+      "style": {
+        "bgColor": "#1a241d",
+        "radius": 10,
+        "borderColor": "#2c3a2f",
+        "borderWidth": 1
+      },
+      "children": [
+        {
+          "id": "kpi_bat",
+          "name": "kpi_bat",
+          "type": "sensor_card",
+          "kind": "widget",
+          "x": 6,
+          "y": 6,
+          "w": 92,
+          "h": 50,
+          "text": "电池 76%",
+          "style": {
+            "bgColor": "#223026",
+            "textColor": "#4ade80",
+            "fontSize": 13,
+            "radius": 8
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_range",
+          "name": "kpi_range",
+          "type": "sensor_card",
+          "kind": "widget",
+          "x": 106,
+          "y": 6,
+          "w": 92,
+          "h": 50,
+          "text": "续航 52km",
+          "style": {
+            "bgColor": "#223026",
+            "textColor": "#a3e635",
+            "fontSize": 13,
+            "radius": 8
+          },
+          "children": []
+        },
+        {
+          "id": "kpi_odo",
+          "name": "kpi_odo",
+          "type": "sensor_card",
+          "kind": "widget",
+          "x": 206,
+          "y": 6,
+          "w": 92,
+          "h": 50,
+          "text": "里程 1842",
+          "style": {
+            "bgColor": "#223026",
+            "textColor": "#fbbf24",
+            "fontSize": 13,
+            "radius": 8
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "main_nav",
+      "name": "main_nav",
+      "type": "container",
+      "kind": "widget",
+      "x": 8,
+      "y": 378,
+      "w": 304,
+      "h": 94,
+      "style": {
+        "bgColor": "#111a14",
+        "radius": 0
+      },
+      "children": [
+        {
+          "id": "nav_battery",
+          "name": "nav_battery",
+          "type": "button",
+          "kind": "widget",
+          "x": 0,
+          "y": 0,
+          "w": 146,
+          "h": 42,
+          "text": "电池能耗",
+          "style": {
+            "bgColor": "#223026",
+            "textColor": "#4ade80",
+            "fontSize": 14,
+            "radius": 10
+          },
+          "children": []
+        },
+        {
+          "id": "nav_trip",
+          "name": "nav_trip",
+          "type": "button",
+          "kind": "widget",
+          "x": 158,
+          "y": 0,
+          "w": 146,
+          "h": 42,
+          "text": "导航行程",
+          "style": {
+            "bgColor": "#223026",
+            "textColor": "#a3e635",
+            "fontSize": 14,
+            "radius": 10
+          },
+          "children": []
+        },
+        {
+          "id": "nav_health",
+          "name": "nav_health",
+          "type": "button",
+          "kind": "widget",
+          "x": 0,
+          "y": 52,
+          "w": 146,
+          "h": 42,
+          "text": "车辆状态",
+          "style": {
+            "bgColor": "#223026",
+            "textColor": "#fbbf24",
+            "fontSize": 14,
+            "radius": 10
+          },
+          "children": []
+        },
+        {
+          "id": "nav_settings",
+          "name": "nav_settings",
+          "type": "button",
+          "kind": "widget",
+          "x": 158,
+          "y": 52,
+          "w": 146,
+          "h": 42,
+          "text": "设置校准",
+          "style": {
+            "bgColor": "#223026",
+            "textColor": "#9db29a",
+            "fontSize": 14,
+            "radius": 10
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "version": 1,
+  "home": true,
+  "aiGenerated": true
+}

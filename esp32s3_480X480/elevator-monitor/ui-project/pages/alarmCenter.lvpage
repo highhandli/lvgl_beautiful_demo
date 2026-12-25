@@ -1,0 +1,243 @@
+{
+  "kind": "page",
+  "id": "AlarmCenter",
+  "name": "AlarmCenter",
+  "file": "pages/alarmCenter.lvpage",
+  "type": "screen",
+  "width": 480,
+  "height": 480,
+  "bgColor": "#f4f5f7",
+  "children": [
+    {
+      "id": "alarm_title",
+      "name": "alarm_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 14,
+      "w": 240,
+      "h": 28,
+      "text": "告警中心",
+      "style": {
+        "textColor": "#111827",
+        "fontSize": 18,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_kpi",
+      "name": "alarm_kpi",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 48,
+      "w": 180,
+      "h": 30,
+      "text": "未处理 2 条",
+      "style": {
+        "textColor": "#ef4444",
+        "fontSize": 20,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_state",
+      "name": "alarm_state",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 248,
+      "y": 48,
+      "w": 216,
+      "h": 30,
+      "text": "● 含 1 条困人报警",
+      "style": {
+        "bgColor": "#fdeaea",
+        "textColor": "#ef4444",
+        "radius": 15,
+        "fontSize": 14,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_row_top",
+      "name": "alarm_row_top",
+      "type": "sensor_alarm",
+      "kind": "widget",
+      "x": 16,
+      "y": 90,
+      "w": 448,
+      "h": 62,
+      "text": "⚠ 困人报警 · 07 层 · 09:38",
+      "style": {
+        "bgColor": "#fdeaea",
+        "textColor": "#ef4444",
+        "radius": 10,
+        "fontSize": 15,
+        "borderWidth": 2,
+        "borderColor": "#ef4444"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_row_2",
+      "name": "alarm_row_2",
+      "type": "sensor_alarm",
+      "kind": "widget",
+      "x": 16,
+      "y": 162,
+      "w": 448,
+      "h": 56,
+      "text": "⚠ 门锁异常 · 03 层 · 09:12",
+      "style": {
+        "bgColor": "#fdf4e3",
+        "textColor": "#f59e0b",
+        "radius": 10,
+        "fontSize": 15,
+        "borderWidth": 1,
+        "borderColor": "#f59e0b"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_row_3",
+      "name": "alarm_row_3",
+      "type": "sensor_alarm",
+      "kind": "widget",
+      "x": 16,
+      "y": 228,
+      "w": 448,
+      "h": 56,
+      "text": "○ 平层偏差提示 · 09 层 · 08:40",
+      "style": {
+        "bgColor": "#ffffff",
+        "textColor": "#6b7280",
+        "radius": 10,
+        "fontSize": 15,
+        "borderWidth": 1,
+        "borderColor": "#e5e7eb"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_alarm_confirm",
+      "name": "btn_alarm_confirm",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 300,
+      "w": 214,
+      "h": 56,
+      "text": "✓ 确认处理",
+      "style": {
+        "bgColor": "#10b981",
+        "textColor": "#ffffff",
+        "radius": 10,
+        "fontSize": 17
+      },
+      "children": []
+    },
+    {
+      "id": "btn_alarm_ignore",
+      "name": "btn_alarm_ignore",
+      "type": "button",
+      "kind": "widget",
+      "x": 250,
+      "y": 300,
+      "w": 214,
+      "h": 56,
+      "text": "○ 挂起待复查",
+      "style": {
+        "bgColor": "#ffffff",
+        "textColor": "#6b7280",
+        "radius": 10,
+        "fontSize": 17,
+        "borderWidth": 1,
+        "borderColor": "#d5dbe3"
+      },
+      "children": []
+    },
+    {
+      "id": "alarm_tip",
+      "name": "alarm_tip",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 366,
+      "w": 448,
+      "h": 44,
+      "text": "困人报警须由值班人员 A 现场确认后方可复位",
+      "style": {
+        "bgColor": "#ffffff",
+        "textColor": "#6b7280",
+        "radius": 10,
+        "fontSize": 13,
+        "textAlign": "center",
+        "borderWidth": 1,
+        "borderColor": "#e5e7eb"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_alarm_back",
+      "name": "btn_alarm_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 426,
+      "w": 140,
+      "h": 44,
+      "text": "◀ 返回总览",
+      "style": {
+        "bgColor": "#ffffff",
+        "textColor": "#6b7280",
+        "radius": 10,
+        "fontSize": 15,
+        "borderWidth": 1,
+        "borderColor": "#d5dbe3"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_alarm_car",
+      "name": "btn_alarm_car",
+      "type": "button",
+      "kind": "widget",
+      "x": 170,
+      "y": 426,
+      "w": 140,
+      "h": 44,
+      "text": "轿厢操控 ▶",
+      "style": {
+        "bgColor": "#e8eef8",
+        "textColor": "#3b82f6",
+        "radius": 10,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "btn_alarm_maint",
+      "name": "btn_alarm_maint",
+      "type": "button",
+      "kind": "widget",
+      "x": 324,
+      "y": 426,
+      "w": 140,
+      "h": 44,
+      "text": "◆ 维保模式",
+      "style": {
+        "bgColor": "#fdf4e3",
+        "textColor": "#f59e0b",
+        "radius": 10,
+        "fontSize": 15
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}

@@ -1,0 +1,309 @@
+{
+  "kind": "page",
+  "id": "MaintMode",
+  "name": "MaintMode",
+  "file": "pages/maintMode.lvpage",
+  "type": "screen",
+  "width": 480,
+  "height": 480,
+  "bgColor": "#f4f5f7",
+  "children": [
+    {
+      "id": "maint_title",
+      "name": "maint_title",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 14,
+      "w": 260,
+      "h": 28,
+      "text": "维保模式 · 检修",
+      "style": {
+        "textColor": "#111827",
+        "fontSize": 18,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "maint_state",
+      "name": "maint_state",
+      "type": "sensor_status",
+      "kind": "widget",
+      "x": 16,
+      "y": 50,
+      "w": 448,
+      "h": 40,
+      "text": "◇ 维保模式已关闭",
+      "style": {
+        "bgColor": "#fdf4e3",
+        "textColor": "#f59e0b",
+        "radius": 10,
+        "fontSize": 15,
+        "textAlign": "center"
+      },
+      "children": []
+    },
+    {
+      "id": "maint_switch",
+      "name": "maint_switch",
+      "type": "switch",
+      "kind": "widget",
+      "x": 16,
+      "y": 104,
+      "w": 52,
+      "h": 28,
+      "style": {
+        "bgColor": "#e5e7eb",
+        "textColor": "#10b981"
+      },
+      "children": []
+    },
+    {
+      "id": "maint_sw_label",
+      "name": "maint_sw_label",
+      "type": "label",
+      "kind": "widget",
+      "x": 80,
+      "y": 106,
+      "w": 384,
+      "h": 28,
+      "text": "启用维保 · 屏蔽厅外召梯",
+      "style": {
+        "textColor": "#111827",
+        "fontSize": 15,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "maint_hint",
+      "name": "maint_hint",
+      "type": "label",
+      "kind": "widget",
+      "x": 16,
+      "y": 140,
+      "w": 448,
+      "h": 24,
+      "text": "召梯恢复正常",
+      "style": {
+        "textColor": "#6b7280",
+        "fontSize": 13,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "maint_card",
+      "name": "maint_card",
+      "type": "container",
+      "kind": "widget",
+      "x": 16,
+      "y": 176,
+      "w": 448,
+      "h": 132,
+      "style": {
+        "bgColor": "#ffffff",
+        "radius": 12,
+        "borderWidth": 1,
+        "borderColor": "#e5e7eb"
+      },
+      "children": [
+        {
+          "id": "rise_slider",
+          "name": "rise_slider",
+          "type": "bar",
+          "kind": "widget",
+          "x": 16,
+          "y": 20,
+          "w": 416,
+          "h": 20,
+          "value": 24.0,
+          "style": {
+            "bgColor": "#e8eef8",
+            "textColor": "#3b82f6"
+          },
+          "children": []
+        },
+        {
+          "id": "rise_text",
+          "name": "rise_text",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 48,
+          "w": 416,
+          "h": 24,
+          "text": "● 加速时间 24 s",
+          "style": {
+            "textColor": "#111827",
+            "fontSize": 15,
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "rise_bar",
+          "name": "rise_bar",
+          "type": "bar",
+          "kind": "widget",
+          "x": 16,
+          "y": 80,
+          "w": 416,
+          "h": 14,
+          "value": 24.0,
+          "style": {
+            "bgColor": "#e8eef8",
+            "textColor": "#3b82f6"
+          },
+          "children": []
+        },
+        {
+          "id": "rise_hint",
+          "name": "rise_hint",
+          "type": "label",
+          "kind": "widget",
+          "x": 16,
+          "y": 100,
+          "w": 416,
+          "h": 22,
+          "text": "调整仅影响检修运行速度",
+          "style": {
+            "textColor": "#6b7280",
+            "fontSize": 13,
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "maint_dev",
+      "name": "maint_dev",
+      "type": "device",
+      "kind": "widget",
+      "x": 16,
+      "y": 320,
+      "w": 96,
+      "h": 96,
+      "device": "elevator",
+      "state": "stopped",
+      "tips": "维保检修机：点开始检修调 ui.device_state(\"car_dev\",\"pause\")，退出调 reset",
+      "children": []
+    },
+    {
+      "id": "btn_maint_start",
+      "name": "btn_maint_start",
+      "type": "button",
+      "kind": "widget",
+      "x": 128,
+      "y": 330,
+      "w": 156,
+      "h": 48,
+      "text": "◆ 开始检修",
+      "style": {
+        "bgColor": "#f59e0b",
+        "textColor": "#ffffff",
+        "radius": 10,
+        "fontSize": 16
+      },
+      "children": []
+    },
+    {
+      "id": "btn_maint_stop",
+      "name": "btn_maint_stop",
+      "type": "button",
+      "kind": "widget",
+      "x": 296,
+      "y": 330,
+      "w": 168,
+      "h": 48,
+      "text": "◇ 退出维保",
+      "style": {
+        "bgColor": "#ffffff",
+        "textColor": "#6b7280",
+        "radius": 10,
+        "fontSize": 16,
+        "borderWidth": 1,
+        "borderColor": "#d5dbe3"
+      },
+      "children": []
+    },
+    {
+      "id": "maint_note",
+      "name": "maint_note",
+      "type": "label",
+      "kind": "widget",
+      "x": 128,
+      "y": 384,
+      "w": 336,
+      "h": 26,
+      "text": "检修期间轿厢限速运行 · 禁止载客",
+      "style": {
+        "textColor": "#6b7280",
+        "fontSize": 13,
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_maint_back",
+      "name": "btn_maint_back",
+      "type": "button",
+      "kind": "widget",
+      "x": 16,
+      "y": 426,
+      "w": 140,
+      "h": 44,
+      "text": "◀ 返回总览",
+      "style": {
+        "bgColor": "#ffffff",
+        "textColor": "#6b7280",
+        "radius": 10,
+        "fontSize": 15,
+        "borderWidth": 1,
+        "borderColor": "#d5dbe3"
+      },
+      "children": []
+    },
+    {
+      "id": "btn_maint_car",
+      "name": "btn_maint_car",
+      "type": "button",
+      "kind": "widget",
+      "x": 170,
+      "y": 426,
+      "w": 140,
+      "h": 44,
+      "text": "轿厢操控 ▶",
+      "style": {
+        "bgColor": "#e8eef8",
+        "textColor": "#3b82f6",
+        "radius": 10,
+        "fontSize": 15
+      },
+      "children": []
+    },
+    {
+      "id": "btn_maint_log",
+      "name": "btn_maint_log",
+      "type": "button",
+      "kind": "widget",
+      "x": 324,
+      "y": 426,
+      "w": 140,
+      "h": 44,
+      "text": "记录 ▶",
+      "style": {
+        "bgColor": "#e9f7f1",
+        "textColor": "#10b981",
+        "radius": 10,
+        "fontSize": 15
+      },
+      "children": []
+    }
+  ],
+  "version": 1,
+  "home": false,
+  "aiGenerated": true
+}
