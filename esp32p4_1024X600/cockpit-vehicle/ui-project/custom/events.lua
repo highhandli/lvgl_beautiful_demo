@@ -88,26 +88,32 @@ end
 
 function on_cabin_fan_long_pressed(ctx)
 ui.device_state("cabin_fan","stop")
+ui.device_state("ctrl_fan","stop")
 end
 
 function on_cabin_ahu_long_pressed(ctx)
 ui.device_state("cabin_ahu","stop")
+ui.device_state("ctrl_ahu","stop")
 end
 
 function on_ctrl_fan_long_pressed(ctx)
 ui.device_state("ctrl_fan","stop")
+ui.device_state("cabin_fan","stop")
 end
 
 function on_ctrl_ahu_long_pressed(ctx)
 ui.device_state("ctrl_ahu","stop")
+ui.device_state("cabin_ahu","stop")
 end
 
 function on_cabin_ahu_clicked(ctx)
 ui.device_toggle("cabin_ahu")
+ui.device_toggle("ctrl_ahu")
 end
 
 function on_cabin_fan_clicked(ctx)
 ui.device_toggle("cabin_fan")
+ui.device_toggle("ctrl_fan")
 end
 
 function on_cabin_vent_clicked(ctx)
@@ -116,37 +122,45 @@ end
 
 function on_ctrl_ahu_clicked(ctx)
 ui.device_toggle("ctrl_ahu")
+ui.device_toggle("cabin_ahu")
 end
 
 function on_ctrl_fan_clicked(ctx)
 ui.device_toggle("ctrl_fan")
+ui.device_toggle("cabin_fan")
 end
 
 -- === AI-GENERATED END ===
 
 
 function on_btn_cabin_start_clicked(ctx)
-ui.toast("启动 · 已启动")
+ui.device_state("ctrl_ahu","run")
+ui.device_state("cabin_ahu","run")
 end
 
 function on_btn_cabin_stop_clicked(ctx)
-ui.toast("停止 · 已停止")
+ui.device_state("ctrl_ahu","stop")
+ui.device_state("cabin_ahu","stop")
 end
 
 function on_btn_cabin_reset_clicked(ctx)
-ui.toast("复位 · 已复位")
+ui.device_state("ctrl_ahu","reset")
+ui.device_state("cabin_ahu","reset")
 end
 
 function on_btn_fan_start_clicked(ctx)
-ui.toast("启动 · 已启动")
+ui.device_state("ctrl_fan","run")
+ui.device_state("cabin_fan","run")
 end
 
 function on_btn_fan_stop_clicked(ctx)
-ui.toast("停止 · 已停止")
+ui.device_state("ctrl_fan","stop")
+ui.device_state("cabin_fan","stop")
 end
 
 function on_btn_fan_reset_clicked(ctx)
-ui.toast("复位 · 已复位")
+ui.device_state("ctrl_fan","reset")
+ui.device_state("cabin_fan","reset")
 end
 
 function on_btn_save_settings_clicked(ctx)

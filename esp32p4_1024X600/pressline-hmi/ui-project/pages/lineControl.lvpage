@@ -1,710 +1,713 @@
 {
-  "kind": "page",
-  "id": "LineControl",
-  "name": "LineControl",
-  "file": "pages/lineControl.lvpage",
-  "type": "screen",
-  "width": 1024,
-  "height": 600,
-  "bgColor": "#0B1418",
-  "children": [
+ "kind": "page",
+ "id": "LineControl",
+ "name": "LineControl",
+ "file": "pages/lineControl.lvpage",
+ "type": "screen",
+ "width": 1024,
+ "height": 600,
+ "bgColor": "#0B1418",
+ "children": [
+  {
+   "id": "lc_top",
+   "name": "lc_top",
+   "type": "container",
+   "kind": "widget",
+   "x": 0,
+   "y": 0,
+   "w": 1024,
+   "h": 52,
+   "style": {
+    "bgColor": "#101E24",
+    "borderWidth": 1,
+    "borderColor": "#1E323B",
+    "radius": 0
+   },
+   "children": [
     {
-      "id": "lc_top",
-      "name": "lc_top",
-      "type": "container",
-      "kind": "widget",
-      "x": 0,
-      "y": 0,
-      "w": 1024,
-      "h": 52,
-      "style": {
-        "bgColor": "#101E24",
-        "borderWidth": 1,
-        "borderColor": "#1E323B",
-        "radius": 0
-      },
-      "children": [
-        {
-          "id": "lc_title",
-          "name": "lc_title",
-          "type": "label",
-          "kind": "widget",
-          "x": 20,
-          "y": 14,
-          "w": 320,
-          "h": 26,
-          "text": "◆ 产线控制台",
-          "style": {
-            "textColor": "#E6F4F1",
-            "fontSize": 20
-          },
-          "children": []
-        },
-        {
-          "id": "line_banner",
-          "name": "line_banner",
-          "type": "label",
-          "kind": "widget",
-          "x": 380,
-          "y": 16,
-          "w": 330,
-          "h": 22,
-          "text": "● 产线运行中 · 压力稳定",
-          "style": {
-            "textColor": "#22C55E",
-            "fontSize": 15
-          },
-          "children": []
-        },
-        {
-          "id": "mode_txt",
-          "name": "mode_txt",
-          "type": "label",
-          "kind": "widget",
-          "x": 710,
-          "y": 16,
-          "w": 130,
-          "h": 22,
-          "text": "● 自动模式",
-          "style": {
-            "textColor": "#4DD0C4",
-            "fontSize": 15
-          },
-          "children": []
-        },
-        {
-          "id": "mode_switch",
-          "name": "mode_switch",
-          "type": "led",
-          "kind": "widget",
-          "x": 840,
-          "y": 12,
-          "w": 52,
-          "h": 28,
-          "checked": true,
-          "style": {
-            "bgColor": "#18A6A3"
-          },
-          "children": []
-        },
-        {
-          "id": "btn_back_overview",
-          "name": "btn_back_overview",
-          "type": "button",
-          "kind": "widget",
-          "x": 906,
-          "y": 8,
-          "w": 102,
-          "h": 36,
-          "text": "◀ 返回",
-          "style": {
-            "bgColor": "#1B3A44",
-            "textColor": "#BFE3DE",
-            "fontSize": 15,
-            "radius": 8
-          },
-          "children": []
-        }
-      ]
+     "id": "lc_title",
+     "name": "lc_title",
+     "type": "label",
+     "kind": "widget",
+     "x": 20,
+     "y": 14,
+     "w": 320,
+     "h": 26,
+     "text": "◆ 产线控制台",
+     "style": {
+      "textColor": "#E6F4F1",
+      "fontSize": 20
+     },
+     "children": []
     },
     {
-      "id": "pump_card",
-      "name": "pump_card",
-      "type": "container",
-      "kind": "widget",
-      "x": 16,
-      "y": 64,
-      "w": 320,
-      "h": 340,
-      "style": {
-        "bgColor": "#0E1A20",
-        "borderWidth": 1,
-        "borderColor": "#22C55E",
-        "radius": 10
-      },
-      "children": [
-        {
-          "id": "pump_name",
-          "name": "pump_name",
-          "type": "label",
-          "kind": "widget",
-          "x": 16,
-          "y": 12,
-          "w": 220,
-          "h": 26,
-          "text": "主循环泵 P-101",
-          "style": {
-            "textColor": "#E6F4F1",
-            "fontSize": 18
-          },
-          "children": []
-        },
-        {
-          "id": "pump_state_txt",
-          "name": "pump_state_txt",
-          "type": "label",
-          "kind": "widget",
-          "x": 16,
-          "y": 40,
-          "w": 200,
-          "h": 22,
-          "text": "● 运行中",
-          "style": {
-            "textColor": "#22C55E",
-            "fontSize": 15
-          },
-          "children": []
-        },
-        {
-          "id": "dev_c_pump",
-          "name": "dev_c_pump",
-          "type": "image",
-          "kind": "widget",
-          "x": 208,
-          "y": 12,
-          "w": 96,
-          "h": 100,
-          "style": {
-            "bgColor": "#132830",
-            "borderColor": "#22C55E",
-            "borderWidth": 1,
-            "radius": 10
-          },
-          "tips": "主循环泵，本页启动/停止按钮调用 ui.device_state(\"pump_main\",...) 驱动",
-          "children": [],
-          "src": "devstate_pump_stop.png"
-        },
-        {
-          "id": "pump_bar",
-          "name": "pump_bar",
-          "type": "bar",
-          "kind": "widget",
-          "x": 16,
-          "y": 124,
-          "w": 288,
-          "h": 16,
-          "value": 68.0,
-          "style": {
-            "bgColor": "#1A2E36",
-            "borderColor": "#1F3D47",
-            "borderWidth": 1,
-            "radius": 8
-          },
-          "children": []
-        },
-        {
-          "id": "pump_flow_txt",
-          "name": "pump_flow_txt",
-          "type": "label",
-          "kind": "widget",
-          "x": 16,
-          "y": 146,
-          "w": 288,
-          "h": 22,
-          "text": "流量 248 L/min",
-          "style": {
-            "textColor": "#9CB6BD",
-            "fontSize": 14
-          },
-          "children": []
-        },
-        {
-          "id": "pump_speed",
-          "name": "pump_speed",
-          "type": "bar",
-          "kind": "widget",
-          "x": 16,
-          "y": 176,
-          "w": 288,
-          "h": 22,
-          "value": 68.0,
-          "style": {
-            "bgColor": "#18A6A3",
-            "radius": 10
-          },
-          "children": []
-        },
-        {
-          "id": "pump_btn_row",
-          "name": "pump_btn_row",
-          "type": "container",
-          "kind": "widget",
-          "x": 16,
-          "y": 214,
-          "w": 288,
-          "h": 110,
-          "style": {
-            "bgColor": "#132830",
-            "borderWidth": 0,
-            "radius": 8
-          },
-          "children": [
-            {
-              "id": "btn_pump_start",
-              "name": "btn_pump_start",
-              "type": "button",
-              "kind": "widget",
-              "x": 8,
-              "y": 8,
-              "w": 132,
-              "h": 46,
-              "text": "✓ 启动",
-              "style": {
-                "bgColor": "#18A6A3",
-                "textColor": "#FFFFFF",
-                "fontSize": 17,
-                "radius": 8,
-                "textAlign": "center"
-              },
-              "children": []
-            },
-            {
-              "id": "btn_pump_stop",
-              "name": "btn_pump_stop",
-              "type": "button",
-              "kind": "widget",
-              "x": 148,
-              "y": 8,
-              "w": 132,
-              "h": 46,
-              "text": "■ 停止",
-              "style": {
-                "bgColor": "#26363D",
-                "textColor": "#E6F4F1",
-                "fontSize": 17,
-                "radius": 8,
-                "textAlign": "center"
-              },
-              "children": []
-            },
-            {
-              "id": "btn_pump_reset",
-              "name": "btn_pump_reset",
-              "type": "button",
-              "kind": "widget",
-              "x": 8,
-              "y": 60,
-              "w": 272,
-              "h": 42,
-              "text": "○ 复位",
-              "style": {
-                "bgColor": "#4A2630",
-                "textColor": "#FCA5A5",
-                "fontSize": 16,
-                "radius": 8,
-                "textAlign": "center"
-              },
-              "children": []
-            }
-          ]
-        }
-      ]
+     "id": "line_banner",
+     "name": "line_banner",
+     "type": "label",
+     "kind": "widget",
+     "x": 380,
+     "y": 16,
+     "w": 330,
+     "h": 22,
+     "text": "● 产线运行中 · 压力稳定",
+     "style": {
+      "textColor": "#22C55E",
+      "fontSize": 15
+     },
+     "children": []
     },
     {
-      "id": "motor_card",
-      "name": "motor_card",
-      "type": "container",
-      "kind": "widget",
-      "x": 352,
-      "y": 64,
-      "w": 320,
-      "h": 340,
-      "style": {
-        "bgColor": "#0E1A20",
-        "borderWidth": 1,
-        "borderColor": "#4DD0C4",
-        "radius": 10
-      },
-      "children": [
-        {
-          "id": "motor_name",
-          "name": "motor_name",
-          "type": "label",
-          "kind": "widget",
-          "x": 16,
-          "y": 12,
-          "w": 220,
-          "h": 26,
-          "text": "驱动电机 M-203",
-          "style": {
-            "textColor": "#E6F4F1",
-            "fontSize": 18
-          },
-          "children": []
-        },
-        {
-          "id": "motor_state_txt",
-          "name": "motor_state_txt",
-          "type": "label",
-          "kind": "widget",
-          "x": 16,
-          "y": 40,
-          "w": 200,
-          "h": 22,
-          "text": "● 运行中",
-          "style": {
-            "textColor": "#22C55E",
-            "fontSize": 15
-          },
-          "children": []
-        },
-        {
-          "id": "dev_c_motor",
-          "name": "dev_c_motor",
-          "type": "image",
-          "kind": "widget",
-          "x": 208,
-          "y": 12,
-          "w": 96,
-          "h": 100,
-          "style": {
-            "bgColor": "#132830",
-            "borderColor": "#22C55E",
-            "borderWidth": 1,
-            "radius": 10
-          },
-          "tips": "驱动电机，本页启动/停止按钮调用 ui.device_state(\"motor_drive\",...) 驱动",
-          "children": [],
-          "src": "devstate_motor_stop.png"
-        },
-        {
-          "id": "speed_arc",
-          "name": "speed_arc",
-          "type": "meter",
-          "kind": "widget",
-          "x": 16,
-          "y": 118,
-          "w": 110,
-          "h": 110,
-          "value": 55.0,
-          "style": {
-            "textColor": "#4DD0C4",
-            "fontSize": 14
-          },
-          "children": []
-        },
-        {
-          "id": "speed_txt",
-          "name": "speed_txt",
-          "type": "label",
-          "kind": "widget",
-          "x": 136,
-          "y": 130,
-          "w": 168,
-          "h": 24,
-          "text": "线速设定 55 %",
-          "style": {
-            "textColor": "#BFE3DE",
-            "fontSize": 15
-          },
-          "children": []
-        },
-        {
-          "id": "speed_slider",
-          "name": "speed_slider",
-          "type": "bar",
-          "kind": "widget",
-          "x": 136,
-          "y": 160,
-          "w": 168,
-          "h": 22,
-          "value": 55.0,
-          "style": {
-            "bgColor": "#18A6A3",
-            "radius": 10
-          },
-          "children": []
-        },
-        {
-          "id": "motor_btn_row",
-          "name": "motor_btn_row",
-          "type": "container",
-          "kind": "widget",
-          "x": 16,
-          "y": 236,
-          "w": 288,
-          "h": 92,
-          "style": {
-            "bgColor": "#132830",
-            "borderWidth": 0,
-            "radius": 8
-          },
-          "children": [
-            {
-              "id": "btn_motor_start",
-              "name": "btn_motor_start",
-              "type": "button",
-              "kind": "widget",
-              "x": 8,
-              "y": 8,
-              "w": 132,
-              "h": 46,
-              "text": "✓ 启动",
-              "style": {
-                "bgColor": "#18A6A3",
-                "textColor": "#FFFFFF",
-                "fontSize": 17,
-                "radius": 8,
-                "textAlign": "center"
-              },
-              "children": []
-            },
-            {
-              "id": "btn_motor_stop",
-              "name": "btn_motor_stop",
-              "type": "button",
-              "kind": "widget",
-              "x": 148,
-              "y": 8,
-              "w": 132,
-              "h": 46,
-              "text": "■ 停止",
-              "style": {
-                "bgColor": "#26363D",
-                "textColor": "#E6F4F1",
-                "fontSize": 17,
-                "radius": 8,
-                "textAlign": "center"
-              },
-              "children": []
-            },
-            {
-              "id": "btn_motor_reset",
-              "name": "btn_motor_reset",
-              "type": "button",
-              "kind": "widget",
-              "x": 8,
-              "y": 58,
-              "w": 272,
-              "h": 30,
-              "text": "○ 复位",
-              "style": {
-                "bgColor": "#4A2630",
-                "textColor": "#FCA5A5",
-                "fontSize": 15,
-                "radius": 8,
-                "textAlign": "center"
-              },
-              "children": []
-            }
-          ]
-        }
-      ]
+     "id": "mode_txt",
+     "name": "mode_txt",
+     "type": "label",
+     "kind": "widget",
+     "x": 710,
+     "y": 16,
+     "w": 130,
+     "h": 22,
+     "text": "● 自动模式",
+     "style": {
+      "textColor": "#4DD0C4",
+      "fontSize": 15
+     },
+     "children": []
     },
     {
-      "id": "valve_card",
-      "name": "valve_card",
-      "type": "container",
-      "kind": "widget",
-      "x": 688,
-      "y": 64,
-      "w": 320,
-      "h": 340,
-      "style": {
-        "bgColor": "#0E1A20",
-        "borderWidth": 1,
-        "borderColor": "#F59E0B",
-        "radius": 10
-      },
-      "children": [
-        {
-          "id": "valve_name",
-          "name": "valve_name",
-          "type": "label",
-          "kind": "widget",
-          "x": 16,
-          "y": 12,
-          "w": 220,
-          "h": 26,
-          "text": "调节阀 V-305",
-          "style": {
-            "textColor": "#E6F4F1",
-            "fontSize": 18
-          },
-          "children": []
-        },
-        {
-          "id": "valve_state_txt",
-          "name": "valve_state_txt",
-          "type": "label",
-          "kind": "widget",
-          "x": 16,
-          "y": 40,
-          "w": 200,
-          "h": 22,
-          "text": "开度 50%",
-          "style": {
-            "textColor": "#F59E0B",
-            "fontSize": 15
-          },
-          "children": []
-        },
-        {
-          "id": "dev_c_valve",
-          "name": "dev_c_valve",
-          "type": "image",
-          "kind": "widget",
-          "x": 208,
-          "y": 12,
-          "w": 96,
-          "h": 100,
-          "style": {
-            "bgColor": "#132830",
-            "borderColor": "#F59E0B",
-            "borderWidth": 1,
-            "radius": 10
-          },
-          "tips": "电动调节阀，本页开/关按钮调用 ui.device_state(\"valve_reg\",...) 驱动",
-          "children": [],
-          "src": "devstate_valve_stop.png"
-        },
-        {
-          "id": "valve_arc",
-          "name": "valve_arc",
-          "type": "meter",
-          "kind": "widget",
-          "x": 16,
-          "y": 118,
-          "w": 110,
-          "h": 110,
-          "value": 50.0,
-          "style": {
-            "textColor": "#F59E0B",
-            "fontSize": 14
-          },
-          "children": []
-        },
-        {
-          "id": "valve_btn_row",
-          "name": "valve_btn_row",
-          "type": "container",
-          "kind": "widget",
-          "x": 16,
-          "y": 236,
-          "w": 288,
-          "h": 92,
-          "style": {
-            "bgColor": "#132830",
-            "borderWidth": 0,
-            "radius": 8
-          },
-          "children": [
-            {
-              "id": "btn_valve_open",
-              "name": "btn_valve_open",
-              "type": "button",
-              "kind": "widget",
-              "x": 8,
-              "y": 8,
-              "w": 132,
-              "h": 46,
-              "text": "✓ 开阀",
-              "style": {
-                "bgColor": "#18A6A3",
-                "textColor": "#FFFFFF",
-                "fontSize": 17,
-                "radius": 8,
-                "textAlign": "center"
-              },
-              "children": []
-            },
-            {
-              "id": "btn_valve_close",
-              "name": "btn_valve_close",
-              "type": "button",
-              "kind": "widget",
-              "x": 148,
-              "y": 8,
-              "w": 132,
-              "h": 46,
-              "text": "■ 关阀",
-              "style": {
-                "bgColor": "#26363D",
-                "textColor": "#E6F4F1",
-                "fontSize": 17,
-                "radius": 8,
-                "textAlign": "center"
-              },
-              "children": []
-            },
-            {
-              "id": "btn_valve_reset",
-              "name": "btn_valve_reset",
-              "type": "button",
-              "kind": "widget",
-              "x": 8,
-              "y": 58,
-              "w": 272,
-              "h": 30,
-              "text": "○ 复位",
-              "style": {
-                "bgColor": "#4A2630",
-                "textColor": "#FCA5A5",
-                "fontSize": 15,
-                "radius": 8,
-                "textAlign": "center"
-              },
-              "children": []
-            }
-          ]
-        }
-      ]
+     "id": "mode_switch",
+     "name": "mode_switch",
+     "type": "led",
+     "kind": "widget",
+     "x": 840,
+     "y": 12,
+     "w": 52,
+     "h": 28,
+     "checked": true,
+     "style": {
+      "bgColor": "#18A6A3"
+     },
+     "children": []
     },
     {
-      "id": "estop_row",
-      "name": "estop_row",
-      "type": "container",
-      "kind": "widget",
-      "x": 16,
-      "y": 416,
-      "w": 992,
-      "h": 64,
-      "style": {
-        "bgColor": "#26171B",
-        "borderWidth": 1,
-        "borderColor": "#4A2630",
-        "radius": 10
-      },
-      "children": [
-        {
-          "id": "btn_estop",
-          "name": "btn_estop",
-          "type": "button",
-          "kind": "widget",
-          "x": 16,
-          "y": 10,
-          "w": 300,
-          "h": 44,
-          "text": "⚠ 全线急停",
-          "style": {
-            "bgColor": "#D64A5D",
-            "textColor": "#FFFFFF",
-            "fontSize": 18,
-            "radius": 8,
-            "textAlign": "center"
-          },
-          "children": []
-        },
-        {
-          "id": "estop_hint",
-          "name": "estop_hint",
-          "type": "label",
-          "kind": "widget",
-          "x": 336,
-          "y": 20,
-          "w": 640,
-          "h": 24,
-          "text": "急停将同时置故障状态，需排查后逐台复位",
-          "style": {
-            "textColor": "#FCA5A5",
-            "fontSize": 15
-          },
-          "children": []
-        }
-      ]
+     "id": "btn_back_overview",
+     "name": "btn_back_overview",
+     "type": "button",
+     "kind": "widget",
+     "x": 906,
+     "y": 8,
+     "w": 102,
+     "h": 36,
+     "text": "◀ 返回",
+     "style": {
+      "bgColor": "#1B3A44",
+      "textColor": "#BFE3DE",
+      "fontSize": 15,
+      "radius": 8
+     },
+     "children": []
     }
-  ],
-  "version": 1,
-  "home": false,
-  "aiGenerated": true
+   ]
+  },
+  {
+   "id": "pump_card",
+   "name": "pump_card",
+   "type": "container",
+   "kind": "widget",
+   "x": 16,
+   "y": 64,
+   "w": 320,
+   "h": 340,
+   "style": {
+    "bgColor": "#0E1A20",
+    "borderWidth": 1,
+    "borderColor": "#22C55E",
+    "radius": 10
+   },
+   "children": [
+    {
+     "id": "pump_name",
+     "name": "pump_name",
+     "type": "label",
+     "kind": "widget",
+     "x": 16,
+     "y": 12,
+     "w": 220,
+     "h": 26,
+     "text": "主循环泵 P-101",
+     "style": {
+      "textColor": "#E6F4F1",
+      "fontSize": 18
+     },
+     "children": []
+    },
+    {
+     "id": "pump_state_txt",
+     "name": "pump_state_txt",
+     "type": "label",
+     "kind": "widget",
+     "x": 16,
+     "y": 40,
+     "w": 200,
+     "h": 22,
+     "text": "● 运行中",
+     "style": {
+      "textColor": "#22C55E",
+      "fontSize": 15
+     },
+     "children": []
+    },
+    {
+     "id": "dev_c_pump",
+     "name": "dev_c_pump",
+     "type": "device",
+     "kind": "widget",
+     "x": 208,
+     "y": 12,
+     "w": 96,
+     "h": 100,
+     "style": {
+      "bgColor": "#141A1C",
+      "borderColor": "#576166",
+      "borderWidth": 1,
+      "radius": 4
+     },
+     "device": "pump",
+     "state": "running",
+     "tips": "主循环泵，本页启动/停止按钮调用 ui.device_state(\"pump_main\",...) 驱动",
+     "children": []
+    },
+    {
+     "id": "pump_bar",
+     "name": "pump_bar",
+     "type": "bar",
+     "kind": "widget",
+     "x": 16,
+     "y": 124,
+     "w": 288,
+     "h": 16,
+     "value": 68.0,
+     "style": {
+      "bgColor": "#1A2E36",
+      "borderColor": "#1F3D47",
+      "borderWidth": 1,
+      "radius": 8
+     },
+     "children": []
+    },
+    {
+     "id": "pump_flow_txt",
+     "name": "pump_flow_txt",
+     "type": "label",
+     "kind": "widget",
+     "x": 16,
+     "y": 146,
+     "w": 288,
+     "h": 22,
+     "text": "流量 248 L/min",
+     "style": {
+      "textColor": "#9CB6BD",
+      "fontSize": 14
+     },
+     "children": []
+    },
+    {
+     "id": "pump_speed",
+     "name": "pump_speed",
+     "type": "bar",
+     "kind": "widget",
+     "x": 16,
+     "y": 176,
+     "w": 288,
+     "h": 22,
+     "value": 68.0,
+     "style": {
+      "bgColor": "#18A6A3",
+      "radius": 10
+     },
+     "children": []
+    },
+    {
+     "id": "pump_btn_row",
+     "name": "pump_btn_row",
+     "type": "container",
+     "kind": "widget",
+     "x": 16,
+     "y": 214,
+     "w": 288,
+     "h": 110,
+     "style": {
+      "bgColor": "#132830",
+      "borderWidth": 0,
+      "radius": 8
+     },
+     "children": [
+      {
+       "id": "btn_pump_start",
+       "name": "btn_pump_start",
+       "type": "button",
+       "kind": "widget",
+       "x": 8,
+       "y": 8,
+       "w": 132,
+       "h": 46,
+       "text": "✓ 启动",
+       "style": {
+        "bgColor": "#18A6A3",
+        "textColor": "#FFFFFF",
+        "fontSize": 17,
+        "radius": 8,
+        "textAlign": "center"
+       },
+       "children": []
+      },
+      {
+       "id": "btn_pump_stop",
+       "name": "btn_pump_stop",
+       "type": "button",
+       "kind": "widget",
+       "x": 148,
+       "y": 8,
+       "w": 132,
+       "h": 46,
+       "text": "■ 停止",
+       "style": {
+        "bgColor": "#26363D",
+        "textColor": "#E6F4F1",
+        "fontSize": 17,
+        "radius": 8,
+        "textAlign": "center"
+       },
+       "children": []
+      },
+      {
+       "id": "btn_pump_reset",
+       "name": "btn_pump_reset",
+       "type": "button",
+       "kind": "widget",
+       "x": 8,
+       "y": 60,
+       "w": 272,
+       "h": 42,
+       "text": "○ 复位",
+       "style": {
+        "bgColor": "#4A2630",
+        "textColor": "#FCA5A5",
+        "fontSize": 16,
+        "radius": 8,
+        "textAlign": "center"
+       },
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "motor_card",
+   "name": "motor_card",
+   "type": "container",
+   "kind": "widget",
+   "x": 352,
+   "y": 64,
+   "w": 320,
+   "h": 340,
+   "style": {
+    "bgColor": "#0E1A20",
+    "borderWidth": 1,
+    "borderColor": "#4DD0C4",
+    "radius": 10
+   },
+   "children": [
+    {
+     "id": "motor_name",
+     "name": "motor_name",
+     "type": "label",
+     "kind": "widget",
+     "x": 16,
+     "y": 12,
+     "w": 220,
+     "h": 26,
+     "text": "驱动电机 M-203",
+     "style": {
+      "textColor": "#E6F4F1",
+      "fontSize": 18
+     },
+     "children": []
+    },
+    {
+     "id": "motor_state_txt",
+     "name": "motor_state_txt",
+     "type": "label",
+     "kind": "widget",
+     "x": 16,
+     "y": 40,
+     "w": 200,
+     "h": 22,
+     "text": "● 运行中",
+     "style": {
+      "textColor": "#22C55E",
+      "fontSize": 15
+     },
+     "children": []
+    },
+    {
+     "id": "dev_c_motor",
+     "name": "dev_c_motor",
+     "type": "device",
+     "kind": "widget",
+     "x": 208,
+     "y": 12,
+     "w": 96,
+     "h": 100,
+     "style": {
+      "bgColor": "#141A1C",
+      "borderColor": "#576166",
+      "borderWidth": 1,
+      "radius": 4
+     },
+     "device": "motor",
+     "state": "running",
+     "tips": "驱动电机，本页启动/停止按钮调用 ui.device_state(\"motor_drive\",...) 驱动",
+     "children": []
+    },
+    {
+     "id": "speed_arc",
+     "name": "speed_arc",
+     "type": "meter",
+     "kind": "widget",
+     "x": 16,
+     "y": 118,
+     "w": 110,
+     "h": 110,
+     "value": 55.0,
+     "style": {
+      "textColor": "#4DD0C4",
+      "fontSize": 14
+     },
+     "children": []
+    },
+    {
+     "id": "speed_txt",
+     "name": "speed_txt",
+     "type": "label",
+     "kind": "widget",
+     "x": 136,
+     "y": 130,
+     "w": 168,
+     "h": 24,
+     "text": "线速设定 55 %",
+     "style": {
+      "textColor": "#BFE3DE",
+      "fontSize": 15
+     },
+     "children": []
+    },
+    {
+     "id": "speed_slider",
+     "name": "speed_slider",
+     "type": "bar",
+     "kind": "widget",
+     "x": 136,
+     "y": 160,
+     "w": 168,
+     "h": 22,
+     "value": 55.0,
+     "style": {
+      "bgColor": "#18A6A3",
+      "radius": 10
+     },
+     "children": []
+    },
+    {
+     "id": "motor_btn_row",
+     "name": "motor_btn_row",
+     "type": "container",
+     "kind": "widget",
+     "x": 16,
+     "y": 236,
+     "w": 288,
+     "h": 92,
+     "style": {
+      "bgColor": "#132830",
+      "borderWidth": 0,
+      "radius": 8
+     },
+     "children": [
+      {
+       "id": "btn_motor_start",
+       "name": "btn_motor_start",
+       "type": "button",
+       "kind": "widget",
+       "x": 8,
+       "y": 8,
+       "w": 132,
+       "h": 46,
+       "text": "✓ 启动",
+       "style": {
+        "bgColor": "#18A6A3",
+        "textColor": "#FFFFFF",
+        "fontSize": 17,
+        "radius": 8,
+        "textAlign": "center"
+       },
+       "children": []
+      },
+      {
+       "id": "btn_motor_stop",
+       "name": "btn_motor_stop",
+       "type": "button",
+       "kind": "widget",
+       "x": 148,
+       "y": 8,
+       "w": 132,
+       "h": 46,
+       "text": "■ 停止",
+       "style": {
+        "bgColor": "#26363D",
+        "textColor": "#E6F4F1",
+        "fontSize": 17,
+        "radius": 8,
+        "textAlign": "center"
+       },
+       "children": []
+      },
+      {
+       "id": "btn_motor_reset",
+       "name": "btn_motor_reset",
+       "type": "button",
+       "kind": "widget",
+       "x": 8,
+       "y": 58,
+       "w": 272,
+       "h": 30,
+       "text": "○ 复位",
+       "style": {
+        "bgColor": "#4A2630",
+        "textColor": "#FCA5A5",
+        "fontSize": 15,
+        "radius": 8,
+        "textAlign": "center"
+       },
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "valve_card",
+   "name": "valve_card",
+   "type": "container",
+   "kind": "widget",
+   "x": 688,
+   "y": 64,
+   "w": 320,
+   "h": 340,
+   "style": {
+    "bgColor": "#0E1A20",
+    "borderWidth": 1,
+    "borderColor": "#F59E0B",
+    "radius": 10
+   },
+   "children": [
+    {
+     "id": "valve_name",
+     "name": "valve_name",
+     "type": "label",
+     "kind": "widget",
+     "x": 16,
+     "y": 12,
+     "w": 220,
+     "h": 26,
+     "text": "调节阀 V-305",
+     "style": {
+      "textColor": "#E6F4F1",
+      "fontSize": 18
+     },
+     "children": []
+    },
+    {
+     "id": "valve_state_txt",
+     "name": "valve_state_txt",
+     "type": "label",
+     "kind": "widget",
+     "x": 16,
+     "y": 40,
+     "w": 200,
+     "h": 22,
+     "text": "开度 50%",
+     "style": {
+      "textColor": "#F59E0B",
+      "fontSize": 15
+     },
+     "children": []
+    },
+    {
+     "id": "dev_c_valve",
+     "name": "dev_c_valve",
+     "type": "device",
+     "kind": "widget",
+     "x": 208,
+     "y": 12,
+     "w": 96,
+     "h": 100,
+     "style": {
+      "bgColor": "#141A1C",
+      "borderColor": "#576166",
+      "borderWidth": 1,
+      "radius": 4
+     },
+     "device": "valve",
+     "state": "running",
+     "tips": "电动调节阀，本页开/关按钮调用 ui.device_state(\"valve_reg\",...) 驱动",
+     "children": []
+    },
+    {
+     "id": "valve_arc",
+     "name": "valve_arc",
+     "type": "meter",
+     "kind": "widget",
+     "x": 16,
+     "y": 118,
+     "w": 110,
+     "h": 110,
+     "value": 50.0,
+     "style": {
+      "textColor": "#F59E0B",
+      "fontSize": 14
+     },
+     "children": []
+    },
+    {
+     "id": "valve_btn_row",
+     "name": "valve_btn_row",
+     "type": "container",
+     "kind": "widget",
+     "x": 16,
+     "y": 236,
+     "w": 288,
+     "h": 92,
+     "style": {
+      "bgColor": "#132830",
+      "borderWidth": 0,
+      "radius": 8
+     },
+     "children": [
+      {
+       "id": "btn_valve_open",
+       "name": "btn_valve_open",
+       "type": "button",
+       "kind": "widget",
+       "x": 8,
+       "y": 8,
+       "w": 132,
+       "h": 46,
+       "text": "✓ 开阀",
+       "style": {
+        "bgColor": "#18A6A3",
+        "textColor": "#FFFFFF",
+        "fontSize": 17,
+        "radius": 8,
+        "textAlign": "center"
+       },
+       "children": []
+      },
+      {
+       "id": "btn_valve_close",
+       "name": "btn_valve_close",
+       "type": "button",
+       "kind": "widget",
+       "x": 148,
+       "y": 8,
+       "w": 132,
+       "h": 46,
+       "text": "■ 关阀",
+       "style": {
+        "bgColor": "#26363D",
+        "textColor": "#E6F4F1",
+        "fontSize": 17,
+        "radius": 8,
+        "textAlign": "center"
+       },
+       "children": []
+      },
+      {
+       "id": "btn_valve_reset",
+       "name": "btn_valve_reset",
+       "type": "button",
+       "kind": "widget",
+       "x": 8,
+       "y": 58,
+       "w": 272,
+       "h": 30,
+       "text": "○ 复位",
+       "style": {
+        "bgColor": "#4A2630",
+        "textColor": "#FCA5A5",
+        "fontSize": 15,
+        "radius": 8,
+        "textAlign": "center"
+       },
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "estop_row",
+   "name": "estop_row",
+   "type": "container",
+   "kind": "widget",
+   "x": 16,
+   "y": 416,
+   "w": 992,
+   "h": 64,
+   "style": {
+    "bgColor": "#26171B",
+    "borderWidth": 1,
+    "borderColor": "#4A2630",
+    "radius": 10
+   },
+   "children": [
+    {
+     "id": "btn_estop",
+     "name": "btn_estop",
+     "type": "button",
+     "kind": "widget",
+     "x": 16,
+     "y": 10,
+     "w": 300,
+     "h": 44,
+     "text": "⚠ 全线急停",
+     "style": {
+      "bgColor": "#D64A5D",
+      "textColor": "#FFFFFF",
+      "fontSize": 18,
+      "radius": 8,
+      "textAlign": "center"
+     },
+     "children": []
+    },
+    {
+     "id": "estop_hint",
+     "name": "estop_hint",
+     "type": "label",
+     "kind": "widget",
+     "x": 336,
+     "y": 20,
+     "w": 640,
+     "h": 24,
+     "text": "急停将同时置故障状态，需排查后逐台复位",
+     "style": {
+      "textColor": "#FCA5A5",
+      "fontSize": 15
+     },
+     "children": []
+    }
+   ]
+  }
+ ],
+ "version": 1,
+ "home": false,
+ "aiGenerated": true
 }

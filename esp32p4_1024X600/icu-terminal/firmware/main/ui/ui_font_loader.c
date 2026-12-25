@@ -123,6 +123,8 @@ const lv_font_t * ui_load_sys_font(int size)
  * same lv_font_conv pipeline — parsing .bin over the FS at boot reads a bit
  * at a time and trips the task WDT. Cases are emitted from the generation
  * font set, so every ladder size the pages can name resolves here. */
+LV_FONT_DECLARE(lv_font_default_8);
+LV_FONT_DECLARE(lv_font_default_10);
 LV_FONT_DECLARE(lv_font_default_14);
 LV_FONT_DECLARE(lv_font_default_16);
 LV_FONT_DECLARE(lv_font_default_18);
@@ -134,6 +136,8 @@ LV_FONT_DECLARE(lv_font_default_40);
 const lv_font_t * ui_load_sys_font(int size)
 {
     switch(size) {
+        case 8: return &lv_font_default_8;
+        case 10: return &lv_font_default_10;
         case 14: return &lv_font_default_14;
         case 16: return &lv_font_default_16;
         case 18: return &lv_font_default_18;
@@ -251,6 +255,8 @@ void ui_fonts_preload(const char * const * paths, int count)
 /* LVGL8 MCU build: same compiled-in font ladder as the LVGL9 MCU branch —
  * generated pages call ui_load_sys_font() for device tiles regardless of
  * LVGL major. */
+LV_FONT_DECLARE(lv_font_default_8);
+LV_FONT_DECLARE(lv_font_default_10);
 LV_FONT_DECLARE(lv_font_default_14);
 LV_FONT_DECLARE(lv_font_default_16);
 LV_FONT_DECLARE(lv_font_default_18);
@@ -262,6 +268,8 @@ LV_FONT_DECLARE(lv_font_default_40);
 const lv_font_t * ui_load_sys_font(int size)
 {
     switch(size) {
+        case 8: return &lv_font_default_8;
+        case 10: return &lv_font_default_10;
         case 14: return &lv_font_default_14;
         case 16: return &lv_font_default_16;
         case 18: return &lv_font_default_18;

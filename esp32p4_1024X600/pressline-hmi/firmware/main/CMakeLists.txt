@@ -2,12 +2,11 @@ file(GLOB UI_SOURCES
     "ui/*.c"
     "custom/*.c"
     "fonts/*.c"
-    "images/*.c"
 )
 
 idf_component_register(
     SRCS main.c ${UI_SOURCES}
-    INCLUDE_DIRS . ui custom fonts images
+    INCLUDE_DIRS . ui custom fonts
     REQUIRES esp32_p4_wifi6_touch_lcd_7b lvgl__lvgl devcomp esp_driver_gpio nvs_flash espressif__esp_mmap_assets espressif__esp_lv_fs)
 
 idf_component_get_property(LVGL_LIB lvgl__lvgl COMPONENT_LIB)

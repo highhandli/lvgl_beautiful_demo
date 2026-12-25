@@ -14,6 +14,7 @@ void on_widget_16_long_pressed(lv_event_t * e)
 {
     LV_UNUSED(e);
     ui_devreg_set("cabin_ahu", DEV_STATE_STOP); if(ui_obj_alive(ui_page_1_widget_16)) { dev_set_state(ui_page_1_widget_16, DEV_STATE_STOP); };
+    ui_devreg_set("ctrl_ahu", DEV_STATE_STOP); if(ui_obj_alive(ui_page_2_widget_47)) { dev_set_state(ui_page_2_widget_47, DEV_STATE_STOP); };
 }
 
 /* from custom/events.lua */
@@ -21,6 +22,7 @@ void on_widget_16_clicked(lv_event_t * e)
 {
     LV_UNUSED(e);
     { int _tgst = ui_devreg_get("cabin_ahu", DEV_STATE_STOP); int _tgnxt = (_tgst == DEV_STATE_RUN) ? DEV_STATE_STOP : DEV_STATE_RUN; ui_devreg_set("cabin_ahu", _tgnxt); if(ui_obj_alive(ui_page_1_widget_16)) { dev_set_state(ui_page_1_widget_16, _tgnxt); }; };
+    { int _tgst = ui_devreg_get("ctrl_ahu", DEV_STATE_STOP); int _tgnxt = (_tgst == DEV_STATE_RUN) ? DEV_STATE_STOP : DEV_STATE_RUN; ui_devreg_set("ctrl_ahu", _tgnxt); if(ui_obj_alive(ui_page_2_widget_47)) { dev_set_state(ui_page_2_widget_47, _tgnxt); }; };
 }
 
 /* from custom/events.lua */
@@ -28,6 +30,7 @@ void on_widget_18_long_pressed(lv_event_t * e)
 {
     LV_UNUSED(e);
     ui_devreg_set("cabin_fan", DEV_STATE_STOP); if(ui_obj_alive(ui_page_1_widget_18)) { dev_set_state(ui_page_1_widget_18, DEV_STATE_STOP); };
+    ui_devreg_set("ctrl_fan", DEV_STATE_STOP); if(ui_obj_alive(ui_page_2_widget_48)) { dev_set_state(ui_page_2_widget_48, DEV_STATE_STOP); };
 }
 
 /* from custom/events.lua */
@@ -35,6 +38,7 @@ void on_widget_18_clicked(lv_event_t * e)
 {
     LV_UNUSED(e);
     { int _tgst = ui_devreg_get("cabin_fan", DEV_STATE_STOP); int _tgnxt = (_tgst == DEV_STATE_RUN) ? DEV_STATE_STOP : DEV_STATE_RUN; ui_devreg_set("cabin_fan", _tgnxt); if(ui_obj_alive(ui_page_1_widget_18)) { dev_set_state(ui_page_1_widget_18, _tgnxt); }; };
+    { int _tgst = ui_devreg_get("ctrl_fan", DEV_STATE_STOP); int _tgnxt = (_tgst == DEV_STATE_RUN) ? DEV_STATE_STOP : DEV_STATE_RUN; ui_devreg_set("ctrl_fan", _tgnxt); if(ui_obj_alive(ui_page_2_widget_48)) { dev_set_state(ui_page_2_widget_48, _tgnxt); }; };
 }
 
 /* from custom/events.lua */
@@ -168,6 +172,7 @@ void on_widget_48_long_pressed(lv_event_t * e)
 {
     LV_UNUSED(e);
     ui_devreg_set("ctrl_fan", DEV_STATE_STOP); if(ui_obj_alive(ui_page_2_widget_48)) { dev_set_state(ui_page_2_widget_48, DEV_STATE_STOP); };
+    ui_devreg_set("cabin_fan", DEV_STATE_STOP); if(ui_obj_alive(ui_page_1_widget_18)) { dev_set_state(ui_page_1_widget_18, DEV_STATE_STOP); };
 }
 
 /* from custom/events.lua */
@@ -175,6 +180,7 @@ void on_widget_47_long_pressed(lv_event_t * e)
 {
     LV_UNUSED(e);
     ui_devreg_set("ctrl_ahu", DEV_STATE_STOP); if(ui_obj_alive(ui_page_2_widget_47)) { dev_set_state(ui_page_2_widget_47, DEV_STATE_STOP); };
+    ui_devreg_set("cabin_ahu", DEV_STATE_STOP); if(ui_obj_alive(ui_page_1_widget_16)) { dev_set_state(ui_page_1_widget_16, DEV_STATE_STOP); };
 }
 
 /* from custom/events.lua */
@@ -182,6 +188,7 @@ void on_widget_47_clicked(lv_event_t * e)
 {
     LV_UNUSED(e);
     { int _tgst = ui_devreg_get("ctrl_ahu", DEV_STATE_STOP); int _tgnxt = (_tgst == DEV_STATE_RUN) ? DEV_STATE_STOP : DEV_STATE_RUN; ui_devreg_set("ctrl_ahu", _tgnxt); if(ui_obj_alive(ui_page_2_widget_47)) { dev_set_state(ui_page_2_widget_47, _tgnxt); }; };
+    { int _tgst = ui_devreg_get("cabin_ahu", DEV_STATE_STOP); int _tgnxt = (_tgst == DEV_STATE_RUN) ? DEV_STATE_STOP : DEV_STATE_RUN; ui_devreg_set("cabin_ahu", _tgnxt); if(ui_obj_alive(ui_page_1_widget_16)) { dev_set_state(ui_page_1_widget_16, _tgnxt); }; };
 }
 
 /* from custom/events.lua */
@@ -189,27 +196,31 @@ void on_widget_48_clicked(lv_event_t * e)
 {
     LV_UNUSED(e);
     { int _tgst = ui_devreg_get("ctrl_fan", DEV_STATE_STOP); int _tgnxt = (_tgst == DEV_STATE_RUN) ? DEV_STATE_STOP : DEV_STATE_RUN; ui_devreg_set("ctrl_fan", _tgnxt); if(ui_obj_alive(ui_page_2_widget_48)) { dev_set_state(ui_page_2_widget_48, _tgnxt); }; };
+    { int _tgst = ui_devreg_get("cabin_fan", DEV_STATE_STOP); int _tgnxt = (_tgst == DEV_STATE_RUN) ? DEV_STATE_STOP : DEV_STATE_RUN; ui_devreg_set("cabin_fan", _tgnxt); if(ui_obj_alive(ui_page_1_widget_18)) { dev_set_state(ui_page_1_widget_18, _tgnxt); }; };
 }
 
 /* from custom/events.lua */
 void on_widget_51_clicked(lv_event_t * e)
 {
     LV_UNUSED(e);
-    ui_toast("复位 · 已复位");
+    ui_devreg_set("ctrl_ahu", DEV_STATE_RESET); if(ui_obj_alive(ui_page_2_widget_47)) { dev_set_state(ui_page_2_widget_47, DEV_STATE_RESET); };
+    ui_devreg_set("cabin_ahu", DEV_STATE_RESET); if(ui_obj_alive(ui_page_1_widget_16)) { dev_set_state(ui_page_1_widget_16, DEV_STATE_RESET); };
 }
 
 /* from custom/events.lua */
 void on_widget_49_clicked(lv_event_t * e)
 {
     LV_UNUSED(e);
-    ui_toast("启动 · 已启动");
+    ui_devreg_set("ctrl_ahu", DEV_STATE_RUN); if(ui_obj_alive(ui_page_2_widget_47)) { dev_set_state(ui_page_2_widget_47, DEV_STATE_RUN); };
+    ui_devreg_set("cabin_ahu", DEV_STATE_RUN); if(ui_obj_alive(ui_page_1_widget_16)) { dev_set_state(ui_page_1_widget_16, DEV_STATE_RUN); };
 }
 
 /* from custom/events.lua */
 void on_widget_50_clicked(lv_event_t * e)
 {
     LV_UNUSED(e);
-    ui_toast("停止 · 已停止");
+    ui_devreg_set("ctrl_ahu", DEV_STATE_STOP); if(ui_obj_alive(ui_page_2_widget_47)) { dev_set_state(ui_page_2_widget_47, DEV_STATE_STOP); };
+    ui_devreg_set("cabin_ahu", DEV_STATE_STOP); if(ui_obj_alive(ui_page_1_widget_16)) { dev_set_state(ui_page_1_widget_16, DEV_STATE_STOP); };
 }
 
 /* from custom/events.lua */
@@ -223,21 +234,24 @@ void on_widget_115_clicked(lv_event_t * e)
 void on_widget_54_clicked(lv_event_t * e)
 {
     LV_UNUSED(e);
-    ui_toast("复位 · 已复位");
+    ui_devreg_set("ctrl_fan", DEV_STATE_RESET); if(ui_obj_alive(ui_page_2_widget_48)) { dev_set_state(ui_page_2_widget_48, DEV_STATE_RESET); };
+    ui_devreg_set("cabin_fan", DEV_STATE_RESET); if(ui_obj_alive(ui_page_1_widget_18)) { dev_set_state(ui_page_1_widget_18, DEV_STATE_RESET); };
 }
 
 /* from custom/events.lua */
 void on_widget_52_clicked(lv_event_t * e)
 {
     LV_UNUSED(e);
-    ui_toast("启动 · 已启动");
+    ui_devreg_set("ctrl_fan", DEV_STATE_RUN); if(ui_obj_alive(ui_page_2_widget_48)) { dev_set_state(ui_page_2_widget_48, DEV_STATE_RUN); };
+    ui_devreg_set("cabin_fan", DEV_STATE_RUN); if(ui_obj_alive(ui_page_1_widget_18)) { dev_set_state(ui_page_1_widget_18, DEV_STATE_RUN); };
 }
 
 /* from custom/events.lua */
 void on_widget_53_clicked(lv_event_t * e)
 {
     LV_UNUSED(e);
-    ui_toast("停止 · 已停止");
+    ui_devreg_set("ctrl_fan", DEV_STATE_STOP); if(ui_obj_alive(ui_page_2_widget_48)) { dev_set_state(ui_page_2_widget_48, DEV_STATE_STOP); };
+    ui_devreg_set("cabin_fan", DEV_STATE_STOP); if(ui_obj_alive(ui_page_1_widget_18)) { dev_set_state(ui_page_1_widget_18, DEV_STATE_STOP); };
 }
 
 /* from custom/events.lua */

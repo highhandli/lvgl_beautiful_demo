@@ -5,6 +5,7 @@
 #include "ui_ai.h"
 #include "ui_image_loader.h"
 #include "ui_font_loader.h"
+#include "devcomp.h"
 
 // global screen handle for 'ui_page_1'
 lv_obj_t * ui_page_1 = NULL;
@@ -336,7 +337,7 @@ void create_ui_page_1_widget_15(lv_obj_t * parent)
     lv_obj_set_style_outline_width(ui_page_1_widget_15, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
 }
 
-// widget: animimg "ui_page_1_widget_16"
+// widget: device "ui_page_1_widget_16"
 // generated for esp32p4
 
 lv_obj_t * ui_page_1_widget_16;
@@ -344,13 +345,18 @@ lv_obj_t * ui_page_1_widget_16;
 /* 座舱空调箱，启动/停止/复位由控制页按钮调用 ui.device_state */
 void create_ui_page_1_widget_16(lv_obj_t * parent)
 {
-    ui_page_1_widget_16 = lv_animimg_create(parent);
+    ui_page_1_widget_16 = dev_create(parent, "wc_bb3ac692d0");
     lv_obj_set_pos(ui_page_1_widget_16, 360, 210);
     lv_obj_set_size(ui_page_1_widget_16, 96, 100);
-    // animation images: set sources via lv_animimg_set_src(ui_page_1_widget_16, dscs, count)
-    lv_obj_set_style_bg_opa(ui_page_1_widget_16, LV_OPA_TRANSP, LV_PART_MAIN | LV_STATE_DEFAULT);
-    lv_obj_set_style_radius(ui_page_1_widget_16, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
-    lv_obj_set_style_border_width(ui_page_1_widget_16, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
+    dev_set_font(ui_page_1_widget_16, ui_load_sys_font(8));
+    { int _rst = ui_devreg_get("cabin_ahu", -1);
+      if(_rst >= 0) dev_set_state(ui_page_1_widget_16, _rst); else dev_set_state(ui_page_1_widget_16, DEV_STATE_RUN); }
+    lv_obj_set_style_bg_color(ui_page_1_widget_16, lv_color_hex(0x141A1C), LV_PART_MAIN | LV_STATE_DEFAULT);
+    lv_obj_set_style_bg_opa(ui_page_1_widget_16, LV_OPA_COVER, LV_PART_MAIN | LV_STATE_DEFAULT);
+    lv_obj_set_style_radius(ui_page_1_widget_16, 4, LV_PART_MAIN | LV_STATE_DEFAULT);
+    lv_obj_set_style_border_width(ui_page_1_widget_16, 1, LV_PART_MAIN | LV_STATE_DEFAULT);
+    lv_obj_set_style_border_color(ui_page_1_widget_16, lv_color_hex(0x576166), LV_PART_MAIN | LV_STATE_DEFAULT);
+    lv_obj_set_style_border_opa(ui_page_1_widget_16, LV_OPA_COVER, LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_pad_all(ui_page_1_widget_16, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_shadow_width(ui_page_1_widget_16, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_outline_width(ui_page_1_widget_16, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
@@ -378,7 +384,7 @@ void create_ui_page_1_widget_17(lv_obj_t * parent)
     lv_obj_set_style_outline_width(ui_page_1_widget_17, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
 }
 
-// widget: animimg "ui_page_1_widget_18"
+// widget: device "ui_page_1_widget_18"
 // generated for esp32p4
 
 lv_obj_t * ui_page_1_widget_18;
@@ -386,13 +392,18 @@ lv_obj_t * ui_page_1_widget_18;
 /* 送风机，控制页按钮发 starting/stopping/resetting 命令 */
 void create_ui_page_1_widget_18(lv_obj_t * parent)
 {
-    ui_page_1_widget_18 = lv_animimg_create(parent);
+    ui_page_1_widget_18 = dev_create(parent, "wc_7f35b88022");
     lv_obj_set_pos(ui_page_1_widget_18, 536, 210);
     lv_obj_set_size(ui_page_1_widget_18, 96, 100);
-    // animation images: set sources via lv_animimg_set_src(ui_page_1_widget_18, dscs, count)
-    lv_obj_set_style_bg_opa(ui_page_1_widget_18, LV_OPA_TRANSP, LV_PART_MAIN | LV_STATE_DEFAULT);
-    lv_obj_set_style_radius(ui_page_1_widget_18, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
-    lv_obj_set_style_border_width(ui_page_1_widget_18, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
+    dev_set_font(ui_page_1_widget_18, ui_load_sys_font(8));
+    { int _rst = ui_devreg_get("cabin_fan", -1);
+      if(_rst >= 0) dev_set_state(ui_page_1_widget_18, _rst); else dev_set_state(ui_page_1_widget_18, DEV_STATE_RUN); }
+    lv_obj_set_style_bg_color(ui_page_1_widget_18, lv_color_hex(0x141A1C), LV_PART_MAIN | LV_STATE_DEFAULT);
+    lv_obj_set_style_bg_opa(ui_page_1_widget_18, LV_OPA_COVER, LV_PART_MAIN | LV_STATE_DEFAULT);
+    lv_obj_set_style_radius(ui_page_1_widget_18, 4, LV_PART_MAIN | LV_STATE_DEFAULT);
+    lv_obj_set_style_border_width(ui_page_1_widget_18, 1, LV_PART_MAIN | LV_STATE_DEFAULT);
+    lv_obj_set_style_border_color(ui_page_1_widget_18, lv_color_hex(0x576166), LV_PART_MAIN | LV_STATE_DEFAULT);
+    lv_obj_set_style_border_opa(ui_page_1_widget_18, LV_OPA_COVER, LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_pad_all(ui_page_1_widget_18, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_shadow_width(ui_page_1_widget_18, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_outline_width(ui_page_1_widget_18, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
@@ -420,7 +431,7 @@ void create_ui_page_1_widget_19(lv_obj_t * parent)
     lv_obj_set_style_outline_width(ui_page_1_widget_19, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
 }
 
-// widget: animimg "ui_page_1_widget_20"
+// widget: device "ui_page_1_widget_20"
 // generated for esp32p4
 
 lv_obj_t * ui_page_1_widget_20;
@@ -428,13 +439,18 @@ lv_obj_t * ui_page_1_widget_20;
 /* 出风口阀，开/关命令由控制页下发 */
 void create_ui_page_1_widget_20(lv_obj_t * parent)
 {
-    ui_page_1_widget_20 = lv_animimg_create(parent);
+    ui_page_1_widget_20 = dev_create(parent, "wc_0042f4fa17");
     lv_obj_set_pos(ui_page_1_widget_20, 712, 210);
     lv_obj_set_size(ui_page_1_widget_20, 96, 100);
-    // animation images: set sources via lv_animimg_set_src(ui_page_1_widget_20, dscs, count)
-    lv_obj_set_style_bg_opa(ui_page_1_widget_20, LV_OPA_TRANSP, LV_PART_MAIN | LV_STATE_DEFAULT);
-    lv_obj_set_style_radius(ui_page_1_widget_20, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
-    lv_obj_set_style_border_width(ui_page_1_widget_20, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
+    dev_set_font(ui_page_1_widget_20, ui_load_sys_font(8));
+    { int _rst = ui_devreg_get("cabin_vent", -1);
+      if(_rst >= 0) dev_set_state(ui_page_1_widget_20, _rst); }
+    lv_obj_set_style_bg_color(ui_page_1_widget_20, lv_color_hex(0x141A1C), LV_PART_MAIN | LV_STATE_DEFAULT);
+    lv_obj_set_style_bg_opa(ui_page_1_widget_20, LV_OPA_COVER, LV_PART_MAIN | LV_STATE_DEFAULT);
+    lv_obj_set_style_radius(ui_page_1_widget_20, 4, LV_PART_MAIN | LV_STATE_DEFAULT);
+    lv_obj_set_style_border_width(ui_page_1_widget_20, 1, LV_PART_MAIN | LV_STATE_DEFAULT);
+    lv_obj_set_style_border_color(ui_page_1_widget_20, lv_color_hex(0x576166), LV_PART_MAIN | LV_STATE_DEFAULT);
+    lv_obj_set_style_border_opa(ui_page_1_widget_20, LV_OPA_COVER, LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_pad_all(ui_page_1_widget_20, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_shadow_width(ui_page_1_widget_20, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_outline_width(ui_page_1_widget_20, 0, LV_PART_MAIN | LV_STATE_DEFAULT);

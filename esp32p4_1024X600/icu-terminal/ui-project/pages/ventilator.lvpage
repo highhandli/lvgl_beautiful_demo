@@ -1,371 +1,371 @@
 {
-  "kind": "page",
-  "id": "Ventilator",
-  "name": "Ventilator",
-  "file": "pages/ventilator.lvpage",
-  "type": "screen",
-  "width": 1024,
-  "height": 600,
-  "bgColor": "#0B1020",
-  "children": [
+ "kind": "page",
+ "id": "Ventilator",
+ "name": "Ventilator",
+ "file": "pages/ventilator.lvpage",
+ "type": "screen",
+ "width": 1024,
+ "height": 600,
+ "bgColor": "#0B1020",
+ "children": [
+  {
+   "id": "vent_title",
+   "name": "vent_title",
+   "type": "label",
+   "kind": "widget",
+   "x": 20,
+   "y": 16,
+   "w": 400,
+   "h": 38,
+   "text": "▲ 呼吸机支持",
+   "style": {
+    "textColor": "#F6F1FF",
+    "fontSize": 26,
+    "textAlign": "left"
+   },
+   "children": []
+  },
+  {
+   "id": "back_vent",
+   "name": "back_vent",
+   "type": "button",
+   "kind": "widget",
+   "x": 880,
+   "y": 16,
+   "w": 124,
+   "h": 40,
+   "text": "← 返回总览",
+   "style": {
+    "backgroundColor": "#473B67",
+    "textColor": "#F1E9FF",
+    "radius": 10,
+    "fontSize": 15
+   },
+   "children": []
+  },
+  {
+   "id": "vent_left",
+   "name": "vent_left",
+   "type": "container",
+   "kind": "widget",
+   "x": 20,
+   "y": 68,
+   "w": 320,
+   "h": 450,
+   "style": {
+    "backgroundColor": "#171E38",
+    "radius": 16,
+    "borderWidth": 1,
+    "borderColor": "#473B67",
+    "padAll": 14
+   },
+   "children": [
     {
-      "id": "vent_title",
-      "name": "vent_title",
-      "type": "label",
-      "kind": "widget",
-      "x": 20,
-      "y": 16,
-      "w": 400,
-      "h": 38,
-      "text": "▲ 呼吸机支持",
-      "style": {
-        "textColor": "#F6F1FF",
-        "fontSize": 26,
-        "textAlign": "left"
-      },
-      "children": []
+     "id": "vent_main",
+     "name": "vent_main",
+     "type": "device",
+     "kind": "widget",
+     "x": 110,
+     "y": 10,
+     "w": 100,
+     "h": 120,
+     "style": {
+      "bgColor": "#141A1C",
+      "borderColor": "#576166",
+      "borderWidth": 1,
+      "radius": 4
+     },
+     "device": "ventilator",
+     "state": "running",
+     "tips": "启动/停止/复位按钮通过 ui.device_state(vent_main,run/stop/reset) 驱动",
+     "children": []
     },
     {
-      "id": "back_vent",
-      "name": "back_vent",
-      "type": "button",
-      "kind": "widget",
-      "x": 880,
-      "y": 16,
-      "w": 124,
-      "h": 40,
-      "text": "← 返回总览",
-      "style": {
-        "backgroundColor": "#473B67",
-        "textColor": "#F1E9FF",
-        "radius": 10,
-        "fontSize": 15
-      },
-      "children": []
+     "id": "vent_state",
+     "name": "vent_state",
+     "type": "label",
+     "kind": "widget",
+     "x": 20,
+     "y": 140,
+     "w": 280,
+     "h": 32,
+     "text": "● 运行中",
+     "style": {
+      "textColor": "#A63AF5",
+      "fontSize": 22,
+      "textAlign": "center"
+     },
+     "children": []
     },
     {
-      "id": "vent_left",
-      "name": "vent_left",
-      "type": "container",
-      "kind": "widget",
-      "x": 20,
-      "y": 68,
-      "w": 320,
-      "h": 450,
-      "style": {
-        "backgroundColor": "#171E38",
-        "radius": 16,
-        "borderWidth": 1,
-        "borderColor": "#473B67",
-        "padAll": 14
-      },
-      "children": [
-        {
-          "id": "vent_main",
-          "name": "vent_main",
-          "type": "animimg",
-          "kind": "widget",
-          "x": 110,
-          "y": 10,
-          "w": 100,
-          "h": 120,
-          "device": "ventilator",
-          "state": "running",
-          "tips": "启动/停止/复位按钮通过 ui.device_state(vent_main,run/stop/reset) 驱动",
-          "children": [],
-          "frames": [
-            "devstate_ventilator_fault.png",
-            "devstate_ventilator_run.png",
-            "devstate_ventilator_stop.png"
-          ],
-          "src": "devstate_ventilator_fault.png"
-        },
-        {
-          "id": "vent_state",
-          "name": "vent_state",
-          "type": "label",
-          "kind": "widget",
-          "x": 20,
-          "y": 140,
-          "w": 280,
-          "h": 32,
-          "text": "● 运行中",
-          "style": {
-            "textColor": "#A63AF5",
-            "fontSize": 22,
-            "textAlign": "center"
-          },
-          "children": []
-        },
-        {
-          "id": "vent_params",
-          "name": "vent_params",
-          "type": "label",
-          "kind": "widget",
-          "x": 20,
-          "y": 180,
-          "w": 280,
-          "h": 96,
-          "text": "潮气量 480 mL呼吸 14 bpmPEEP 5 cmH2O",
-          "style": {
-            "textColor": "#F6F1FF",
-            "fontSize": 17,
-            "textAlign": "center"
-          },
-          "children": []
-        },
-        {
-          "id": "vent_led",
-          "name": "vent_led",
-          "type": "led",
-          "kind": "widget",
-          "x": 20,
-          "y": 290,
-          "w": 24,
-          "h": 24,
-          "checked": true,
-          "style": {
-            "bgColor": "#A63AF5"
-          },
-          "children": []
-        },
-        {
-          "id": "vent_mode_hint",
-          "name": "vent_mode_hint",
-          "type": "label",
-          "kind": "widget",
-          "x": 56,
-          "y": 290,
-          "w": 248,
-          "h": 26,
-          "text": "当前模式 · SIMV",
-          "style": {
-            "textColor": "#B9B3D7",
-            "fontSize": 15
-          },
-          "children": []
-        }
-      ]
+     "id": "vent_params",
+     "name": "vent_params",
+     "type": "label",
+     "kind": "widget",
+     "x": 20,
+     "y": 180,
+     "w": 280,
+     "h": 96,
+     "text": "潮气量 480 mL呼吸 14 bpmPEEP 5 cmH2O",
+     "style": {
+      "textColor": "#F6F1FF",
+      "fontSize": 17,
+      "textAlign": "center"
+     },
+     "children": []
     },
     {
-      "id": "vent_center",
-      "name": "vent_center",
-      "type": "container",
-      "kind": "widget",
-      "x": 360,
-      "y": 68,
-      "w": 320,
-      "h": 450,
-      "style": {
-        "backgroundColor": "#171E38",
-        "radius": 16,
-        "borderWidth": 1,
-        "borderColor": "#473B67",
-        "padAll": 14
-      },
-      "children": [
-        {
-          "id": "peep_title",
-          "name": "peep_title",
-          "type": "label",
-          "kind": "widget",
-          "x": 14,
-          "y": 8,
-          "w": 292,
-          "h": 26,
-          "text": "PEEP 设定",
-          "style": {
-            "textColor": "#C7A9FF",
-            "fontSize": 17
-          },
-          "children": []
-        },
-        {
-          "id": "peep_arc",
-          "name": "peep_arc",
-          "type": "meter",
-          "kind": "widget",
-          "x": 66,
-          "y": 36,
-          "w": 160,
-          "h": 160,
-          "value": 5.0,
-          "style": {
-            "textColor": "#F06EDC",
-            "fontSize": 16
-          },
-          "children": []
-        },
-        {
-          "id": "peep_value",
-          "name": "peep_value",
-          "type": "label",
-          "kind": "widget",
-          "x": 14,
-          "y": 202,
-          "w": 292,
-          "h": 32,
-          "text": "5 cmH2O",
-          "style": {
-            "textColor": "#F6F1FF",
-            "fontSize": 24,
-            "textAlign": "center"
-          },
-          "children": []
-        },
-        {
-          "id": "peep_slider",
-          "name": "peep_slider",
-          "type": "bar",
-          "kind": "widget",
-          "x": 14,
-          "y": 246,
-          "w": 292,
-          "h": 26,
-          "value": 5.0,
-          "style": {
-            "backgroundColor": "#292D3F",
-            "textColor": "#F06EDC",
-            "radius": 12
-          },
-          "children": []
-        },
-        {
-          "id": "mode_dropdown",
-          "name": "mode_dropdown",
-          "type": "label",
-          "kind": "widget",
-          "x": 14,
-          "y": 288,
-          "w": 292,
-          "h": 40,
-          "options": [
-            "SIMV",
-            "CPAP",
-            "PSV",
-            "A/C"
-          ],
-          "style": {
-            "backgroundColor": "#292D3F",
-            "textColor": "#F1E9FF",
-            "radius": 10,
-            "fontSize": 15
-          },
-          "children": []
-        }
-      ]
+     "id": "vent_led",
+     "name": "vent_led",
+     "type": "led",
+     "kind": "widget",
+     "x": 20,
+     "y": 290,
+     "w": 24,
+     "h": 24,
+     "checked": true,
+     "style": {
+      "bgColor": "#A63AF5"
+     },
+     "children": []
     },
     {
-      "id": "vent_right",
-      "name": "vent_right",
-      "type": "container",
-      "kind": "widget",
-      "x": 700,
-      "y": 68,
-      "w": 304,
-      "h": 450,
-      "style": {
-        "backgroundColor": "#171E38",
-        "radius": 16,
-        "borderWidth": 1,
-        "borderColor": "#473B67",
-        "padAll": 14
-      },
-      "children": [
-        {
-          "id": "vent_wave",
-          "name": "vent_wave",
-          "type": "sensor_chart",
-          "kind": "widget",
-          "x": 14,
-          "y": 8,
-          "w": 276,
-          "h": 160,
-          "text": "呼吸波形 30s",
-          "style": {
-            "backgroundColor": "#12172C",
-            "textColor": "#B9B3D7",
-            "radius": 10,
-            "fontSize": 14
-          },
-          "children": []
-        },
-        {
-          "id": "vent_mode_hint2",
-          "name": "vent_mode_hint2",
-          "type": "label",
-          "kind": "widget",
-          "x": 14,
-          "y": 180,
-          "w": 276,
-          "h": 26,
-          "text": "模式 · SIMV",
-          "style": {
-            "textColor": "#B9B3D7",
-            "fontSize": 15,
-            "textAlign": "center"
-          },
-          "children": []
-        },
-        {
-          "id": "vent_start",
-          "name": "vent_start",
-          "type": "label",
-          "kind": "widget",
-          "x": 14,
-          "y": 216,
-          "w": 276,
-          "h": 56,
-          "text": "▶ 启动通气",
-          "style": {
-            "backgroundColor": "#A63AF5",
-            "textColor": "#FFFFFF",
-            "radius": 14,
-            "fontSize": 18
-          },
-          "children": []
-        },
-        {
-          "id": "vent_stop",
-          "name": "vent_stop",
-          "type": "label",
-          "kind": "widget",
-          "x": 14,
-          "y": 282,
-          "w": 276,
-          "h": 56,
-          "text": "■ 停止通气",
-          "style": {
-            "backgroundColor": "#312435",
-            "textColor": "#FF5F76",
-            "radius": 14,
-            "fontSize": 18
-          },
-          "children": []
-        },
-        {
-          "id": "vent_reset",
-          "name": "vent_reset",
-          "type": "button",
-          "kind": "widget",
-          "x": 14,
-          "y": 348,
-          "w": 276,
-          "h": 56,
-          "text": " 复位",
-          "style": {
-            "backgroundColor": "#473B67",
-            "textColor": "#F1E9FF",
-            "radius": 14,
-            "fontSize": 18,
-            "textAlign": "center"
-          },
-          "children": []
-        }
-      ]
+     "id": "vent_mode_hint",
+     "name": "vent_mode_hint",
+     "type": "label",
+     "kind": "widget",
+     "x": 56,
+     "y": 290,
+     "w": 248,
+     "h": 26,
+     "text": "当前模式 · SIMV",
+     "style": {
+      "textColor": "#B9B3D7",
+      "fontSize": 15
+     },
+     "children": []
     }
-  ],
-  "version": 1,
-  "home": false,
-  "aiGenerated": true
+   ]
+  },
+  {
+   "id": "vent_center",
+   "name": "vent_center",
+   "type": "container",
+   "kind": "widget",
+   "x": 360,
+   "y": 68,
+   "w": 320,
+   "h": 450,
+   "style": {
+    "backgroundColor": "#171E38",
+    "radius": 16,
+    "borderWidth": 1,
+    "borderColor": "#473B67",
+    "padAll": 14
+   },
+   "children": [
+    {
+     "id": "peep_title",
+     "name": "peep_title",
+     "type": "label",
+     "kind": "widget",
+     "x": 14,
+     "y": 8,
+     "w": 292,
+     "h": 26,
+     "text": "PEEP 设定",
+     "style": {
+      "textColor": "#C7A9FF",
+      "fontSize": 17
+     },
+     "children": []
+    },
+    {
+     "id": "peep_arc",
+     "name": "peep_arc",
+     "type": "meter",
+     "kind": "widget",
+     "x": 66,
+     "y": 36,
+     "w": 160,
+     "h": 160,
+     "value": 5.0,
+     "style": {
+      "textColor": "#F06EDC",
+      "fontSize": 16
+     },
+     "children": []
+    },
+    {
+     "id": "peep_value",
+     "name": "peep_value",
+     "type": "label",
+     "kind": "widget",
+     "x": 14,
+     "y": 202,
+     "w": 292,
+     "h": 32,
+     "text": "5 cmH2O",
+     "style": {
+      "textColor": "#F6F1FF",
+      "fontSize": 24,
+      "textAlign": "center"
+     },
+     "children": []
+    },
+    {
+     "id": "peep_slider",
+     "name": "peep_slider",
+     "type": "bar",
+     "kind": "widget",
+     "x": 14,
+     "y": 246,
+     "w": 292,
+     "h": 26,
+     "value": 5.0,
+     "style": {
+      "backgroundColor": "#292D3F",
+      "textColor": "#F06EDC",
+      "radius": 12
+     },
+     "children": []
+    },
+    {
+     "id": "mode_dropdown",
+     "name": "mode_dropdown",
+     "type": "label",
+     "kind": "widget",
+     "x": 14,
+     "y": 288,
+     "w": 292,
+     "h": 40,
+     "options": [
+      "SIMV",
+      "CPAP",
+      "PSV",
+      "A/C"
+     ],
+     "style": {
+      "backgroundColor": "#292D3F",
+      "textColor": "#F1E9FF",
+      "radius": 10,
+      "fontSize": 15
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "id": "vent_right",
+   "name": "vent_right",
+   "type": "container",
+   "kind": "widget",
+   "x": 700,
+   "y": 68,
+   "w": 304,
+   "h": 450,
+   "style": {
+    "backgroundColor": "#171E38",
+    "radius": 16,
+    "borderWidth": 1,
+    "borderColor": "#473B67",
+    "padAll": 14
+   },
+   "children": [
+    {
+     "id": "vent_wave",
+     "name": "vent_wave",
+     "type": "sensor_chart",
+     "kind": "widget",
+     "x": 14,
+     "y": 8,
+     "w": 276,
+     "h": 160,
+     "text": "呼吸波形 30s",
+     "style": {
+      "backgroundColor": "#12172C",
+      "textColor": "#B9B3D7",
+      "radius": 10,
+      "fontSize": 14
+     },
+     "children": []
+    },
+    {
+     "id": "vent_mode_hint2",
+     "name": "vent_mode_hint2",
+     "type": "label",
+     "kind": "widget",
+     "x": 14,
+     "y": 180,
+     "w": 276,
+     "h": 26,
+     "text": "模式 · SIMV",
+     "style": {
+      "textColor": "#B9B3D7",
+      "fontSize": 15,
+      "textAlign": "center"
+     },
+     "children": []
+    },
+    {
+     "id": "vent_start",
+     "name": "vent_start",
+     "type": "label",
+     "kind": "widget",
+     "x": 14,
+     "y": 216,
+     "w": 276,
+     "h": 56,
+     "text": "▶ 启动通气",
+     "style": {
+      "backgroundColor": "#A63AF5",
+      "textColor": "#FFFFFF",
+      "radius": 14,
+      "fontSize": 18
+     },
+     "children": []
+    },
+    {
+     "id": "vent_stop",
+     "name": "vent_stop",
+     "type": "label",
+     "kind": "widget",
+     "x": 14,
+     "y": 282,
+     "w": 276,
+     "h": 56,
+     "text": "■ 停止通气",
+     "style": {
+      "backgroundColor": "#312435",
+      "textColor": "#FF5F76",
+      "radius": 14,
+      "fontSize": 18
+     },
+     "children": []
+    },
+    {
+     "id": "vent_reset",
+     "name": "vent_reset",
+     "type": "button",
+     "kind": "widget",
+     "x": 14,
+     "y": 348,
+     "w": 276,
+     "h": 56,
+     "text": " 复位",
+     "style": {
+      "backgroundColor": "#473B67",
+      "textColor": "#F1E9FF",
+      "radius": 14,
+      "fontSize": 18,
+      "textAlign": "center"
+     },
+     "children": []
+    }
+   ]
+  }
+ ],
+ "version": 1,
+ "home": false,
+ "aiGenerated": true
 }

@@ -472,9 +472,15 @@ static void _fit_gif(lv_obj_t * obj)
      * inside the box ("base doesn't fill the widget"). */
     /* Native canvas dims come from the decoder descriptor — NOT from
      * lv_image_get_src, which we repoint at the resampled sdsc. */
+#ifdef DEVCOMP_GIF95
+    lv_gif95_t * gg95 = (lv_gif95_t *)c->gif;
+    lv_coord_t src_w = (gg95->draw_buf && gg95->draw_buf->header.w) ? (lv_coord_t)gg95->draw_buf->header.w : DEVCOMP_GIF_W;
+    lv_coord_t src_h = (gg95->draw_buf && gg95->draw_buf->header.h) ? (lv_coord_t)gg95->draw_buf->header.h : DEVCOMP_GIF_H;
+#else
     lv_gif_t * gg = (lv_gif_t *)c->gif;
     lv_coord_t src_w = gg->imgdsc.header.w ? (lv_coord_t)gg->imgdsc.header.w : DEVCOMP_GIF_W;
     lv_coord_t src_h = gg->imgdsc.header.h ? (lv_coord_t)gg->imgdsc.header.h : DEVCOMP_GIF_H;
+#endif
     /* aspect-fit the card into the box, integer pixels, no transform */
     int32_t fw = (int32_t)w;
     int32_t fh = (int32_t)w * src_h / src_w;

@@ -11,6 +11,7 @@
 #include "driver/gpio.h"
 #include "esp_log.h"
 
+LV_FONT_DECLARE(lv_font_default_8);
 LV_FONT_DECLARE(lv_font_default_14);
 LV_FONT_DECLARE(lv_font_default_16);
 LV_FONT_DECLARE(lv_font_default_18);

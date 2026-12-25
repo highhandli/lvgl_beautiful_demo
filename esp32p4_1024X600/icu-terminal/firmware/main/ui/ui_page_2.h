@@ -10,7 +10,10 @@ void ui_page_2_screen_init(void);
 void on_widget_31_clicked(lv_event_t * e);
 void on_widget_33_long_pressed(lv_event_t * e);
 void on_widget_33_clicked(lv_event_t * e);
+void on_widget_46_clicked(lv_event_t * e);
+void on_widget_47_clicked(lv_event_t * e);
 void on_widget_48_clicked(lv_event_t * e);
+void on_widget_49_long_pressed(lv_event_t * e);
 void on_widget_24_clicked(lv_event_t * e);
 void on_widget_25_clicked(lv_event_t * e);
 void on_widget_26_clicked(lv_event_t * e);
@@ -26,5 +29,8 @@ void on_widget_12_clicked(lv_event_t * e);
 void on_widget_16_clicked(lv_event_t * e);
 void on_widget_59_clicked(lv_event_t * e);
 void on_widget_75_clicked(lv_event_t * e);
+void on_widget_73_clicked(lv_event_t * e);
+void on_widget_74_clicked(lv_event_t * e);
+void on_vent_estop_long_pressed(lv_event_t * e);
 
 #endif /* UI_PAGE_2_H */

@@ -3,6 +3,8 @@
 typedef struct { const char * alias; const char * kind; } dev_alias_t;
 static const dev_alias_t DEV_ALIASES[] = {
     {"wc_bb3ac692d0", "ahu"},
+    {"wc_7f35b88022", "fan"},
+    {"wc_0042f4fa17", "vent"},
 };
 #define DEV_ALIASES_COUNT (sizeof(DEV_ALIASES) / sizeof(DEV_ALIASES[0]))
 #endif

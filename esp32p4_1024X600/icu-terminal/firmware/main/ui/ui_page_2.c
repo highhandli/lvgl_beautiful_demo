@@ -5,6 +5,7 @@
 #include "ui_ai.h"
 #include "ui_image_loader.h"
 #include "ui_font_loader.h"
+#include "devcomp.h"
 
 // global screen handle for 'ui_page_2'
 lv_obj_t * ui_page_2 = NULL;
@@ -91,7 +92,7 @@ void create_ui_page_2_widget_32(lv_obj_t * parent)
     lv_obj_set_style_outline_width(ui_page_2_widget_32, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
 }
 
-// widget: animimg "ui_page_2_widget_33"
+// widget: device "ui_page_2_widget_33"
 // generated for esp32p4
 
 lv_obj_t * ui_page_2_widget_33;
@@ -99,13 +100,18 @@ lv_obj_t * ui_page_2_widget_33;
 /* 启动/停止/复位按钮通过 ui.device_state(pump_main,run/stop/reset) 驱动 */
 void create_ui_page_2_widget_33(lv_obj_t * parent)
 {
-    ui_page_2_widget_33 = lv_animimg_create(parent);
+    ui_page_2_widget_33 = dev_create(parent, "wc_e2af94b9c3");
     lv_obj_set_pos(ui_page_2_widget_33, 140, 78);
     lv_obj_set_size(ui_page_2_widget_33, 100, 120);
-    // animation images: set sources via lv_animimg_set_src(ui_page_2_widget_33, dscs, count)
-    lv_obj_set_style_bg_opa(ui_page_2_widget_33, LV_OPA_TRANSP, LV_PART_MAIN | LV_STATE_DEFAULT);
-    lv_obj_set_style_radius(ui_page_2_widget_33, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
-    lv_obj_set_style_border_width(ui_page_2_widget_33, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
+    dev_set_font(ui_page_2_widget_33, ui_load_sys_font(10));
+    { int _rst = ui_devreg_get("pump_main", -1);
+      if(_rst >= 0) dev_set_state(ui_page_2_widget_33, _rst); else dev_set_state(ui_page_2_widget_33, DEV_STATE_RUN); }
+    lv_obj_set_style_bg_color(ui_page_2_widget_33, lv_color_hex(0x141A1C), LV_PART_MAIN | LV_STATE_DEFAULT);
+    lv_obj_set_style_bg_opa(ui_page_2_widget_33, LV_OPA_COVER, LV_PART_MAIN | LV_STATE_DEFAULT);
+    lv_obj_set_style_radius(ui_page_2_widget_33, 4, LV_PART_MAIN | LV_STATE_DEFAULT);
+    lv_obj_set_style_border_width(ui_page_2_widget_33, 1, LV_PART_MAIN | LV_STATE_DEFAULT);
+    lv_obj_set_style_border_color(ui_page_2_widget_33, lv_color_hex(0x576166), LV_PART_MAIN | LV_STATE_DEFAULT);
+    lv_obj_set_style_border_opa(ui_page_2_widget_33, LV_OPA_COVER, LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_pad_all(ui_page_2_widget_33, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_shadow_width(ui_page_2_widget_33, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_outline_width(ui_page_2_widget_33, 0, LV_PART_MAIN | LV_STATE_DEFAULT);
@@ -766,8 +772,14 @@ lv_obj_t * ui_page_2_create(void)
     lv_obj_add_flag(ui_page_2_widget_33, LV_OBJ_FLAG_CLICKABLE);
     lv_obj_add_event_cb(ui_page_2_widget_33, on_widget_33_long_pressed, LV_EVENT_LONG_PRESSED, NULL);
     lv_obj_add_event_cb(ui_page_2_widget_33, on_widget_33_clicked, LV_EVENT_CLICKED, NULL);
+    lv_obj_add_flag(ui_page_2_widget_46, LV_OBJ_FLAG_CLICKABLE);
+    lv_obj_add_event_cb(ui_page_2_widget_46, on_widget_46_clicked, LV_EVENT_CLICKED, NULL);
+    lv_obj_add_flag(ui_page_2_widget_47, LV_OBJ_FLAG_CLICKABLE);
+    lv_obj_add_event_cb(ui_page_2_widget_47, on_widget_47_clicked, LV_EVENT_CLICKED, NULL);
     lv_obj_add_flag(ui_page_2_widget_48, LV_OBJ_FLAG_CLICKABLE);
     lv_obj_add_event_cb(ui_page_2_widget_48, on_widget_48_clicked, LV_EVENT_CLICKED, NULL);
+    lv_obj_add_flag(ui_page_2_widget_49, LV_OBJ_FLAG_CLICKABLE);
+    lv_obj_add_event_cb(ui_page_2_widget_49, on_widget_49_long_pressed, LV_EVENT_LONG_PRESSED, NULL);
     lv_obj_add_event_cb(screen, ui_page_2_swipe, LV_EVENT_GESTURE, NULL);
     ui_alive_track(screen);
     lv_obj_add_event_cb(screen, ui_obj_ref_deleted, LV_EVENT_DELETE, &ui_page_2);

@@ -286,8 +286,8 @@ lv_obj_t * ui_page_1_widget_12;
 void create_ui_page_1_widget_12(lv_obj_t * parent)
 {
     ui_page_1_widget_12 = lv_btn_create(parent);
-    lv_obj_set_pos(ui_page_1_widget_12, 20, 388);
-    lv_obj_set_size(ui_page_1_widget_12, 140, 52);
+    lv_obj_set_pos(ui_page_1_widget_12, 130, 322);
+    lv_obj_set_size(ui_page_1_widget_12, 106, 52);
     lv_obj_add_event_cb(ui_page_1_widget_12, ui_page_1_widget_12_event_cb, LV_EVENT_CLICKED, NULL);
 
     lv_obj_t * label = lv_label_create(ui_page_1_widget_12);
@@ -346,7 +346,7 @@ void create_ui_page_1_widget_14(lv_obj_t * parent)
 {
     ui_page_1_widget_14 = lv_btn_create(parent);
     lv_obj_set_pos(ui_page_1_widget_14, 16, 322);
-    lv_obj_set_size(ui_page_1_widget_14, 212, 48);
+    lv_obj_set_size(ui_page_1_widget_14, 106, 48);
     lv_obj_add_event_cb(ui_page_1_widget_14, ui_page_1_widget_14_event_cb, LV_EVENT_CLICKED, NULL);
 
     lv_obj_t * label = lv_label_create(ui_page_1_widget_14);
@@ -379,8 +379,8 @@ lv_obj_t * ui_page_1_widget_15;
 void create_ui_page_1_widget_15(lv_obj_t * parent)
 {
     ui_page_1_widget_15 = lv_btn_create(parent);
-    lv_obj_set_pos(ui_page_1_widget_15, 240, 322);
-    lv_obj_set_size(ui_page_1_widget_15, 108, 48);
+    lv_obj_set_pos(ui_page_1_widget_15, 244, 322);
+    lv_obj_set_size(ui_page_1_widget_15, 106, 48);
     lv_obj_add_event_cb(ui_page_1_widget_15, ui_page_1_widget_15_event_cb, LV_EVENT_CLICKED, NULL);
 
     lv_obj_t * label = lv_label_create(ui_page_1_widget_15);
@@ -411,8 +411,8 @@ lv_obj_t * ui_page_1_widget_16;
 void create_ui_page_1_widget_16(lv_obj_t * parent)
 {
     ui_page_1_widget_16 = lv_btn_create(parent);
-    lv_obj_set_pos(ui_page_1_widget_16, 360, 322);
-    lv_obj_set_size(ui_page_1_widget_16, 104, 48);
+    lv_obj_set_pos(ui_page_1_widget_16, 358, 322);
+    lv_obj_set_size(ui_page_1_widget_16, 106, 48);
     lv_obj_add_event_cb(ui_page_1_widget_16, ui_page_1_widget_16_event_cb, LV_EVENT_CLICKED, NULL);
 
     lv_obj_t * label = lv_label_create(ui_page_1_widget_16);

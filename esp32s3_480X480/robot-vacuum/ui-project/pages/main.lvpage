@@ -196,8 +196,8 @@
       "name": "btn_home_map",
       "type": "button",
       "kind": "widget",
-      "x": 20,
-      "y": 388,
+      "x": 130,
+      "y": 322,
       "w": 140,
       "h": 52,
       "text": "◀ 清扫地图",
@@ -209,7 +209,8 @@
         "borderColor": "#30363d",
         "borderWidth": 1
       },
-      "children": []
+      "children": [],
+      "width": 106
     },
     {
       "id": "home_sensor",
@@ -247,14 +248,15 @@
         "borderColor": "#30363d",
         "borderWidth": 1
       },
-      "children": []
+      "children": [],
+      "width": 106
     },
     {
       "id": "btn_nav_log",
       "name": "btn_nav_log",
       "type": "button",
       "kind": "widget",
-      "x": 240,
+      "x": 244,
       "y": 322,
       "w": 108,
       "h": 48,
@@ -265,14 +267,15 @@
         "fontSize": 15,
         "radius": 10
       },
-      "children": []
+      "children": [],
+      "width": 106
     },
     {
       "id": "btn_nav_settings",
       "name": "btn_nav_settings",
       "type": "button",
       "kind": "widget",
-      "x": 360,
+      "x": 358,
       "y": 322,
       "w": 104,
       "h": 48,
@@ -283,7 +286,8 @@
         "fontSize": 15,
         "radius": 10
       },
-      "children": []
+      "children": [],
+      "width": 106
     },
     {
       "id": "home_kpi_panel",

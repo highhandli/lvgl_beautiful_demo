@@ -55,44 +55,167 @@ function on_limit_spin_clicked(ctx)
 end
 
 function on_vent_icon_long_pressed(ctx)
+state.set("ventst", 0)
 ui.device_state("vent_icon","stop")
+ui.device_state("vent_main","stop")
+ui.set_text("vent_state","○ 已停止")
+ui.set_text("vent_state_mini","○ 已停止")
 end
 
 function on_pump_icon_long_pressed(ctx)
+state.set("pumpst", 0)
 ui.device_state("pump_icon","stop")
+ui.device_state("pump_main","stop")
+ui.set_text("pump_state","○ 已停止")
+ui.set_text("pump_state_mini","○ 已停止")
 end
 
 function on_pump_main_long_pressed(ctx)
+state.set("pumpst", 0)
 ui.device_state("pump_main","stop")
+ui.device_state("pump_icon","stop")
+ui.set_text("pump_state","○ 已停止")
+ui.set_text("pump_state_mini","○ 已停止")
 end
 
 function on_vent_main_long_pressed(ctx)
+state.set("ventst", 0)
 ui.device_state("vent_main","stop")
+ui.device_state("vent_icon","stop")
+ui.set_text("vent_state","○ 已停止")
+ui.set_text("vent_state_mini","○ 已停止")
 end
 
 function on_pump_icon_clicked(ctx)
-ui.device_toggle("pump_icon")
+local s = state.get("pumpst")
+if s == 0 then
+state.set("pumpst", 1)
+ui.device_state("pump_icon","run")
+ui.device_state("pump_main","run")
+ui.set_text("pump_state","● 运行中")
+ui.set_text("pump_state_mini","● 运行中")
+else
+state.set("pumpst", 0)
+ui.device_state("pump_icon","stop")
+ui.device_state("pump_main","stop")
+ui.set_text("pump_state","○ 已停止")
+ui.set_text("pump_state_mini","○ 已停止")
+end
 end
 
 function on_vent_icon_clicked(ctx)
-ui.device_toggle("vent_icon")
+local s = state.get("ventst")
+if s == 0 then
+state.set("ventst", 1)
+ui.device_state("vent_icon","run")
+ui.device_state("vent_main","run")
+ui.set_text("vent_state","● 运行中")
+ui.set_text("vent_state_mini","● 运行中")
+else
+state.set("ventst", 0)
+ui.device_state("vent_icon","stop")
+ui.device_state("vent_main","stop")
+ui.set_text("vent_state","○ 已停止")
+ui.set_text("vent_state_mini","○ 已停止")
+end
 end
 
 function on_pump_main_clicked(ctx)
-ui.device_toggle("pump_main")
+local s = state.get("pumpst")
+if s == 0 then
+state.set("pumpst", 1)
+ui.device_state("pump_main","run")
+ui.device_state("pump_icon","run")
+ui.set_text("pump_state","● 运行中")
+ui.set_text("pump_state_mini","● 运行中")
+else
+state.set("pumpst", 0)
+ui.device_state("pump_main","stop")
+ui.device_state("pump_icon","stop")
+ui.set_text("pump_state","○ 已停止")
+ui.set_text("pump_state_mini","○ 已停止")
+end
 end
 
 function on_vent_main_clicked(ctx)
-ui.device_toggle("vent_main")
+local s = state.get("ventst")
+if s == 0 then
+state.set("ventst", 1)
+ui.device_state("vent_main","run")
+ui.device_state("vent_icon","run")
+ui.set_text("vent_state","● 运行中")
+ui.set_text("vent_state_mini","● 运行中")
+else
+state.set("ventst", 0)
+ui.device_state("vent_main","stop")
+ui.device_state("vent_icon","stop")
+ui.set_text("vent_state","○ 已停止")
+ui.set_text("vent_state_mini","○ 已停止")
+end
 end
 
 
 function on_pump_reset_clicked(ctx)
+state.set("pumpst", 0)
 ui.device_state("pump_main","reset")
+ui.device_state("pump_icon","reset")
+ui.set_text("pump_state","● 已复位")
+ui.set_text("pump_state_mini","● 已复位")
 end
 
 function on_vent_reset_clicked(ctx)
+state.set("ventst", 0)
 ui.device_state("vent_main","reset")
+ui.device_state("vent_icon","reset")
+ui.set_text("vent_state","● 已复位")
+ui.set_text("vent_state_mini","● 已复位")
 end
 
 -- === AI-GENERATED END ===
+
+function on_pump_start_clicked(ctx)
+state.set("pumpst", 1)
+ui.device_state("pump_main","run")
+ui.device_state("pump_icon","run")
+ui.set_text("pump_state","● 运行中")
+ui.set_text("pump_state_mini","● 运行中")
+end
+
+function on_pump_stop_clicked(ctx)
+state.set("pumpst", 0)
+ui.device_state("pump_main","stop")
+ui.device_state("pump_icon","stop")
+ui.set_text("pump_state","○ 已停止")
+ui.set_text("pump_state_mini","○ 已停止")
+end
+
+function on_pump_estop_long_pressed(ctx)
+state.set("pumpst", 0)
+ui.device_state("pump_main","stop")
+ui.device_state("pump_icon","stop")
+ui.set_text("pump_state","■ 急停锁定")
+ui.set_text("pump_state_mini","■ 急停锁定")
+end
+
+function on_vent_start_clicked(ctx)
+state.set("ventst", 1)
+ui.device_state("vent_main","run")
+ui.device_state("vent_icon","run")
+ui.set_text("vent_state","● 运行中")
+ui.set_text("vent_state_mini","● 运行中")
+end
+
+function on_vent_stop_clicked(ctx)
+state.set("ventst", 0)
+ui.device_state("vent_main","stop")
+ui.device_state("vent_icon","stop")
+ui.set_text("vent_state","○ 已停止")
+ui.set_text("vent_state_mini","○ 已停止")
+end
+
+function on_vent_estop_long_pressed(ctx)
+ui.device_state("vent_main","stop")
+ui.device_state("vent_icon","stop")
+ui.set_text("vent_state","■ 急停锁定")
+ui.set_text("vent_state_mini","■ 急停锁定")
+end

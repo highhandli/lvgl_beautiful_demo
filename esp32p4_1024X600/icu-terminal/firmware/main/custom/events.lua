@@ -51,6 +51,11 @@
 --     -- TODO: implement
 -- end
 
+-- @event on_pump_estop_long_pressed
+-- function on_pump_estop_long_pressed(ctx)
+--     -- TODO: implement
+-- end
+
 -- @event on_pump_icon_clicked
 -- function on_pump_icon_clicked(ctx)
 --     -- TODO: implement
@@ -76,6 +81,21 @@
 --     -- TODO: implement
 -- end
 
+-- @event on_pump_start_clicked
+-- function on_pump_start_clicked(ctx)
+--     -- TODO: implement
+-- end
+
+-- @event on_pump_stop_clicked
+-- function on_pump_stop_clicked(ctx)
+--     -- TODO: implement
+-- end
+
+-- @event on_vent_estop_long_pressed
+-- function on_vent_estop_long_pressed(ctx)
+--     -- TODO: implement
+-- end
+
 -- @event on_vent_icon_clicked
 -- function on_vent_icon_clicked(ctx)
 --     -- TODO: implement
@@ -98,5 +118,15 @@
 
 -- @event on_vent_reset_clicked
 -- function on_vent_reset_clicked(ctx)
+--     -- TODO: implement
+-- end
+
+-- @event on_vent_start_clicked
+-- function on_vent_start_clicked(ctx)
+--     -- TODO: implement
+-- end
+
+-- @event on_vent_stop_clicked
+-- function on_vent_stop_clicked(ctx)
 --     -- TODO: implement
 -- end

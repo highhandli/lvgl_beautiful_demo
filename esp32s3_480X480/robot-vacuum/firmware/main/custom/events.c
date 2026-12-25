@@ -28,8 +28,8 @@ static double t3(double ctx);
 static double t1(double ctx)
 {
     ui_cancel(ui_timer_t1);
-    ui_wreg_set_text("ui_page_3_widget_44", ui_page_3_widget_44, "● 待机");
-    ui_wreg_set_text("ui_page_3_widget_51", ui_page_3_widget_51, "复位完成 · 等待任务下发");
+    ui_wreg_set_text("ui_page_3_widget_44", ui_page_3_widget_44, "● 已停止");
+    ui_wreg_set_text("ui_page_3_widget_51", ui_page_3_widget_51, "已停机 · 停靠充电座");
     ui_devreg_set("vac_robot2", DEV_STATE_STOP); if(ui_obj_alive(ui_page_3_widget_45)) { dev_set_state(ui_page_3_widget_45, DEV_STATE_STOP); };
     return 0;
 }
@@ -37,8 +37,8 @@ static double t1(double ctx)
 static double t2(double ctx)
 {
     ui_cancel(ui_timer_t2);
-    ui_wreg_set_text("ui_page_3_widget_44", ui_page_3_widget_44, "● 已停止");
-    ui_wreg_set_text("ui_page_3_widget_51", ui_page_3_widget_51, "已停机 · 停靠充电座");
+    ui_wreg_set_text("ui_page_3_widget_44", ui_page_3_widget_44, "● 待机");
+    ui_wreg_set_text("ui_page_3_widget_51", ui_page_3_widget_51, "复位完成 · 等待任务下发");
     ui_devreg_set("vac_robot2", DEV_STATE_STOP); if(ui_obj_alive(ui_page_3_widget_45)) { dev_set_state(ui_page_3_widget_45, DEV_STATE_STOP); };
     return 0;
 }
@@ -207,7 +207,7 @@ void on_widget_53_clicked(lv_event_t * e)
     ui_wreg_set_text("ui_page_3_widget_51", ui_page_3_widget_51, "正在停机 · 主刷降速中");
     ui_devreg_set("vac_robot2", DEV_STATE_STOP); if(ui_obj_alive(ui_page_3_widget_45)) { dev_set_state(ui_page_3_widget_45, DEV_STATE_STOP); };
     snprintf(state_vac2, sizeof(state_vac2), "%s", "stop");
-    ui_every((uint32_t)(900), ui_timer_t2);
+    ui_every((uint32_t)(900), ui_timer_t1);
 }
 
 /* from custom/events.lua */
@@ -217,7 +217,7 @@ void on_widget_54_clicked(lv_event_t * e)
     ui_wreg_set_text("ui_page_3_widget_44", ui_page_3_widget_44, "● 复位中");
     ui_wreg_set_text("ui_page_3_widget_51", ui_page_3_widget_51, "设备复位 · 清除卡困标记");
     ui_devreg_set("vac_robot2", DEV_STATE_RESET); if(ui_obj_alive(ui_page_3_widget_45)) { dev_set_state(ui_page_3_widget_45, DEV_STATE_RESET); };
-    ui_every((uint32_t)(900), ui_timer_t1);
+    ui_every((uint32_t)(900), ui_timer_t2);
 }
 
 /* from custom/events.lua */

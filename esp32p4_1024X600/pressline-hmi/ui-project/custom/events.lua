@@ -63,75 +63,159 @@ function on_temp_spinbox_clicked(ctx)
 end
 
 function on_dev_motor2_long_pressed(ctx)
-nil -- device_state: distilled to static frame
+ui.device_state("dev_motor2","stop")
 end
 
 function on_dev_pump2_long_pressed(ctx)
-nil -- device_state: distilled to static frame
+ui.device_state("dev_pump2","stop")
 end
 
 function on_dev_fan_long_pressed(ctx)
-nil -- device_state: distilled to static frame
+ui.device_state("dev_fan","stop")
 end
 
 function on_dev_valve_long_pressed(ctx)
-nil -- device_state: distilled to static frame
+state.set("valvest", 0)
+ui.device_state("dev_valve","stop")
+ui.device_state("dev_c_valve","stop")
+ui.set_text("valve_state_txt","○ 关阀")
 end
 
 function on_dev_motor_long_pressed(ctx)
-nil -- device_state: distilled to static frame
+state.set("motorst", 0)
+ui.device_state("dev_motor","stop")
+ui.device_state("dev_c_motor","stop")
+ui.set_text("motor_state_txt","○ 已停止")
 end
 
 function on_dev_pump_long_pressed(ctx)
-nil -- device_state: distilled to static frame
+state.set("pumpst", 0)
+ui.device_state("dev_pump","stop")
+ui.device_state("dev_c_pump","stop")
+ui.set_text("pump_state_txt","○ 已停止")
 end
 
 function on_dev_c_valve_long_pressed(ctx)
-nil -- device_state: distilled to static frame
+state.set("valvest", 0)
+ui.device_state("dev_c_valve","stop")
+ui.device_state("dev_valve","stop")
+ui.set_text("valve_state_txt","○ 关阀")
 end
 
 function on_dev_c_motor_long_pressed(ctx)
-nil -- device_state: distilled to static frame
+state.set("motorst", 0)
+ui.device_state("dev_c_motor","stop")
+ui.device_state("dev_motor","stop")
+ui.set_text("motor_state_txt","○ 已停止")
 end
 
 function on_dev_c_pump_long_pressed(ctx)
-nil -- device_state: distilled to static frame
+state.set("pumpst", 0)
+ui.device_state("dev_c_pump","stop")
+ui.device_state("dev_pump","stop")
+ui.set_text("pump_state_txt","○ 已停止")
 end
 
 function on_dev_pump_clicked(ctx)
-nil -- device_state: distilled to static frame
+local s = state.get("pumpst")
+if s == 0 then
+state.set("pumpst", 1)
+ui.device_state("dev_pump","run")
+ui.device_state("dev_c_pump","run")
+ui.set_text("pump_state_txt","● 运行中")
+else
+state.set("pumpst", 0)
+ui.device_state("dev_pump","stop")
+ui.device_state("dev_c_pump","stop")
+ui.set_text("pump_state_txt","○ 已停止")
+end
 end
 
 function on_dev_motor_clicked(ctx)
-nil -- device_state: distilled to static frame
+local s = state.get("motorst")
+if s == 0 then
+state.set("motorst", 1)
+ui.device_state("dev_motor","run")
+ui.device_state("dev_c_motor","run")
+ui.set_text("motor_state_txt","● 运行中")
+else
+state.set("motorst", 0)
+ui.device_state("dev_motor","stop")
+ui.device_state("dev_c_motor","stop")
+ui.set_text("motor_state_txt","○ 已停止")
+end
 end
 
 function on_dev_valve_clicked(ctx)
-nil -- device_state: distilled to static frame
+local s = state.get("valvest")
+if s == 0 then
+state.set("valvest", 1)
+ui.device_state("dev_valve","run")
+ui.device_state("dev_c_valve","run")
+ui.set_text("valve_state_txt","● 开阀")
+else
+state.set("valvest", 0)
+ui.device_state("dev_valve","stop")
+ui.device_state("dev_c_valve","stop")
+ui.set_text("valve_state_txt","○ 关阀")
+end
 end
 
 function on_dev_fan_clicked(ctx)
-nil -- device_state: distilled to static frame
+ui.device_toggle("dev_fan")
 end
 
 function on_dev_pump2_clicked(ctx)
-nil -- device_state: distilled to static frame
+ui.device_toggle("dev_pump2")
 end
 
 function on_dev_motor2_clicked(ctx)
-nil -- device_state: distilled to static frame
+ui.device_toggle("dev_motor2")
 end
 
 function on_dev_c_pump_clicked(ctx)
-nil -- device_state: distilled to static frame
+local s = state.get("pumpst")
+if s == 0 then
+state.set("pumpst", 1)
+ui.device_state("dev_c_pump","run")
+ui.device_state("dev_pump","run")
+ui.set_text("pump_state_txt","● 运行中")
+else
+state.set("pumpst", 0)
+ui.device_state("dev_c_pump","stop")
+ui.device_state("dev_pump","stop")
+ui.set_text("pump_state_txt","○ 已停止")
+end
 end
 
 function on_dev_c_motor_clicked(ctx)
-nil -- device_state: distilled to static frame
+local s = state.get("motorst")
+if s == 0 then
+state.set("motorst", 1)
+ui.device_state("dev_c_motor","run")
+ui.device_state("dev_motor","run")
+ui.set_text("motor_state_txt","● 运行中")
+else
+state.set("motorst", 0)
+ui.device_state("dev_c_motor","stop")
+ui.device_state("dev_motor","stop")
+ui.set_text("motor_state_txt","○ 已停止")
+end
 end
 
 function on_dev_c_valve_clicked(ctx)
-nil -- device_state: distilled to static frame
+local s = state.get("valvest")
+if s == 0 then
+state.set("valvest", 1)
+ui.device_state("dev_c_valve","run")
+ui.device_state("dev_valve","run")
+ui.set_text("valve_state_txt","● 开阀")
+else
+state.set("valvest", 0)
+ui.device_state("dev_c_valve","stop")
+ui.device_state("dev_valve","stop")
+ui.set_text("valve_state_txt","○ 关阀")
+end
 end
 
 -- === AI-GENERATED END ===
@@ -150,42 +234,84 @@ ui.toast("长按清除 · 已执行")
 end
 
 function on_btn_pump_start_clicked(ctx)
-ui.toast("✓ 启动 · 已启动")
+state.set("pumpst", 1)
+ui.device_state("dev_c_pump","run")
+ui.device_state("dev_pump","run")
+ui.set_text("pump_state_txt","● 运行中")
 end
 
 function on_btn_pump_stop_clicked(ctx)
-ui.toast("■ 停止 · 已停止")
+state.set("pumpst", 0)
+ui.device_state("dev_c_pump","stop")
+ui.device_state("dev_pump","stop")
+ui.set_text("pump_state_txt","○ 已停止")
 end
 
 function on_btn_pump_reset_clicked(ctx)
-ui.toast("○ 复位 · 已复位")
+state.set("pumpst", 0)
+ui.device_state("dev_c_pump","reset")
+ui.device_state("dev_pump","reset")
+ui.set_text("pump_state_txt","● 已复位")
 end
 
 function on_btn_motor_start_clicked(ctx)
-ui.toast("✓ 启动 · 已启动")
+state.set("motorst", 1)
+ui.device_state("dev_c_motor","run")
+ui.device_state("dev_motor","run")
+ui.set_text("motor_state_txt","● 运行中")
 end
 
 function on_btn_motor_stop_clicked(ctx)
-ui.toast("■ 停止 · 已停止")
+state.set("motorst", 0)
+ui.device_state("dev_c_motor","stop")
+ui.device_state("dev_motor","stop")
+ui.set_text("motor_state_txt","○ 已停止")
 end
 
 function on_btn_motor_reset_clicked(ctx)
-ui.toast("○ 复位 · 已复位")
+state.set("motorst", 0)
+ui.device_state("dev_c_motor","reset")
+ui.device_state("dev_motor","reset")
+ui.set_text("motor_state_txt","● 已复位")
 end
 
 function on_btn_valve_open_clicked(ctx)
-ui.toast("✓ 开阀 · 已启动")
+state.set("valvest", 1)
+ui.device_state("dev_c_valve","run")
+ui.device_state("dev_valve","run")
+ui.set_text("valve_state_txt","● 开阀")
 end
 
 function on_btn_valve_close_clicked(ctx)
-ui.toast("■ 关阀 · 已停止")
+state.set("valvest", 0)
+ui.device_state("dev_c_valve","stop")
+ui.device_state("dev_valve","stop")
+ui.set_text("valve_state_txt","○ 关阀")
 end
 
 function on_btn_valve_reset_clicked(ctx)
-ui.toast("○ 复位 · 已复位")
+state.set("valvest", 0)
+ui.device_state("dev_c_valve","reset")
+ui.device_state("dev_valve","reset")
+ui.set_text("valve_state_txt","● 已复位")
 end
 
 function on_btn_estop_clicked(ctx)
+state.set("pumpst", 0)
+state.set("motorst", 0)
+state.set("valvest", 0)
+ui.device_state("dev_pump","stop")
+ui.device_state("dev_c_pump","stop")
+ui.device_state("dev_motor","stop")
+ui.device_state("dev_c_motor","stop")
+ui.device_state("dev_valve","stop")
+ui.device_state("dev_c_valve","stop")
+ui.device_state("dev_fan","stop")
+ui.device_state("dev_pump2","stop")
+ui.device_state("dev_motor2","stop")
+ui.set_text("pump_state_txt","■ 急停")
+ui.set_text("motor_state_txt","■ 急停")
+ui.set_text("valve_state_txt","■ 急停")
 ui.toast("⚠ 全线急停 · 已停止")
 end
 
