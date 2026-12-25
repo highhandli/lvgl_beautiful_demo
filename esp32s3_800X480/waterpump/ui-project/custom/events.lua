@@ -45,7 +45,11 @@ end
 function on_confirm_open_clicked(ctx)
 local v = ui.get_value("open_slider")
 ui.set_value("valve_open_bar", v)
-nil -- device_state: distilled to static frame
+state.set("valvest", 1)
+ui.device_state("valve_ctrl","run")
+ui.device_state("valve_1","run")
+ui.set_text("valve1_state","进水阀 · 开 78%")
+ui.set_text("valve1_state_2","● 开度调节中")
 ui.set_text("open_hint", "已下发开度 " .. tostring(v) .. "%")
 ui.set_text("sys_tip", "● 指令已下发 · 闸门执行中")
 end
@@ -77,138 +81,289 @@ ui.set_state("alarm_led1", "checked", false)
 end
 
 function on_estop_btn_clicked(ctx)
-nil -- device_state: distilled to static frame
-nil -- device_state: distilled to static frame
+state.set("pumpst", 0)
+state.set("valvest", 0)
+state.set("fanst", 0)
+state.set("pump2st", 0)
+ui.device_state("pump_1","stop")
+ui.device_state("pump_ctrl","stop")
+ui.device_state("valve_1","stop")
+ui.device_state("valve_ctrl","stop")
+ui.device_state("fan_1","stop")
+ui.device_state("fan_ctrl","stop")
+ui.device_state("pump_2","stop")
+ui.set_text("pump1_state","1 号泵 · 待机")
+ui.set_text("pump1_state_2","○ 待机 · 0 rpm")
+ui.set_text("valve1_state","进水阀 · 关闭")
+ui.set_text("valve1_state_2","○ 阀门关闭")
+ui.set_text("fan1_state","通风机 · 待机")
+ui.set_text("fan1_state_2","○ 待机 · 0 rpm")
+ui.set_text("pump2_state","2 号泵 · 待机")
 ui.set_text("sys_tip", "⚠ 急停已触发 · 全站机组停机")
 end
 
 function on_reset_all_btn_clicked(ctx)
-nil -- device_state: distilled to static frame
-nil -- device_state: distilled to static frame
+state.set("pumpst", 0)
+state.set("valvest", 0)
+state.set("fanst", 0)
+state.set("pump2st", 0)
+ui.device_state("pump_1","reset")
+ui.device_state("pump_ctrl","reset")
+ui.device_state("valve_1","reset")
+ui.device_state("valve_ctrl","reset")
+ui.device_state("fan_1","reset")
+ui.device_state("fan_ctrl","reset")
+ui.device_state("pump_2","reset")
+ui.set_text("pump1_state","1 号泵 · 待机")
+ui.set_text("pump1_state_2","● 已复位待命")
+ui.set_text("valve1_state","进水阀 · 关闭")
+ui.set_text("valve1_state_2","● 已复位待命")
+ui.set_text("fan1_state","通风机 · 待机")
+ui.set_text("fan1_state_2","● 已复位待命")
+ui.set_text("pump2_state","2 号泵 · 待机")
 ui.set_text("sys_tip", "● 全站已复位 · 等待启机")
 end
 
 function on_pump_2_long_pressed(ctx)
+state.set("pump2st", 0)
 ui.device_state("pump_2","stop")
+ui.set_text("pump2_state","2 号泵 · 待机")
 end
 
 function on_fan_1_long_pressed(ctx)
+state.set("fanst", 0)
 ui.device_state("fan_1","stop")
 ui.device_state("fan_ctrl","stop")
+ui.set_text("fan1_state","通风机 · 待机")
+ui.set_text("fan1_state_2","○ 待机 · 0 rpm")
 end
 
 function on_valve_1_long_pressed(ctx)
+state.set("valvest", 0)
 ui.device_state("valve_1","stop")
 ui.device_state("valve_ctrl","stop")
+ui.set_text("valve1_state","进水阀 · 关闭")
+ui.set_text("valve1_state_2","○ 阀门关闭")
 end
 
 function on_pump_1_long_pressed(ctx)
+state.set("pumpst", 0)
 ui.device_state("pump_1","stop")
 ui.device_state("pump_ctrl","stop")
+ui.set_text("pump1_state","1 号泵 · 待机")
+ui.set_text("pump1_state_2","○ 待机 · 0 rpm")
 end
 
 function on_fan_ctrl_long_pressed(ctx)
+state.set("fanst", 0)
 ui.device_state("fan_ctrl","stop")
 ui.device_state("fan_1","stop")
+ui.set_text("fan1_state","通风机 · 待机")
+ui.set_text("fan1_state_2","○ 待机 · 0 rpm")
 end
 
 function on_valve_ctrl_long_pressed(ctx)
+state.set("valvest", 0)
 ui.device_state("valve_ctrl","stop")
 ui.device_state("valve_1","stop")
+ui.set_text("valve1_state","进水阀 · 关闭")
+ui.set_text("valve1_state_2","○ 阀门关闭")
 end
 
 function on_pump_ctrl_long_pressed(ctx)
+state.set("pumpst", 0)
 ui.device_state("pump_ctrl","stop")
 ui.device_state("pump_1","stop")
+ui.set_text("pump1_state","1 号泵 · 待机")
+ui.set_text("pump1_state_2","○ 待机 · 0 rpm")
 end
 
 function on_pump_1_clicked(ctx)
-ui.device_toggle("pump_1")
-ui.device_toggle("pump_ctrl")
+local s = state.get("pumpst")
+if s == 0 then
+state.set("pumpst", 1)
+ui.device_state("pump_1","run")
+ui.device_state("pump_ctrl","run")
+ui.set_text("pump1_state","1 号泵 · 运行中")
+ui.set_text("pump1_state_2","● 运行中 · 1450 rpm")
+else
+state.set("pumpst", 0)
+ui.device_state("pump_1","stop")
+ui.device_state("pump_ctrl","stop")
+ui.set_text("pump1_state","1 号泵 · 待机")
+ui.set_text("pump1_state_2","○ 待机 · 0 rpm")
+end
 end
 
 function on_valve_1_clicked(ctx)
-ui.device_toggle("valve_1")
-ui.device_toggle("valve_ctrl")
+local s = state.get("valvest")
+if s == 0 then
+state.set("valvest", 1)
+ui.device_state("valve_1","run")
+ui.device_state("valve_ctrl","run")
+ui.set_text("valve1_state","进水阀 · 开 78%")
+ui.set_text("valve1_state_2","● 开度调节中")
+else
+state.set("valvest", 0)
+ui.device_state("valve_1","stop")
+ui.device_state("valve_ctrl","stop")
+ui.set_text("valve1_state","进水阀 · 关闭")
+ui.set_text("valve1_state_2","○ 阀门关闭")
+end
 end
 
 function on_fan_1_clicked(ctx)
-ui.device_toggle("fan_1")
-ui.device_toggle("fan_ctrl")
+local s = state.get("fanst")
+if s == 1 then
+state.set("fanst", 0)
+ui.device_state("fan_1","stop")
+ui.device_state("fan_ctrl","stop")
+ui.set_text("fan1_state","通风机 · 待机")
+ui.set_text("fan1_state_2","○ 待机 · 0 rpm")
+else
+state.set("fanst", 1)
+ui.device_state("fan_1","run")
+ui.device_state("fan_ctrl","run")
+ui.set_text("fan1_state","通风机 · 运行")
+ui.set_text("fan1_state_2","● 运行中 · 960 rpm")
+end
 end
 
 function on_pump_2_clicked(ctx)
-ui.device_toggle("pump_2")
+local s = state.get("pump2st")
+if s == 0 then
+state.set("pump2st", 1)
+ui.device_state("pump_2","run")
+ui.set_text("pump2_state","2 号泵 · 运行中")
+else
+state.set("pump2st", 0)
+ui.device_state("pump_2","stop")
+ui.set_text("pump2_state","2 号泵 · 待机")
+end
 end
 
 function on_pump_ctrl_clicked(ctx)
-ui.device_toggle("pump_ctrl")
-ui.device_toggle("pump_1")
+local s = state.get("pumpst")
+if s == 0 then
+state.set("pumpst", 1)
+ui.device_state("pump_ctrl","run")
+ui.device_state("pump_1","run")
+ui.set_text("pump1_state","1 号泵 · 运行中")
+ui.set_text("pump1_state_2","● 运行中 · 1450 rpm")
+else
+state.set("pumpst", 0)
+ui.device_state("pump_ctrl","stop")
+ui.device_state("pump_1","stop")
+ui.set_text("pump1_state","1 号泵 · 待机")
+ui.set_text("pump1_state_2","○ 待机 · 0 rpm")
+end
 end
 
 function on_valve_ctrl_clicked(ctx)
-ui.device_toggle("valve_ctrl")
-ui.device_toggle("valve_1")
+local s = state.get("valvest")
+if s == 0 then
+state.set("valvest", 1)
+ui.device_state("valve_ctrl","run")
+ui.device_state("valve_1","run")
+ui.set_text("valve1_state","进水阀 · 开 78%")
+ui.set_text("valve1_state_2","● 开度调节中")
+else
+state.set("valvest", 0)
+ui.device_state("valve_ctrl","stop")
+ui.device_state("valve_1","stop")
+ui.set_text("valve1_state","进水阀 · 关闭")
+ui.set_text("valve1_state_2","○ 阀门关闭")
+end
 end
 
 function on_fan_ctrl_clicked(ctx)
-ui.device_toggle("fan_ctrl")
-ui.device_toggle("fan_1")
+local s = state.get("fanst")
+if s == 1 then
+state.set("fanst", 0)
+ui.device_state("fan_ctrl","stop")
+ui.device_state("fan_1","stop")
+ui.set_text("fan1_state","通风机 · 待机")
+ui.set_text("fan1_state_2","○ 待机 · 0 rpm")
+else
+state.set("fanst", 1)
+ui.device_state("fan_ctrl","run")
+ui.device_state("fan_1","run")
+ui.set_text("fan1_state","通风机 · 运行")
+ui.set_text("fan1_state_2","● 运行中 · 960 rpm")
+end
 end
 
 -- === AI-GENERATED END ===
 
 
 function on_pump_ctrl_start_clicked(ctx)
+state.set("pumpst", 1)
 ui.device_state("pump_ctrl","run")
 ui.device_state("pump_1","run")
+ui.set_text("pump1_state","1 号泵 · 运行中")
 ui.set_text("pump1_state_2","● 运行中 · 1450 rpm")
 end
 
 function on_pump_ctrl_stop_clicked(ctx)
+state.set("pumpst", 0)
 ui.device_state("pump_ctrl","stop")
 ui.device_state("pump_1","stop")
+ui.set_text("pump1_state","1 号泵 · 待机")
 ui.set_text("pump1_state_2","○ 待机 · 0 rpm")
 end
 
 function on_pump_ctrl_reset_clicked(ctx)
+state.set("pumpst", 0)
 ui.device_state("pump_ctrl","reset")
 ui.device_state("pump_1","reset")
+ui.set_text("pump1_state","1 号泵 · 待机")
 ui.set_text("pump1_state_2","● 已复位待命")
 end
 
 function on_valve_ctrl_open_clicked(ctx)
+state.set("valvest", 1)
 ui.device_state("valve_ctrl","run")
 ui.device_state("valve_1","run")
+ui.set_text("valve1_state","进水阀 · 开 78%")
 ui.set_text("valve1_state_2","● 开度调节中")
 end
 
 function on_valve_ctrl_close_clicked(ctx)
+state.set("valvest", 0)
 ui.device_state("valve_ctrl","stop")
 ui.device_state("valve_1","stop")
+ui.set_text("valve1_state","进水阀 · 关闭")
 ui.set_text("valve1_state_2","○ 阀门关闭")
 end
 
 function on_valve_ctrl_reset_clicked(ctx)
+state.set("valvest", 0)
 ui.device_state("valve_ctrl","reset")
 ui.device_state("valve_1","reset")
+ui.set_text("valve1_state","进水阀 · 关闭")
 ui.set_text("valve1_state_2","● 已复位待命")
 end
 
 function on_fan_ctrl_start_clicked(ctx)
+state.set("fanst", 1)
 ui.device_state("fan_ctrl","run")
 ui.device_state("fan_1","run")
+ui.set_text("fan1_state","通风机 · 运行")
 ui.set_text("fan1_state_2","● 运行中 · 960 rpm")
 end
 
 function on_fan_ctrl_stop_clicked(ctx)
+state.set("fanst", 0)
 ui.device_state("fan_ctrl","stop")
 ui.device_state("fan_1","stop")
+ui.set_text("fan1_state","通风机 · 待机")
 ui.set_text("fan1_state_2","○ 待机 · 0 rpm")
 end
 
 function on_fan_ctrl_reset_clicked(ctx)
+state.set("fanst", 0)
 ui.device_state("fan_ctrl","reset")
 ui.device_state("fan_1","reset")
+ui.set_text("fan1_state","通风机 · 待机")
 ui.set_text("fan1_state_2","● 已复位待命")
 end

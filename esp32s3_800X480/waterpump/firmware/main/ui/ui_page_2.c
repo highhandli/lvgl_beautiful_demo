@@ -227,7 +227,7 @@ void create_ui_page_2_widget_33(lv_obj_t * parent)
     lv_obj_set_size(ui_page_2_widget_33, 90, 96);
     dev_set_font(ui_page_2_widget_33, ui_load_sys_font(8));
     { int _rst = ui_devreg_get("pump_ctrl", -1);
-      if(_rst >= 0) dev_set_state(ui_page_2_widget_33, _rst); }
+      if(_rst >= 0) dev_set_state(ui_page_2_widget_33, _rst); else dev_set_state(ui_page_2_widget_33, DEV_STATE_RUN); }
     lv_obj_set_style_bg_color(ui_page_2_widget_33, lv_color_hex(0x263B48), LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_bg_opa(ui_page_2_widget_33, LV_OPA_COVER, LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_text_color(ui_page_2_widget_33, lv_color_hex(0xF5FAFC), LV_PART_MAIN | LV_STATE_DEFAULT);
@@ -415,7 +415,7 @@ void create_ui_page_2_widget_40(lv_obj_t * parent)
     lv_obj_set_size(ui_page_2_widget_40, 90, 96);
     dev_set_font(ui_page_2_widget_40, ui_load_sys_font(8));
     { int _rst = ui_devreg_get("valve_ctrl", -1);
-      if(_rst >= 0) dev_set_state(ui_page_2_widget_40, _rst); }
+      if(_rst >= 0) dev_set_state(ui_page_2_widget_40, _rst); else dev_set_state(ui_page_2_widget_40, DEV_STATE_RUN); }
     lv_obj_set_style_bg_color(ui_page_2_widget_40, lv_color_hex(0x263B48), LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_bg_opa(ui_page_2_widget_40, LV_OPA_COVER, LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_text_color(ui_page_2_widget_40, lv_color_hex(0xF5FAFC), LV_PART_MAIN | LV_STATE_DEFAULT);

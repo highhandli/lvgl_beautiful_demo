@@ -163,7 +163,7 @@
       "radius": 10
      },
      "device": "pump",
-     "state": "stopped",
+     "state": "running",
      "children": []
     },
     {
@@ -291,7 +291,7 @@
       "radius": 10
      },
      "device": "valve",
-     "state": "stopped",
+     "state": "running",
      "children": []
     },
     {

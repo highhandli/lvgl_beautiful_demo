@@ -227,7 +227,7 @@ void create_ui_page_1_widget_9(lv_obj_t * parent)
     lv_obj_set_size(ui_page_1_widget_9, 90, 96);
     dev_set_font(ui_page_1_widget_9, ui_load_sys_font(8));
     { int _rst = ui_devreg_get("pump_1", -1);
-      if(_rst >= 0) dev_set_state(ui_page_1_widget_9, _rst); }
+      if(_rst >= 0) dev_set_state(ui_page_1_widget_9, _rst); else dev_set_state(ui_page_1_widget_9, DEV_STATE_RUN); }
     lv_obj_set_style_bg_color(ui_page_1_widget_9, lv_color_hex(0x263B48), LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_bg_opa(ui_page_1_widget_9, LV_OPA_COVER, LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_text_color(ui_page_1_widget_9, lv_color_hex(0xF5FAFC), LV_PART_MAIN | LV_STATE_DEFAULT);
@@ -272,7 +272,7 @@ void create_ui_page_1_widget_11(lv_obj_t * parent)
     lv_obj_set_size(ui_page_1_widget_11, 90, 96);
     dev_set_font(ui_page_1_widget_11, ui_load_sys_font(8));
     { int _rst = ui_devreg_get("valve_1", -1);
-      if(_rst >= 0) dev_set_state(ui_page_1_widget_11, _rst); }
+      if(_rst >= 0) dev_set_state(ui_page_1_widget_11, _rst); else dev_set_state(ui_page_1_widget_11, DEV_STATE_RUN); }
     lv_obj_set_style_bg_color(ui_page_1_widget_11, lv_color_hex(0x263B48), LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_bg_opa(ui_page_1_widget_11, LV_OPA_COVER, LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_text_color(ui_page_1_widget_11, lv_color_hex(0xF5FAFC), LV_PART_MAIN | LV_STATE_DEFAULT);
@@ -362,7 +362,7 @@ void create_ui_page_1_widget_15(lv_obj_t * parent)
     lv_obj_set_size(ui_page_1_widget_15, 90, 96);
     dev_set_font(ui_page_1_widget_15, ui_load_sys_font(8));
     { int _rst = ui_devreg_get("pump_2", -1);
-      if(_rst >= 0) dev_set_state(ui_page_1_widget_15, _rst); }
+      if(_rst >= 0) dev_set_state(ui_page_1_widget_15, _rst); else dev_set_state(ui_page_1_widget_15, DEV_STATE_RUN); }
     lv_obj_set_style_bg_color(ui_page_1_widget_15, lv_color_hex(0x263B48), LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_bg_opa(ui_page_1_widget_15, LV_OPA_COVER, LV_PART_MAIN | LV_STATE_DEFAULT);
     lv_obj_set_style_text_color(ui_page_1_widget_15, lv_color_hex(0xF5FAFC), LV_PART_MAIN | LV_STATE_DEFAULT);
