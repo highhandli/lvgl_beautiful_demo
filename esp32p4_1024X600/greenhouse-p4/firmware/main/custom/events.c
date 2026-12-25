@@ -59,25 +59,25 @@ static double t1(double ctx)
 
 static double t2(double ctx)
 {
+    ui_wreg_set_text("ui_page_2_widget_29", ui_page_2_widget_29, "● 风机运行 980 RPM");
+    ui_devreg_set("fan_dev", DEV_STATE_RUN); if(ui_obj_alive(ui_page_2_widget_41)) { dev_set_state(ui_page_2_widget_41, DEV_STATE_RUN); };
+    ui_devreg_set("dev_fan", DEV_STATE_RUN); if(ui_obj_alive(ui_page_1_widget_15)) { dev_set_state(ui_page_1_widget_15, DEV_STATE_RUN); };
+    return 0;
+}
+
+static double t3(double ctx)
+{
     ui_wreg_set_text("ui_page_2_widget_28", ui_page_2_widget_28, "● 卷膜已开启 100%");
     ui_devreg_set("winch_dev", DEV_STATE_RUN); if(ui_obj_alive(ui_page_2_widget_34)) { dev_set_state(ui_page_2_widget_34, DEV_STATE_RUN); };
     ui_devreg_set("dev_winch", DEV_STATE_RUN); if(ui_obj_alive(ui_page_1_widget_14)) { dev_set_state(ui_page_1_widget_14, DEV_STATE_RUN); };
     return 0;
 }
 
-static double t3(double ctx)
-{
-    ui_wreg_set_text("ui_page_2_widget_29", ui_page_2_widget_29, "○ 风机已停止");
-    ui_devreg_set("fan_dev", DEV_STATE_STOP); if(ui_obj_alive(ui_page_2_widget_41)) { dev_set_state(ui_page_2_widget_41, DEV_STATE_STOP); };
-    ui_devreg_set("dev_fan", DEV_STATE_STOP); if(ui_obj_alive(ui_page_1_widget_15)) { dev_set_state(ui_page_1_widget_15, DEV_STATE_STOP); };
-    return 0;
-}
-
 static double t4(double ctx)
 {
-    ui_wreg_set_text("ui_page_2_widget_29", ui_page_2_widget_29, "◆ 风机复位完成");
-    ui_devreg_set("fan_dev", DEV_STATE_STOP); if(ui_obj_alive(ui_page_2_widget_41)) { dev_set_state(ui_page_2_widget_41, DEV_STATE_STOP); };
-    ui_devreg_set("dev_fan", DEV_STATE_STOP); if(ui_obj_alive(ui_page_1_widget_15)) { dev_set_state(ui_page_1_widget_15, DEV_STATE_STOP); };
+    ui_wreg_set_text("ui_page_2_widget_30", ui_page_2_widget_30, "◆ 滴灌阀复位完成");
+    ui_devreg_set("valve_dev", DEV_STATE_STOP); if(ui_obj_alive(ui_page_2_widget_48)) { dev_set_state(ui_page_2_widget_48, DEV_STATE_STOP); };
+    ui_devreg_set("dev_valve", DEV_STATE_STOP); if(ui_obj_alive(ui_page_1_widget_16)) { dev_set_state(ui_page_1_widget_16, DEV_STATE_STOP); };
     return 0;
 }
 
@@ -91,17 +91,17 @@ static double t5(double ctx)
 
 static double t6(double ctx)
 {
-    ui_wreg_set_text("ui_page_2_widget_30", ui_page_2_widget_30, "◆ 滴灌阀复位完成");
-    ui_devreg_set("valve_dev", DEV_STATE_STOP); if(ui_obj_alive(ui_page_2_widget_48)) { dev_set_state(ui_page_2_widget_48, DEV_STATE_STOP); };
-    ui_devreg_set("dev_valve", DEV_STATE_STOP); if(ui_obj_alive(ui_page_1_widget_16)) { dev_set_state(ui_page_1_widget_16, DEV_STATE_STOP); };
+    ui_wreg_set_text("ui_page_2_widget_29", ui_page_2_widget_29, "◆ 风机复位完成");
+    ui_devreg_set("fan_dev", DEV_STATE_STOP); if(ui_obj_alive(ui_page_2_widget_41)) { dev_set_state(ui_page_2_widget_41, DEV_STATE_STOP); };
+    ui_devreg_set("dev_fan", DEV_STATE_STOP); if(ui_obj_alive(ui_page_1_widget_15)) { dev_set_state(ui_page_1_widget_15, DEV_STATE_STOP); };
     return 0;
 }
 
 static double t7(double ctx)
 {
-    ui_wreg_set_text("ui_page_2_widget_29", ui_page_2_widget_29, "● 风机运行 980 RPM");
-    ui_devreg_set("fan_dev", DEV_STATE_RUN); if(ui_obj_alive(ui_page_2_widget_41)) { dev_set_state(ui_page_2_widget_41, DEV_STATE_RUN); };
-    ui_devreg_set("dev_fan", DEV_STATE_RUN); if(ui_obj_alive(ui_page_1_widget_15)) { dev_set_state(ui_page_1_widget_15, DEV_STATE_RUN); };
+    ui_wreg_set_text("ui_page_2_widget_29", ui_page_2_widget_29, "○ 风机已停止");
+    ui_devreg_set("fan_dev", DEV_STATE_STOP); if(ui_obj_alive(ui_page_2_widget_41)) { dev_set_state(ui_page_2_widget_41, DEV_STATE_STOP); };
+    ui_devreg_set("dev_fan", DEV_STATE_STOP); if(ui_obj_alive(ui_page_1_widget_15)) { dev_set_state(ui_page_1_widget_15, DEV_STATE_STOP); };
     return 0;
 }
 
@@ -231,7 +231,7 @@ void on_widget_36_clicked(lv_event_t * e)
 {
     LV_UNUSED(e);
     ui_wreg_set_text("ui_page_2_widget_28", ui_page_2_widget_28, "▲ 卷膜开启中 45%");
-    ui_every((uint32_t)(1200), ui_timer_t2);
+    ui_every((uint32_t)(1200), ui_timer_t3);
 }
 
 /* from custom/events.lua */
@@ -255,7 +255,7 @@ void on_widget_43_clicked(lv_event_t * e)
 {
     LV_UNUSED(e);
     ui_wreg_set_text("ui_page_2_widget_29", ui_page_2_widget_29, "▲ 风机启动中");
-    ui_every((uint32_t)(1000), ui_timer_t7);
+    ui_every((uint32_t)(1000), ui_timer_t2);
 }
 
 /* from custom/events.lua */
@@ -263,7 +263,7 @@ void on_widget_44_clicked(lv_event_t * e)
 {
     LV_UNUSED(e);
     ui_wreg_set_text("ui_page_2_widget_29", ui_page_2_widget_29, "▼ 风机停止中");
-    ui_every((uint32_t)(1000), ui_timer_t3);
+    ui_every((uint32_t)(1000), ui_timer_t7);
 }
 
 /* from custom/events.lua */
@@ -271,7 +271,7 @@ void on_widget_45_clicked(lv_event_t * e)
 {
     LV_UNUSED(e);
     ui_wreg_set_text("ui_page_2_widget_29", ui_page_2_widget_29, "◆ 风机复位中");
-    ui_every((uint32_t)(900), ui_timer_t4);
+    ui_every((uint32_t)(900), ui_timer_t6);
 }
 
 /* from custom/events.lua */
@@ -295,7 +295,7 @@ void on_widget_53_clicked(lv_event_t * e)
 {
     LV_UNUSED(e);
     ui_wreg_set_text("ui_page_2_widget_30", ui_page_2_widget_30, "◆ 滴灌阀复位中");
-    ui_every((uint32_t)(800), ui_timer_t6);
+    ui_every((uint32_t)(800), ui_timer_t4);
 }
 
 /* from custom/events.lua */
